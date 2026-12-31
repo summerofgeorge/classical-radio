@@ -1,5 +1,24 @@
 // Editorial matches are scoped to the producing service. Generic host credits do not qualify.
 const stationCredits = {
+  wabe: {
+    "Atlanta Symphony Orchestra with Lois Reitzes": [
+      "Lois Reitzes",
+      "https://www.wabe.org/radio/shows/concert90.html",
+      "WABE’s weekly concert broadcast returns on its classical channel.",
+    ],
+  },
+  wrcj: {
+    "Midday Music with Haley Taylor": [
+      "Haley Taylor",
+      "https://www.wrcjfm.org/programs/midday-music/",
+      "Haley Taylor hosts the midday hours in Detroit, including Bach’s Lunch at noon.",
+    ],
+    "The Drive-Time Elixir with Peter Whorf": [
+      "Peter Whorf",
+      "https://www.wrcjfm.org/programs/drive-time-elixir/",
+      "Peter Whorf plays lighter classics and orchestral arrangements for the drive home.",
+    ],
+  },
   kcnd: {
     "Prebys on Classics": [
       "Scott Prebys",
@@ -585,10 +604,15 @@ export function program(s, raw) {
     confidence = "Station program page";
   }
   if (s.id === "kvod" && label.startsWith("Beethoven Bash")) evidence = s.grid;
-  if (
-    (s.id === "wabe" && label.includes("24-hour service")) ||
-    (s.id === "wlrn" && label === "WLRN Classical HD2")
-  ) {
+  if (s.id === "wabe" && /New Year.*Vienna/.test(label)) evidence = s.grid;
+  if (s.id === "wabe" && label === "Saturday opera") {
+    origin = "National";
+    provider = "Metropolitan Opera / WFMT Radio Network";
+    description =
+      "WABE alternates the Metropolitan Opera and WFMT opera series by season. Performance lengths vary.";
+    confidence = "Station schedule";
+  }
+  if (s.id === "wlrn" && label === "WLRN Classical HD2") {
     description = s.note;
     format = "Continuous";
   }

@@ -7,6 +7,7 @@ import { geography } from "../src/geography.js";
 const load = (k) => JSON.parse(fs.readFileSync("data/" + k + ".json"));
 const stations = load("stations"),
   sources = load("sources"),
+  reviewed = load("reviewed"),
   health = load("health");
 const programs = [],
   events = [],
@@ -16,6 +17,14 @@ let latest = 0;
 if (stations.length !== new Set(stations.map((s) => s.id)).size)
   throw Error("Duplicate ID");
 for (const s of stations) {
+  // Only point listeners to a replacement grid after its contents were reviewed.
+  const pdf = reviewed[s.id]?.pdf;
+  if (pdf) {
+    const field = s.id === "wpr" ? "schedule" : "grid";
+    if (new URL(pdf.url).origin !== new URL(s[field]).origin)
+      throw Error("Unrecognized schedule PDF origin for " + s.code);
+    s[field] = pdf.url;
+  }
   if (s.territory && geography.has(s.state))
     throw Error("Invalid territory " + s.code);
   Object.assign(

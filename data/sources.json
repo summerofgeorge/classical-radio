@@ -9624,9 +9624,45 @@
         "Weekly"
       ],
       [
+        1798642800000,
+        1798657200000,
+        "Midday Music with Haley Taylor",
+        "Weekly"
+      ],
+      [
+        1798657200000,
+        1798671600000,
+        "The Drive-Time Elixir with Peter Whorf",
+        "Weekly"
+      ],
+      [
+        1798671600000,
+        1798675200000,
+        "Exploring Music with Bill McGlaughlin",
+        "Weekly"
+      ],
+      [
         1798711200000,
         1798729200000,
         "The Morning Show with Dave Wagner",
+        "Weekly"
+      ],
+      [
+        1798729200000,
+        1798743600000,
+        "Midday Music with Haley Taylor",
+        "Weekly"
+      ],
+      [
+        1798743600000,
+        1798758000000,
+        "The Drive-Time Elixir with Peter Whorf",
+        "Weekly"
+      ],
+      [
+        1798758000000,
+        1798761600000,
+        "Exploring Music with Bill McGlaughlin",
         "Weekly"
       ],
       [
@@ -9636,9 +9672,51 @@
         "Weekly"
       ],
       [
+        1798815600000,
+        1798830000000,
+        "Midday Music with Haley Taylor",
+        "Weekly"
+      ],
+      [
+        1798830000000,
+        1798844400000,
+        "The Drive-Time Elixir with Peter Whorf",
+        "Weekly"
+      ],
+      [
+        1798844400000,
+        1798848000000,
+        "Exploring Music with Bill McGlaughlin",
+        "Weekly"
+      ],
+      [
+        1798974000000,
+        1798988400000,
+        "Sunday Baroque with Suzanne Bona",
+        "Weekly"
+      ],
+      [
         1799056800000,
         1799074800000,
         "The Morning Show with Dave Wagner",
+        "Weekly"
+      ],
+      [
+        1799074800000,
+        1799089200000,
+        "Midday Music with Haley Taylor",
+        "Weekly"
+      ],
+      [
+        1799089200000,
+        1799103600000,
+        "The Drive-Time Elixir with Peter Whorf",
+        "Weekly"
+      ],
+      [
+        1799103600000,
+        1799107200000,
+        "Exploring Music with Bill McGlaughlin",
         "Weekly"
       ],
       [
@@ -9648,9 +9726,45 @@
         "Weekly"
       ],
       [
+        1799161200000,
+        1799175600000,
+        "Midday Music with Haley Taylor",
+        "Weekly"
+      ],
+      [
+        1799175600000,
+        1799190000000,
+        "The Drive-Time Elixir with Peter Whorf",
+        "Weekly"
+      ],
+      [
+        1799190000000,
+        1799193600000,
+        "Exploring Music with Bill McGlaughlin",
+        "Weekly"
+      ],
+      [
         1799229600000,
         1799247600000,
         "The Morning Show with Dave Wagner",
+        "Weekly"
+      ],
+      [
+        1799247600000,
+        1799262000000,
+        "Midday Music with Haley Taylor",
+        "Weekly"
+      ],
+      [
+        1799262000000,
+        1799276400000,
+        "The Drive-Time Elixir with Peter Whorf",
+        "Weekly"
+      ],
+      [
+        1799276400000,
+        1799280000000,
+        "Exploring Music with Bill McGlaughlin",
         "Weekly"
       ],
       [
@@ -9660,9 +9774,51 @@
         "Weekly"
       ],
       [
+        1799334000000,
+        1799348400000,
+        "Midday Music with Haley Taylor",
+        "Weekly"
+      ],
+      [
+        1799348400000,
+        1799362800000,
+        "The Drive-Time Elixir with Peter Whorf",
+        "Weekly"
+      ],
+      [
+        1799362800000,
+        1799366400000,
+        "Exploring Music with Bill McGlaughlin",
+        "Weekly"
+      ],
+      [
         1799402400000,
         1799420400000,
         "The Morning Show with Dave Wagner",
+        "Weekly"
+      ],
+      [
+        1799420400000,
+        1799434800000,
+        "Midday Music with Haley Taylor",
+        "Weekly"
+      ],
+      [
+        1799434800000,
+        1799449200000,
+        "The Drive-Time Elixir with Peter Whorf",
+        "Weekly"
+      ],
+      [
+        1799449200000,
+        1799452800000,
+        "Exploring Music with Bill McGlaughlin",
+        "Weekly"
+      ],
+      [
+        1799578800000,
+        1799593200000,
+        "Sunday Baroque with Suzanne Bona",
         "Weekly"
       ],
       [
@@ -9672,9 +9828,45 @@
         "Weekly"
       ],
       [
+        1799679600000,
+        1799694000000,
+        "Midday Music with Haley Taylor",
+        "Weekly"
+      ],
+      [
+        1799694000000,
+        1799708400000,
+        "The Drive-Time Elixir with Peter Whorf",
+        "Weekly"
+      ],
+      [
+        1799708400000,
+        1799712000000,
+        "Exploring Music with Bill McGlaughlin",
+        "Weekly"
+      ],
+      [
         1799748000000,
         1799766000000,
         "The Morning Show with Dave Wagner",
+        "Weekly"
+      ],
+      [
+        1799766000000,
+        1799780400000,
+        "Midday Music with Haley Taylor",
+        "Weekly"
+      ],
+      [
+        1799780400000,
+        1799794800000,
+        "The Drive-Time Elixir with Peter Whorf",
+        "Weekly"
+      ],
+      [
+        1799794800000,
+        1799798400000,
+        "Exploring Music with Bill McGlaughlin",
         "Weekly"
       ]
     ],
@@ -16562,7 +16754,14 @@
         "Weekly"
       ]
     ],
-    "verified": "2026-12-31"
+    "verified": "2026-12-31",
+    "monitor": {
+      "checked": "2026-12-31T13:40:21.193Z",
+      "reviewed": "2026-12-31",
+      "status": "matched",
+      "url": "https://www.wpr.org/wp-content/uploads/2026/11/WPRCombinedSchedules_112026.pdf",
+      "sha256": "2c416bdb100675aa07144d9687553f329dc3a87c3eeee341922b23e3b96aa98f"
+    }
   },
   "ksjn": {
     "rows": [
@@ -31377,7 +31576,7 @@
         "Weekly"
       ]
     ],
-    "verified": "2026-12-31"
+    "verified": "2026-12-31T13:39:43.062Z"
   },
   "kusc": {
     "rows": [
@@ -31886,7 +32085,7 @@
         "Weekly"
       ]
     ],
-    "verified": "2026-12-31"
+    "verified": "2026-12-31T13:39:53.626Z"
   },
   "kpbs": {
     "rows": [
@@ -33161,7 +33360,14 @@
         "Weekly"
       ]
     ],
-    "verified": "2026-12-31"
+    "verified": "2026-12-31",
+    "monitor": {
+      "checked": "2026-12-31T13:40:21.196Z",
+      "reviewed": "2026-12-31",
+      "status": "matched",
+      "url": "https://www.capradio.org/media/12276472/programschedulebw.pdf",
+      "sha256": "3046a131042ac3717c8bc3f0dea343f64e85e0a5554b17fc997f9203509f3734"
+    }
   },
   "kpac": {
     "rows": [
@@ -43607,7 +43813,12 @@
         "Weekly"
       ]
     ],
-    "verified": "2026-12-31"
+    "verified": "2026-12-31",
+    "monitor": {
+      "checked": "2026-12-31T13:40:42.826Z",
+      "reviewed": "2026-12-31",
+      "status": "matched"
+    }
   },
   "kuac": {
     "rows": [
@@ -57240,7 +57451,7 @@
         "Weekly"
       ]
     ],
-    "verified": "2026-12-31"
+    "verified": "2026-12-31T13:39:44.314Z"
   },
   "kuhf": {
     "rows": [
@@ -57532,7 +57743,12 @@
         "Weekly"
       ]
     ],
-    "verified": "2026-12-31"
+    "verified": "2026-12-31",
+    "monitor": {
+      "checked": "2026-12-31T13:40:44.185Z",
+      "reviewed": "2026-12-31",
+      "status": "matched"
+    }
   },
   "kvod": {
     "rows": [
@@ -58291,18 +58507,6 @@
   "kbyu": {
     "rows": [
       [
-        1798470000000,
-        1798506000000,
-        "Classical 89 Top 100",
-        "Special"
-      ],
-      [
-        1798556400000,
-        1798592400000,
-        "Classical 89 Top 100",
-        "Special"
-      ],
-      [
         1798642800000,
         1798678800000,
         "Classical 89 Top 100",
@@ -58381,26 +58585,85 @@
         "Weekly"
       ]
     ],
-    "verified": "2026-12-31"
+    "verified": "2026-12-31",
+    "monitor": {
+      "checked": "2026-12-31T13:40:45.430Z",
+      "reviewed": "2026-12-31",
+      "status": "matched"
+    }
   },
   "wabe": {
     "rows": [
       [
         1798606800000,
+        1798639200000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1798639200000,
+        1798646400000,
+        "Performance Today with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1798646400000,
+        1798671600000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1798671600000,
+        1798678800000,
+        "Performance Today with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1798678800000,
         1798693200000,
-        "WABE Classical · 24-hour service",
+        "Classical 24",
         "Weekly"
       ],
       [
         1798693200000,
+        1798725600000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1798725600000,
+        1798732800000,
+        "Performance Today with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1798732800000,
+        1798758000000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1798758000000,
+        1798765200000,
+        "Performance Today with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1798765200000,
         1798779600000,
-        "WABE Classical · 24-hour service",
+        "Classical 24",
         "Weekly"
       ],
       [
         1798779600000,
+        1798812000000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1798812000000,
         1798819200000,
-        "WABE Classical · 24-hour service",
+        "Performance Today with Valerie Kahler",
         "Weekly"
       ],
       [
@@ -58411,74 +58674,470 @@
       ],
       [
         1798826400000,
+        1798844400000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1798844400000,
+        1798851600000,
+        "Performance Today with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1798851600000,
         1798866000000,
-        "WABE Classical · 24-hour service",
+        "Classical 24",
         "Weekly"
       ],
       [
         1798866000000,
+        1798894800000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1798894800000,
+        1798898400000,
+        "Classical Guitar Alive!",
+        "Weekly"
+      ],
+      [
+        1798898400000,
+        1798905600000,
+        "Performance Today Weekend with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1798905600000,
+        1798912800000,
+        "Saturday Cinema with Lynne Warfel",
+        "Weekly"
+      ],
+      [
+        1798912800000,
+        1798927200000,
+        "Saturday opera",
+        "Weekly"
+      ],
+      [
+        1798927200000,
+        1798930800000,
+        "From the Top",
+        "Weekly"
+      ],
+      [
+        1798930800000,
+        1798938000000,
+        "Atlanta Symphony Orchestra with Lois Reitzes",
+        "Weekly"
+      ],
+      [
+        1798938000000,
+        1798941600000,
+        "Millennium of Music",
+        "Weekly"
+      ],
+      [
+        1798941600000,
+        1798948800000,
+        "Concierto",
+        "Weekly"
+      ],
+      [
+        1798948800000,
         1798952400000,
-        "WABE Classical · 24-hour service",
+        "Classical 24",
         "Weekly"
       ],
       [
         1798952400000,
+        1798981200000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1798981200000,
+        1798984800000,
+        "With Heart and Voice",
+        "Weekly"
+      ],
+      [
+        1798984800000,
+        1798992000000,
+        "Performance Today Weekend with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1798992000000,
+        1798999200000,
+        "Living Classical with Tyler Kline",
+        "Weekly"
+      ],
+      [
+        1798999200000,
+        1799013600000,
+        "Sunday Baroque",
+        "Weekly"
+      ],
+      [
+        1799013600000,
+        1799017200000,
+        "Classical Guitar Alive!",
+        "Weekly"
+      ],
+      [
+        1799017200000,
+        1799024400000,
+        "SymphonyCast",
+        "Weekly"
+      ],
+      [
+        1799024400000,
+        1799028000000,
+        "With Heart and Voice",
+        "Weekly"
+      ],
+      [
+        1799028000000,
+        1799035200000,
+        "Pipedreams",
+        "Weekly"
+      ],
+      [
+        1799035200000,
         1799038800000,
-        "WABE Classical · 24-hour service",
+        "Classical 24",
         "Weekly"
       ],
       [
         1799038800000,
+        1799071200000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799071200000,
+        1799078400000,
+        "Performance Today with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1799078400000,
+        1799103600000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799103600000,
+        1799110800000,
+        "Performance Today with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1799110800000,
         1799125200000,
-        "WABE Classical · 24-hour service",
+        "Classical 24",
         "Weekly"
       ],
       [
         1799125200000,
+        1799157600000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799157600000,
+        1799164800000,
+        "Performance Today with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1799164800000,
+        1799190000000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799190000000,
+        1799197200000,
+        "Performance Today with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1799197200000,
         1799211600000,
-        "WABE Classical · 24-hour service",
+        "Classical 24",
         "Weekly"
       ],
       [
         1799211600000,
+        1799244000000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799244000000,
+        1799251200000,
+        "Performance Today with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1799251200000,
+        1799276400000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799276400000,
+        1799283600000,
+        "Performance Today with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1799283600000,
         1799298000000,
-        "WABE Classical · 24-hour service",
+        "Classical 24",
         "Weekly"
       ],
       [
         1799298000000,
+        1799330400000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799330400000,
+        1799337600000,
+        "Performance Today with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1799337600000,
+        1799362800000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799362800000,
+        1799370000000,
+        "Performance Today with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1799370000000,
         1799384400000,
-        "WABE Classical · 24-hour service",
+        "Classical 24",
         "Weekly"
       ],
       [
         1799384400000,
+        1799416800000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799416800000,
+        1799424000000,
+        "Performance Today with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1799424000000,
+        1799449200000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799449200000,
+        1799456400000,
+        "Performance Today with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1799456400000,
         1799470800000,
-        "WABE Classical · 24-hour service",
+        "Classical 24",
         "Weekly"
       ],
       [
         1799470800000,
+        1799499600000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799499600000,
+        1799503200000,
+        "Classical Guitar Alive!",
+        "Weekly"
+      ],
+      [
+        1799503200000,
+        1799510400000,
+        "Performance Today Weekend with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1799510400000,
+        1799517600000,
+        "Saturday Cinema with Lynne Warfel",
+        "Weekly"
+      ],
+      [
+        1799517600000,
+        1799532000000,
+        "Saturday opera",
+        "Weekly"
+      ],
+      [
+        1799532000000,
+        1799535600000,
+        "From the Top",
+        "Weekly"
+      ],
+      [
+        1799535600000,
+        1799542800000,
+        "Atlanta Symphony Orchestra with Lois Reitzes",
+        "Weekly"
+      ],
+      [
+        1799542800000,
+        1799546400000,
+        "Millennium of Music",
+        "Weekly"
+      ],
+      [
+        1799546400000,
+        1799553600000,
+        "Concierto",
+        "Weekly"
+      ],
+      [
+        1799553600000,
         1799557200000,
-        "WABE Classical · 24-hour service",
+        "Classical 24",
         "Weekly"
       ],
       [
         1799557200000,
+        1799586000000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799586000000,
+        1799589600000,
+        "With Heart and Voice",
+        "Weekly"
+      ],
+      [
+        1799589600000,
+        1799596800000,
+        "Performance Today Weekend with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1799596800000,
+        1799604000000,
+        "Living Classical with Tyler Kline",
+        "Weekly"
+      ],
+      [
+        1799604000000,
+        1799618400000,
+        "Sunday Baroque",
+        "Weekly"
+      ],
+      [
+        1799618400000,
+        1799622000000,
+        "Classical Guitar Alive!",
+        "Weekly"
+      ],
+      [
+        1799622000000,
+        1799629200000,
+        "SymphonyCast",
+        "Weekly"
+      ],
+      [
+        1799629200000,
+        1799632800000,
+        "With Heart and Voice",
+        "Weekly"
+      ],
+      [
+        1799632800000,
+        1799640000000,
+        "Pipedreams",
+        "Weekly"
+      ],
+      [
+        1799640000000,
         1799643600000,
-        "WABE Classical · 24-hour service",
+        "Classical 24",
         "Weekly"
       ],
       [
         1799643600000,
+        1799676000000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799676000000,
+        1799683200000,
+        "Performance Today with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1799683200000,
+        1799708400000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799708400000,
+        1799715600000,
+        "Performance Today with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1799715600000,
         1799730000000,
-        "WABE Classical · 24-hour service",
+        "Classical 24",
         "Weekly"
       ],
       [
         1799730000000,
+        1799762400000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799762400000,
+        1799769600000,
+        "Performance Today with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1799769600000,
+        1799794800000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799794800000,
+        1799802000000,
+        "Performance Today with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1799802000000,
         1799816400000,
-        "WABE Classical · 24-hour service",
+        "Classical 24",
         "Weekly"
       ]
     ],

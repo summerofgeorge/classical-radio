@@ -298,10 +298,11 @@
     "frequency": "90.9 FM",
     "zone": "America/Detroit",
     "url": "https://www.wrcjfm.org/",
-    "schedule": "https://www.wrcjfm.org/programs/the-morning-show-with-dave-wagner/",
+    "schedule": "https://www.wrcjfm.org/programs/",
     "adapter": "review",
     "partial": true,
-    "mixed": false
+    "mixed": false,
+    "note": "WRCJ mixes classical music and jazz. The guide covers weekday daytime shows and Sunday Baroque."
   },
   {
     "id": "wned",
@@ -953,7 +954,7 @@
     "url": "https://khfm.org/",
     "schedule": "https://khfm.org/weekly-schedule/",
     "staff": "https://khfm.org/on-air-hosts/",
-    "adapter": "review",
+    "adapter": "khfm",
     "partial": true,
     "mixed": false
   },
@@ -981,7 +982,7 @@
     "url": "https://www.classicalcalifornia.org/",
     "schedule": "https://www.classicalcalifornia.org/schedule",
     "staff": "https://www.classicalcalifornia.org/hosts",
-    "adapter": "review",
+    "adapter": "california",
     "shows": {
       "Classical California All-Night": "https://www.classicalcalifornia.org/shows/classical-california-all-night-kdfc",
       "Classical Music with Jennifer Miller Hammel": "https://www.classicalcalifornia.org/shows/classical-music-jennifer-miller-hammel",
@@ -1752,7 +1753,7 @@
     "zone": "America/New_York",
     "mixed": false,
     "partial": true,
-    "adapter": "review",
+    "adapter": "wcpe",
     "url": "https://theclassicalstation.org/",
     "schedule": "https://theclassicalstation.org/programs/",
     "note": "WCPE serves the Raleigh–Durham area. This guide lists the specialty programs with published start and end times.",
@@ -1831,7 +1832,7 @@
     "partial": true,
     "adapter": "review",
     "url": "https://wdav.org/",
-    "schedule": "https://wdav.org/listen/streaming-archive/",
+    "schedule": "https://wdav.org/programs/schedule/",
     "note": "WDAV serves the Charlotte area from Davidson College. Hours come from individual program pages. Some afternoon and weekend shows are missing.",
     "aliases": [
       "Charlotte"
@@ -1886,8 +1887,8 @@
     "partial": true,
     "adapter": "review",
     "url": "https://www.wabe.org/classical",
-    "schedule": "https://www.wabe.org/classical",
-    "note": "WABE identifies this as a round-the-clock classical service. The guide shows channel availability and selected specials. Individual hosts and program changes are not tracked.",
+    "schedule": "https://www.wabe.org/app/uploads/2026/09/WABE-Classical-Schedule-October-2026.pdf",
+    "note": "WABE Classical airs on HD2. Weekly times follow the station’s grid effective September 28, 2026. The Saturday opera series changes with the season and may run long.",
     "grid": "https://www.wabe.org/holidays/"
   },
   {

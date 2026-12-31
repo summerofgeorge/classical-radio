@@ -2,6 +2,7 @@ import { Temporal as T } from "@js-temporal/polyfill";
 import { load } from "cheerio";
 import { request } from "./http.js";
 import { relevant } from "./programs.js";
+import { california, khfm, wcpe } from "./recurring.js";
 import fs from "node:fs";
 const read = (name) => JSON.parse(fs.readFileSync("data/" + name + ".json"));
 export const date = (d, n = 0) =>
@@ -508,9 +509,12 @@ export async function collect(s, today) {
     zone = s.zone;
   let rows, rules, verified;
   const reviewed = read("reviewed")[s.id];
-  if (reviewed) {
+  if (s.adapter === "review") {
+    if (!reviewed) throw Error("Missing reviewed schedule");
     rules = reviewed.rules;
     verified = reviewed.checked;
+  } else if (s.adapter === "california") {
+    rules = await california(s.shows, html);
   } else if (s.adapter === "kuhf") {
     rows = [];
     for (let d = start; d <= end; d = date(d, 1))
@@ -555,6 +559,12 @@ export async function collect(s, today) {
     if (!branded && s.channelId && !page.includes(s.channelId))
       throw Error("Channel changed on station page");
     switch (s.adapter) {
+      case "khfm":
+        rules = khfm(page);
+        break;
+      case "wcpe":
+        rules = wcpe(page);
+        break;
       case "weta":
       case "wrr":
         rules = broadcastWeek(page, s.adapter);

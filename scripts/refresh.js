@@ -3,6 +3,7 @@ import { Temporal } from "@js-temporal/polyfill";
 import { collect, validate } from "./adapters.js";
 import { pool } from "./http.js";
 import { check } from "./check.js";
+import { monitor } from "./monitor.js";
 const get = (name, def) =>
   fs.existsSync("data/" + name + ".json")
     ? JSON.parse(fs.readFileSync("data/" + name + ".json"))
@@ -13,6 +14,7 @@ const save = (name, data) => {
   fs.renameSync(path + ".tmp", path);
 };
 const stations = get("stations"),
+  reviewed = get("reviewed"),
   sources = get("sources", {}),
   health = get("health", {});
 const selected = stations.filter(
@@ -25,6 +27,13 @@ async function refresh(s) {
     const today = Temporal.Now.plainDateISO(s.zone).toString();
     const next = await collect(s, today);
     validate(next.rows, old.rows);
+    if (s.adapter === "review") {
+      const result = await monitor(s, reviewed[s.id], old.monitor);
+      if (result) {
+        next.monitor = result;
+        console.log(s.code, "schedule monitor", result.status);
+      }
+    }
     sources[s.id] = next;
     ok++;
     console.log(s.code, next.rows.length);

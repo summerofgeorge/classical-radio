@@ -65,7 +65,11 @@
         "17:00",
         "From the Top"
       ]
-    ]
+    ],
+    "pdf": {
+      "url": "https://www.wpr.org/wp-content/uploads/2026/11/WPRCombinedSchedules_112026.pdf",
+      "sha256": "2c416bdb100675aa07144d9687553f329dc3a87c3eeee341922b23e3b96aa98f"
+    }
   },
   "wfmt": {
     "checked": "2026-12-31",
@@ -86,172 +90,30 @@
         "05:00",
         "10:00",
         "The Morning Show with Dave Wagner"
-      ]
-    ]
-  },
-  "khfm": {
-    "checked": "2026-12-31",
-    "rules": [
+      ],
       [
         "12345",
+        "10:00",
+        "14:00",
+        "Midday Music with Haley Taylor"
+      ],
+      [
+        "12345",
+        "14:00",
+        "18:00",
+        "The Drive-Time Elixir with Peter Whorf"
+      ],
+      [
+        "12345",
+        "18:00",
+        "19:00",
+        "Exploring Music with Bill McGlaughlin"
+      ],
+      [
+        "7",
         "06:00",
-        "09:00",
-        "Mornings with Tanya Cole"
-      ],
-      [
-        "12345",
-        "09:00",
-        "11:00",
-        "Performance Today"
-      ],
-      [
-        "12345",
-        "11:00",
-        "15:00",
-        "Mid-Days with Amy O’Brien"
-      ],
-      [
-        "12",
-        "15:00",
-        "19:00",
-        "Alexis in the Afternoons with Alexis Corbin"
-      ],
-      [
-        "12345",
-        "19:00",
-        "00:00",
-        "Weeknights with David Sinkus"
-      ],
-      [
-        "6",
-        "07:00",
-        "11:00",
-        "Saturday Mornings with Brent Stevens"
-      ],
-      [
-        "6",
-        "19:00",
-        "21:00",
-        "WFMT Orchestra Series"
-      ],
-      [
-        "7",
-        "07:00",
         "10:00",
-        "The Sacred Hours with Kathlene Ritch"
-      ],
-      [
-        "7",
-        "10:00",
-        "13:00",
         "Sunday Baroque with Suzanne Bona"
-      ],
-      [
-        "7",
-        "13:00",
-        "19:00",
-        "Sunday Afternoon with Brent Stevens"
-      ],
-      [
-        "7",
-        "19:00",
-        "20:00",
-        "From the Top"
-      ],
-      [
-        "7",
-        "20:00",
-        "22:00",
-        "Chicago Symphony Orchestra with Lisa Simeone"
-      ]
-    ]
-  },
-  "kusc": {
-    "checked": "2026-12-31",
-    "rules": [
-      [
-        "12345",
-        "00:00",
-        "04:00",
-        "Classical California All-Night"
-      ],
-      [
-        "12345",
-        "04:00",
-        "09:00",
-        "Classical Music with Jennifer Miller Hammel"
-      ],
-      [
-        "12345",
-        "09:00",
-        "12:00",
-        "Classical Music with Maggie Clennon Reberg"
-      ],
-      [
-        "12345",
-        "12:00",
-        "15:00",
-        "Classical Music with Alan Chapman"
-      ],
-      [
-        "12345",
-        "15:00",
-        "17:00",
-        "Classical Music with Dianne Nicolini"
-      ],
-      [
-        "1245",
-        "17:00",
-        "20:00",
-        "Classical Music with Brian Lauritzen"
-      ],
-      [
-        "3",
-        "17:00",
-        "19:00",
-        "Classical Music with Brian Lauritzen"
-      ],
-      [
-        "12345",
-        "20:00",
-        "00:00",
-        "Evening Music with Lara Downes"
-      ],
-      [
-        "67",
-        "00:00",
-        "07:00",
-        "Classical California All-Night"
-      ],
-      [
-        "7",
-        "07:00",
-        "09:00",
-        "A Joyful Noise with Brian Lauritzen"
-      ],
-      [
-        "7",
-        "11:00",
-        "19:00",
-        "Classical Music with Solomon Reynolds"
-      ],
-      [
-        "7",
-        "19:00",
-        "21:00",
-        "NorCal Sunday Night"
-      ],
-      [
-        "7",
-        "21:00",
-        "22:00",
-        "California Sings"
-      ],
-      [
-        "7",
-        "22:00",
-        "00:00",
-        "Classical California All-Night"
       ]
     ]
   },
@@ -330,7 +192,11 @@
         "18:00",
         "SymphonyCast"
       ]
-    ]
+    ],
+    "pdf": {
+      "url": "https://www.capradio.org/media/12276472/programschedulebw.pdf",
+      "sha256": "3046a131042ac3717c8bc3f0dea343f64e85e0a5554b17fc997f9203509f3734"
+    }
   },
   "klef": {
     "checked": "2026-12-31",
@@ -357,47 +223,6 @@
         "17:00",
         "19:00",
         "Allegro Driving Time"
-      ]
-    ]
-  },
-  "wcpe": {
-    "checked": "2026-12-31",
-    "rules": [
-      [
-        "7",
-        "08:00",
-        "12:00",
-        "Great Sacred Music"
-      ],
-      [
-        "7",
-        "18:00",
-        "21:00",
-        "Preview!"
-      ],
-      [
-        "7",
-        "21:00",
-        "00:00",
-        "Peaceful Reflections"
-      ],
-      [
-        "1",
-        "19:00",
-        "20:00",
-        "Drop the Needle"
-      ],
-      [
-        "1",
-        "20:00",
-        "22:00",
-        "Monday Night at the Symphony"
-      ],
-      [
-        "4",
-        "19:00",
-        "22:00",
-        "Thursday Night Opera House"
       ]
     ]
   },
@@ -539,10 +364,136 @@
     "checked": "2026-12-31",
     "rules": [
       [
-        "1234567",
+        "12345",
         "00:00",
+        "09:00",
+        "Classical 24"
+      ],
+      [
+        "12345",
+        "09:00",
+        "11:00",
+        "Performance Today with Valerie Kahler"
+      ],
+      [
+        "12345",
+        "11:00",
+        "18:00",
+        "Classical 24"
+      ],
+      [
+        "12345",
+        "18:00",
+        "20:00",
+        "Performance Today with Valerie Kahler"
+      ],
+      [
+        "12345",
+        "20:00",
         "00:00",
-        "WABE Classical · 24-hour service"
+        "Classical 24"
+      ],
+      [
+        "67",
+        "00:00",
+        "08:00",
+        "Classical 24"
+      ],
+      [
+        "6",
+        "08:00",
+        "09:00",
+        "Classical Guitar Alive!"
+      ],
+      [
+        "7",
+        "08:00",
+        "09:00",
+        "With Heart and Voice"
+      ],
+      [
+        "67",
+        "09:00",
+        "11:00",
+        "Performance Today Weekend with Valerie Kahler"
+      ],
+      [
+        "6",
+        "11:00",
+        "13:00",
+        "Saturday Cinema with Lynne Warfel"
+      ],
+      [
+        "7",
+        "11:00",
+        "13:00",
+        "Living Classical with Tyler Kline"
+      ],
+      [
+        "6",
+        "13:00",
+        "17:00",
+        "Saturday opera"
+      ],
+      [
+        "7",
+        "13:00",
+        "17:00",
+        "Sunday Baroque"
+      ],
+      [
+        "6",
+        "17:00",
+        "18:00",
+        "From the Top"
+      ],
+      [
+        "7",
+        "17:00",
+        "18:00",
+        "Classical Guitar Alive!"
+      ],
+      [
+        "6",
+        "18:00",
+        "20:00",
+        "Atlanta Symphony Orchestra with Lois Reitzes"
+      ],
+      [
+        "7",
+        "18:00",
+        "20:00",
+        "SymphonyCast"
+      ],
+      [
+        "6",
+        "20:00",
+        "21:00",
+        "Millennium of Music"
+      ],
+      [
+        "7",
+        "20:00",
+        "21:00",
+        "With Heart and Voice"
+      ],
+      [
+        "6",
+        "21:00",
+        "23:00",
+        "Concierto"
+      ],
+      [
+        "7",
+        "21:00",
+        "23:00",
+        "Pipedreams"
+      ],
+      [
+        "67",
+        "23:00",
+        "00:00",
+        "Classical 24"
       ]
     ]
   },

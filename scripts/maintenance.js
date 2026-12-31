@@ -1,4 +1,15 @@
 import { geography } from "../src/geography.js";
+// One station per day for the cloud reviewer, in Eastern time. Keep these
+// separate from machine checks that read pages or compare PDFs directly.
+const reviewDays = {
+  wfmt: "Monday",
+  wrcj: "Tuesday",
+  kvod: "Wednesday",
+  wdav: "Thursday",
+  wabe: "Friday",
+  wcri: "Saturday",
+  wipr: "Sunday",
+};
 // A fixed watchlist lets a missing market surface even if its last
 // service disappears from the registry. Include both cities on a simulcast.
 export const watchlist = {
@@ -90,6 +101,7 @@ export function maintenance(
   const result = {
     lastAutomaticCheck: latest ? new Date(latest).toISOString() : null,
     services: stations.length,
+    automated: stations.filter((s) => s.adapter !== "review").length,
     listings: events.length,
     coverage: coverage(stations, upcoming),
     manual: [],
@@ -103,10 +115,39 @@ export function maintenance(
     const age = (now - Date.parse(verified)) / hour;
     const manual = adapter === "review";
     const failures = s.error ? sources[s.id]?.failures || 1 : 0;
-    if (manual)
-      result.manual.push({ code, checked: verified, source: s.schedule });
+    const monitor = manual && sources[s.id]?.monitor;
+    if (manual) {
+      result.manual.push({
+        code,
+        checked: verified,
+        source: s.schedule,
+        reviewDay: reviewDays[s.id],
+        ...(monitor
+          ? {
+              monitor: {
+                status: monitor.status,
+                checked: monitor.checked,
+                url: monitor.url,
+                changes: monitor.changes,
+                failures: monitor.failures,
+              },
+            }
+          : {}),
+      });
+    }
     if (failures) result.retained.push({ code, failures, verified });
     const reasons = [];
+    if (monitor) {
+      if (monitor.status === "changed")
+        reasons.push("published schedule changed or needs review");
+      if (monitor.failures >= 3)
+        reasons.push("schedule monitor repeatedly unavailable");
+      if (
+        !Number.isFinite(Date.parse(monitor.checked)) ||
+        now - Date.parse(monitor.checked) > 48 * hour
+      )
+        reasons.push("schedule monitor overdue");
+    }
     if (!Number.isFinite(age)) reasons.push("missing verification");
     else if (manual && age >= 30 * 24) reasons.push("review due");
     else if (!manual && age >= 36) reasons.push("overdue collection");

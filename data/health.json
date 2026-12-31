@@ -236,12 +236,10 @@
   },
   "khfm": {
     "checked": "2026-12-31T12:17:05.558Z",
-    "reviewChecked": "2026-12-31T12:17:05.558Z",
     "issue": "Web player only"
   },
   "kusc": {
     "checked": "2026-12-31T12:17:05.558Z",
-    "reviewChecked": "2026-12-31T12:17:05.558Z",
     "issue": "Web player only"
   },
   "kpbs": {
@@ -411,7 +409,6 @@
   },
   "wcpe": {
     "checked": "2026-12-31T13:10:36.999Z",
-    "reviewChecked": "2026-12-31T13:10:36.999Z",
     "issue": "Web player only"
   },
   "king": {
