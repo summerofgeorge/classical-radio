@@ -981,5 +981,24 @@
     "channelId": "5ca7516b-903f-4012-8187-a71d7addd385",
     "partial": false,
     "mixed": false
+  },
+  {
+    "id": "khfm",
+    "code": "KHFM",
+    "name": "Classical KHFM",
+    "city": "Albuquerque",
+    "state": "NM",
+    "country": "US",
+    "region": "West",
+    "lat": 35.08,
+    "lng": -106.65,
+    "frequency": "95.5 FM",
+    "zone": "America/Denver",
+    "url": "https://khfm.org/",
+    "schedule": "https://khfm.org/weekly-schedule/",
+    "staff": "https://khfm.org/team/tanya-cole/",
+    "adapter": "review",
+    "partial": true,
+    "mixed": false
   }
 ]

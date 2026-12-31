@@ -1,5 +1,6 @@
 // Editorial matches are scoped to the producing service. Generic host credits do not qualify.
 const origins = {
+  khfm: /^Mornings with Tanya Cole$/,
   wclv: /^Classical Music with (Jacqueline Gerber|Mark Satola|John Mills|Bill O.Connell)$|^Dinner Classics with Bill|^Symphony at Seven with John|^WCLV Sunday Morning|^If It Ain.t Baroque|^Innovations with Mark|^Lunchtime with The Cleveland Orchestra|^The Cleveland Orchestra on the Radio/i,
   wosa: /^Classical Music with (Christopher Purdy|Jennifer Hambrick)$|^The American Sound$/i,
   wysu: /^Classical Music with Jenny Tullis$/i,
