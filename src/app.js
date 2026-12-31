@@ -417,7 +417,7 @@ function listing(e, alts = [], near) {
  <div class="program"><div class="byline">${tag(p)}${p.provider && p.provider !== s.code ? esc(p.provider) : p.tags[0] !== "General" ? esc(p.tags[0]) : ""}${flags(s)}</div>
  <h3>${eventButton(e)}</h3>${p.host ? `<div class="host">with ${hostButton(p)}</div>` : ""}
  ${alts.length ? `<details><summary>${alts.length + 1} stations · compare sources</summary><p>Matching series and time. Episodes and audio can differ.</p>${[e, ...alts].map((x) => `<div class="alt">${station(x.s)} ${esc(x.s.city)} ${eventButton(x, "Details", "link")} ${listen(x.s)}</div>`).join("")}</details>` : ""}</div>
- <div class="place"><div>${station(s)} <span>${esc(s.frequency)}</span></div>${esc(locationLabel(s))}${near ? " · " + Math.round(distance(s, near)) + " mi" : ""}</div>
+ <div class="place"><div>${station(s)} <span>${esc(s.frequency)}</span></div><div class="stationName">${esc(s.name)}</div>${esc(locationLabel(s))}${near ? " · " + Math.round(distance(s, near)) + " mi" : ""}</div>
  <div class="tune">${on(e) ? listen(s) : e.a > now ? button("ics", "+ Calendar", "secondary", `data-id="${e.id}"`) : eventButton(e, "Details", "link")}${favorite(s.id, s.code)}</div></article>`;
 }
 function listHTML(hits, near) {
@@ -488,7 +488,7 @@ function results() {
     holder.innerHTML = '<p class="note">' + esc(note) + "</p>" + empty();
     return;
   }
-  holder.innerHTML = `<p class="note">${esc(note)} Scheduled times may change. <span class="tip">${view === "map" ? "Markers show service cities, not FM range." : "Open a program for sources and station links."}</span></p><div id="content"></div>`;
+  holder.innerHTML = `<p class="note">${esc(note)} Times come from station schedules. Live broadcasts may differ. <span class="tip">${view === "map" ? "Markers show service cities, not FM range." : "Open a program for sources and station links."}</span></p><div id="content"></div>`;
   if ($("#frontMap")) showMap(hits, near);
   if (view === "grid") showGrid(result);
   else if (view !== "map") $("#content").innerHTML = listHTML(hits, near);
@@ -578,7 +578,7 @@ async function showMap(hits, near) {
         }));
         marker.bindPopup(
           () =>
-            `<div class="popup"><b>${station(s)} · ${esc(locationLabel(s))}</b><div>${dayLabel(at.a)} · ${time(at.a)} – ${time(at.b)}</div>${eventButton(at)} ${tag(at.p)}<p>Now · ${esc(live?.p.title || "No listed classical program")}</p>${listen(s)} ${favorite(s.id, s.code)}</div>`,
+            `<div class="popup"><b>${station(s)} · ${esc(s.name)}</b><div>${esc(locationLabel(s))}</div><div>${dayLabel(at.a)} · ${time(at.a)} – ${time(at.b)}</div>${eventButton(at)} ${tag(at.p)}<p>Now · ${esc(live?.p.title || "No listed classical program")}</p>${listen(s)} ${favorite(s.id, s.code)}</div>`,
         );
         layer.addLayer(marker);
       }
@@ -702,7 +702,7 @@ function showDialog(title, body) {
   dialog.querySelector("button").focus({ preventScroll: true });
 }
 function links(s) {
-  return `<div class="line">${ext(s.url, "Station website", `data-site="${s.id}"`)}${ext(s.schedule, "Official schedule")}${s.staff ? ext(s.staff, "Station programs & people") : ""}</div>`;
+  return `<div class="line">${ext(s.url, "Station website", `data-site="${s.id}"`)}${ext(s.schedule, "Official schedule")}${s.grid ? ext(s.grid, "Weekly schedule (PDF)") : ""} ${s.staff ? ext(s.staff, "Station programs & people") : ""}</div>`;
 }
 function stationDetail(s) {
   const live = current(s),
@@ -771,7 +771,7 @@ function directory() {
     shown
       .map(
         (s) =>
-          `<article class="directory"><div><h3>${station(s)} ${esc(s.frequency)}</h3>${esc(s.name)} · ${esc(locationLabel(s))}${links(s)}</div><div><b>${status(s)} · ${s.verified?.slice(0, 10) || "—"}</b><small>${s.count} listings · ${s.count - s.unknown} classified · ${s.gaps} source gaps</small><small>${s.health?.audio ? "Audio header received" : esc(s.health?.issue || "Unchecked")} · ${s.health?.checked?.slice(0, 10) || "—"}</small>${s.streamSource ? ext(s.streamSource, "Stream source") : ""}</div><div class="tune">${listen(s)} ${favorite(s.id, s.code)}</div></article>`,
+          `<article class="directory"><div><h3>${station(s)} ${esc(s.frequency)}</h3>${esc(s.name)} · ${esc(locationLabel(s))}${links(s)}</div><div><b>${status(s)} · ${s.verified?.slice(0, 10) || "—"}</b><small>${s.count} listings · ${s.count - s.unknown} classified · ${s.gaps} source gaps</small><small>${s.health?.audio ? "Audio header received" : !s.stream ? "Station player only" : s.health?.issue === "robots disallows" ? "Automated stream check unavailable" : "Stream not confirmed"} · ${s.health?.checked?.slice(0, 10) || "—"}</small>${s.streamSource ? ext(s.streamSource, "Stream source") : ""}</div><div class="tune">${listen(s)} ${favorite(s.id, s.code)}</div></article>`,
       )
       .join("");
 }

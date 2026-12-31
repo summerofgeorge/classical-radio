@@ -1516,3 +1516,17 @@ dialog::backdrop {
     line-height: 1.2;
   }
 }
+
+.stationName {
+  font-size: 14px;
+  line-height: 1.35;
+  color: var(--ink);
+}
+@media (max-width: 720px) {
+  .place {
+    row-gap: 4px;
+  }
+  .place .stationName {
+    color: var(--muted);
+  }
+}

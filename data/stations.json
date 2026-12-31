@@ -605,7 +605,8 @@
     "adapter": "cadence",
     "channelId": "3adfc9d0-293b-4f41-80b5-a6e9a1c71385",
     "partial": false,
-    "mixed": false
+    "mixed": false,
+    "staff": "https://www.classicalwcrb.org/meet-the-crb-staff"
   },
   {
     "id": "wwfm",
@@ -861,7 +862,7 @@
   },
   {
     "id": "kc",
-    "code": "KC",
+    "code": "KWJC",
     "name": "Classical KC",
     "city": "Kansas City",
     "state": "MO",
@@ -959,7 +960,8 @@
     "schedule": "https://www.allclassical.org/programs/program-schedule/",
     "adapter": "portland",
     "partial": false,
-    "mixed": false
+    "mixed": false,
+    "staff": "https://www.allclassical.org/about/program-hosts/"
   },
   {
     "id": "hpr2",
@@ -980,7 +982,8 @@
     "adapter": "cadence",
     "channelId": "5ca7516b-903f-4012-8187-a71d7addd385",
     "partial": false,
-    "mixed": false
+    "mixed": false,
+    "staff": "https://www.hawaiipublicradio.org/hpr-2-your-home-for-classical-music"
   },
   {
     "id": "khfm",
@@ -996,7 +999,7 @@
     "zone": "America/Denver",
     "url": "https://khfm.org/",
     "schedule": "https://khfm.org/weekly-schedule/",
-    "staff": "https://khfm.org/team/tanya-cole/",
+    "staff": "https://khfm.org/on-air-hosts/",
     "adapter": "review",
     "partial": true,
     "mixed": false
@@ -1082,5 +1085,27 @@
     "streamSource": "https://www.kcbx.org/kcbx-radio-schedules",
     "channelId": "27ee16d6-183b-4e78-bac2-c896bec6fd64",
     "adapter": "cadence"
+  },
+  {
+    "id": "kxpr",
+    "code": "KXPR",
+    "name": "CapRadio Music",
+    "city": "Sacramento",
+    "state": "CA",
+    "country": "US",
+    "region": "West",
+    "lat": 38.58,
+    "lng": -121.49,
+    "frequency": "88.9 FM",
+    "zone": "America/Los_Angeles",
+    "url": "https://www.capradio.org/music/classical",
+    "schedule": "https://www.capradio.org/schedule",
+    "staff": "https://www.capradio.org/classical/classical-music/",
+    "grid": "https://www.capradio.org/media/12276472/programschedulebw.pdf",
+    "streamSource": "https://www.capradio.org/stream/listen-live",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/KXPR.mp3",
+    "adapter": "review",
+    "partial": true,
+    "mixed": true
   }
 ]

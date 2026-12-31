@@ -1,8 +1,12 @@
 // Editorial matches are scoped to the producing service. Generic host credits do not qualify.
 const origins = {
   kcbx: /^KCBX in Concert$/i,
-  khfm: /^Mornings with Tanya Cole$/,
-  wclv: /^Classical Music with (Jacqueline Gerber|Mark Satola|John Mills|Bill O.Connell)$|^Dinner Classics with Bill|^Symphony at Seven with John|^WCLV Sunday Morning|^If It Ain.t Baroque|^Innovations with Mark|^Lunchtime with The Cleveland Orchestra|^The Cleveland Orchestra on the Radio/i,
+  khfm: /^(Mornings with Tanya Cole|Mid-Days with Amy O'Brien|Weeknights with David Sinkus|(Saturday Mornings|Sunday Afternoon) with Brent Stevens|The Sacred Hours with Kathlene Ritch|Alexis in the Afternoons with Alexis Corbin)$/,
+  hpr2: /^(Morning Caf[eé]\/Morning Concert|Classical Pacific|Evening Concert|Howard's Day Off|Sunday Brunch with Gene Schiller)$/i,
+  wcrb: /^(Mornings with David O'Leary|Mid-Days with Edyn-Mae Stevenson|Afternoons with Greg Ferrisi|Evenings with Cathy Fuller|Classical Music with (Katie Ladrigan|Jamie Kmak)|The Bach Hour with Brian McCreath|In Concert)$/,
+  kqac: /^(Andrea Murray|Leb Borgerson|Warren Black|Brandi Parisi|Christa Wessel|John Burk|Dylan Bodnarick|John Pitman|Played in Oregon)$/,
+  kxpr: /^Classical Music with (Mike Nelson|Jennifer Reason|Victor Forman)$/,
+  wclv: /^Ovations$|^Classical Music with (Jacqueline Gerber|Mark Satola|John Mills|Bill O.Connell)$|^Dinner Classics with Bill|^Symphony at Seven with John|^WCLV Sunday Morning|^If It Ain.t Baroque|^Innovations with Mark|^Lunchtime with The Cleveland Orchestra|^The Cleveland Orchestra on the Radio/i,
   wosa: /^Classical Music with (Christopher Purdy|Jennifer Hambrick)$|^The American Sound$/i,
   wysu: /^Classical Music with Jenny Tullis$/i,
   wguc: /^(Mornings with Brian O.Donnell|Middays with Elaine Diehl|Evenings with Megan Lavilla|Cincinnati Spotlight)$/i,
@@ -22,6 +26,30 @@ const origins = {
 const apm = "American Public Media",
   wfmt = "WFMT Radio Network";
 const shows = [
+  [
+    /^Anytime Classical$/i,
+    "Anytime Classical",
+    "Classical Music Indy",
+    "A syndicated classical music service from Indianapolis.",
+    "National",
+    "https://classicalmusicindy.org/about-anytime-classical/",
+  ],
+  [
+    /^(The )?WFMT Orchestra Series$/i,
+    "WFMT Orchestra Series",
+    wfmt,
+    "Orchestra concerts from the United States and abroad.",
+    "National",
+    "https://radionetwork.wfmt.com/programs/wfmt-orchestra-series/",
+  ],
+  [
+    /^Chicago Symphony Orchestra Radio Broadcasts$|^Chicago Symphony( Orchestra)? with Lisa Simeone$/i,
+    "Chicago Symphony Orchestra Radio Broadcasts",
+    wfmt,
+    "The weekly Chicago Symphony Orchestra series hosted by Lisa Simeone.",
+    "National",
+    "https://radionetwork.wfmt.com/programs/chicago-symphony-orchestra-radio-broadcasts/",
+  ],
   [
     /^Performance Today Weekend/i,
     "Performance Today Weekend",
@@ -59,7 +87,7 @@ const shows = [
     "Music of the Baroque and early music eras with Suzanne Bona.",
   ],
   [
-    /^((The )?Metropolitan Opera|The Met Opera|The Met Saturday Matinee)/i,
+    /^((The )?Metropolitan Opera|The Metropolitain Opera|The Met Opera|The Met Saturday Matinee)/i,
     "Metropolitan Opera",
     "Metropolitan Opera",
     "Opera from the Metropolitan Opera radio network.",
@@ -129,7 +157,7 @@ const shows = [
     "Medieval, Renaissance and Baroque music.",
   ],
   [
-    /^Chamber Music Society of Lincoln Center/i,
+    /^(The )?Chamber Music Society of Lincoln Center/i,
     "Chamber Music Society of Lincoln Center",
     wfmt,
     "Chamber music from Lincoln Center.",
@@ -152,6 +180,8 @@ const shows = [
     "New York Philharmonic This Week",
     wfmt,
     "Concert highlights from New York.",
+    "National",
+    "https://radionetwork.wfmt.com/programs/the-new-york-philharmonic-this-week/",
   ],
   [
     /^Collector.?s.?.? Corner/i,
@@ -245,7 +275,8 @@ export function program(s, raw) {
     series = "";
   const known = shows.find((x) => x[0].test(label));
   if (known) {
-    const [, name, network, summary, kind] = known;
+    const [, name, network, summary, kind, credit] = known;
+    if (credit) evidence = credit;
     origin = kind || "National";
     provider = network;
     description = summary;
@@ -280,6 +311,46 @@ export function program(s, raw) {
     provider = s.code;
     confidence = "Station evidence";
     evidence = s.staff || s.schedule;
+    if (s.id === "hpr2") {
+      const credits = {
+        "Classical Pacific": [
+          "classical-pacific",
+          "Sharene Taba",
+          "A Hawaiʻi perspective on classical music, from early works to new compositions.",
+        ],
+        "Evening Concert": [
+          "evening-concert",
+          "",
+          "Classical recordings and previews of concerts in Hawaiʻi.",
+        ],
+        "Howard's Day Off": [
+          "howards-day-off",
+          "Howard Dicus",
+          "Howard Dicus explores themes through recordings from his own library.",
+        ],
+        "Sunday Brunch": [
+          "sunday-brunch-with-gene-schiller",
+          "Gene Schiller",
+          "Sunday requests from Hawaiʻi Public Radio listeners.",
+        ],
+        "Morning Cafe/Morning Concert": [
+          "morning-cafe-morning-concert",
+          "Gene Schiller",
+          "A themed morning program from Hawaiʻi Public Radio.",
+        ],
+      };
+      const info = credits[title.replace("é", "e")];
+      if (info) {
+        evidence = "https://www.hawaiipublicradio.org/show/" + info[0];
+        host = info[1];
+        description = info[2];
+      }
+    }
+    if (s.id === "wclv" && title === "Ovations") {
+      evidence = "https://www.ideastream.org/show/ovations";
+      description =
+        "Recordings of performers who live and work in Northeast Ohio.";
+    }
     if (s.id === "wclv" && /Cleveland Orchestra on the Radio/i.test(label)) {
       description = "Hear the Cleveland Orchestra in WCLV’s concert series.";
       evidence = "https://www.ideastream.org/wclv/cleveland-orchestra";
@@ -290,6 +361,25 @@ export function program(s, raw) {
       evidence = "https://www.discoverclassical.org/program.php?p=livelocal";
     }
     if (s.id === "wsmr") evidence = s.schedule;
+  }
+  if (
+    !known &&
+    /^(The )?(Chicago Symphony( Orchestra)?( Concert)?|New York Philharmonic( Orchestra| Concerts)?)$/i.test(
+      label,
+    ) &&
+    !["wfmt", "wqxr"].includes(s.id)
+  ) {
+    origin = "National";
+    provider = wfmt;
+    confidence = "Likely · orchestra name only";
+    const cs = /Chicago/.test(label);
+    evidence =
+      "https://radionetwork.wfmt.com/programs/" +
+      (cs
+        ? "chicago-symphony-orchestra-radio-broadcasts/"
+        : "the-new-york-philharmonic-this-week/");
+    description =
+      "The station names the orchestra. The network series is a likely match, but the broadcast and episode aren’t confirmed.";
   }
   if (s.id === "kcbx" && origin === "Local") {
     evidence = "https://www.kcbx.org/show/kcbx-in-concert";

@@ -231,3 +231,19 @@ test("KUSC and KDFC share one regional schedule with two service cities", () => 
       ),
   );
 });
+
+test("Production follows the specific show, independently of geography", () => {
+  const data = JSON.parse(fs.readFileSync("dist/radio.json"));
+  const find = (station, title) =>
+    program(data.stations.find((s) => s.id === station), title);
+  assert.equal(find("hpr2", "Classical Pacific")?.origin, "Local");
+  assert.equal(find("hpr2", "Classical 24")?.origin, "National");
+  assert.equal(find("khfm", "Weeknights with David Sinkus")?.origin, "Local");
+  assert.equal(find("khfm", "Sunday Baroque")?.origin, "National");
+  assert.ok(
+    find("wbaa", "Anytime Classical")?.evidence.includes(
+      "classicalmusicindy.org",
+    ),
+  );
+  assert.equal(find("kxpr", "Classical Music with Victor Forman")?.origin, "Local");
+});

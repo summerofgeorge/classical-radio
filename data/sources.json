@@ -32215,5 +32215,262 @@
       ]
     ],
     "verified": "2026-12-31T12:07:56.990Z"
+  },
+  "kxpr": {
+    "rows": [
+      [
+        1798617600000,
+        1798639200000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1798639200000,
+        1798653600000,
+        "Classical Music with Mike Nelson",
+        "Weekly"
+      ],
+      [
+        1798653600000,
+        1798668000000,
+        "Classical Music with Jennifer Reason",
+        "Weekly"
+      ],
+      [
+        1798668000000,
+        1798686000000,
+        "Classical Music with Victor Forman",
+        "Weekly"
+      ],
+      [
+        1798704000000,
+        1798725600000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1798725600000,
+        1798740000000,
+        "Classical Music with Mike Nelson",
+        "Weekly"
+      ],
+      [
+        1798740000000,
+        1798754400000,
+        "Classical Music with Jennifer Reason",
+        "Weekly"
+      ],
+      [
+        1798754400000,
+        1798772400000,
+        "Classical Music with Victor Forman",
+        "Weekly"
+      ],
+      [
+        1798790400000,
+        1798812000000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1798812000000,
+        1798826400000,
+        "Classical Music with Mike Nelson",
+        "Weekly"
+      ],
+      [
+        1798826400000,
+        1798840800000,
+        "Classical Music with Jennifer Reason",
+        "Weekly"
+      ],
+      [
+        1798840800000,
+        1798858800000,
+        "Classical Music with Victor Forman",
+        "Weekly"
+      ],
+      [
+        1798876800000,
+        1798905600000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1798905600000,
+        1798912800000,
+        "Saturday Cinema",
+        "Weekly"
+      ],
+      [
+        1798963200000,
+        1798988400000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1798988400000,
+        1799002800000,
+        "Sunday Baroque",
+        "Weekly"
+      ],
+      [
+        1799002800000,
+        1799010000000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799010000000,
+        1799013600000,
+        "Chamber Music Society of Lincoln Center",
+        "Weekly"
+      ],
+      [
+        1799017200000,
+        1799020800000,
+        "From the Top",
+        "Weekly"
+      ],
+      [
+        1799020800000,
+        1799028000000,
+        "SymphonyCast",
+        "Weekly"
+      ],
+      [
+        1799049600000,
+        1799071200000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799071200000,
+        1799085600000,
+        "Classical Music with Mike Nelson",
+        "Weekly"
+      ],
+      [
+        1799085600000,
+        1799100000000,
+        "Classical Music with Jennifer Reason",
+        "Weekly"
+      ],
+      [
+        1799100000000,
+        1799118000000,
+        "Classical Music with Victor Forman",
+        "Weekly"
+      ],
+      [
+        1799136000000,
+        1799157600000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799157600000,
+        1799172000000,
+        "Classical Music with Mike Nelson",
+        "Weekly"
+      ],
+      [
+        1799172000000,
+        1799186400000,
+        "Classical Music with Jennifer Reason",
+        "Weekly"
+      ],
+      [
+        1799186400000,
+        1799204400000,
+        "Classical Music with Victor Forman",
+        "Weekly"
+      ],
+      [
+        1799222400000,
+        1799244000000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799244000000,
+        1799258400000,
+        "Classical Music with Mike Nelson",
+        "Weekly"
+      ],
+      [
+        1799258400000,
+        1799272800000,
+        "Classical Music with Jennifer Reason",
+        "Weekly"
+      ],
+      [
+        1799272800000,
+        1799290800000,
+        "Classical Music with Victor Forman",
+        "Weekly"
+      ],
+      [
+        1799308800000,
+        1799330400000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799330400000,
+        1799344800000,
+        "Classical Music with Mike Nelson",
+        "Weekly"
+      ],
+      [
+        1799344800000,
+        1799359200000,
+        "Classical Music with Jennifer Reason",
+        "Weekly"
+      ],
+      [
+        1799359200000,
+        1799377200000,
+        "Classical Music with Victor Forman",
+        "Weekly"
+      ],
+      [
+        1799395200000,
+        1799416800000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799416800000,
+        1799431200000,
+        "Classical Music with Mike Nelson",
+        "Weekly"
+      ],
+      [
+        1799431200000,
+        1799445600000,
+        "Classical Music with Jennifer Reason",
+        "Weekly"
+      ],
+      [
+        1799445600000,
+        1799463600000,
+        "Classical Music with Victor Forman",
+        "Weekly"
+      ],
+      [
+        1799481600000,
+        1799510400000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799510400000,
+        1799517600000,
+        "Saturday Cinema",
+        "Weekly"
+      ]
+    ],
+    "verified": "2026-12-31"
   }
 }

@@ -254,5 +254,82 @@
         "Classical California All-Night"
       ]
     ]
+  },
+  "kxpr": {
+    "checked": "2026-12-31",
+    "rules": [
+      [
+        "12345",
+        "00:00",
+        "06:00",
+        "Classical 24"
+      ],
+      [
+        "12345",
+        "06:00",
+        "10:00",
+        "Classical Music with Mike Nelson"
+      ],
+      [
+        "12345",
+        "10:00",
+        "14:00",
+        "Classical Music with Jennifer Reason"
+      ],
+      [
+        "12345",
+        "14:00",
+        "19:00",
+        "Classical Music with Victor Forman"
+      ],
+      [
+        "6",
+        "00:00",
+        "08:00",
+        "Classical 24"
+      ],
+      [
+        "6",
+        "08:00",
+        "10:00",
+        "Saturday Cinema"
+      ],
+      [
+        "7",
+        "00:00",
+        "07:00",
+        "Classical 24"
+      ],
+      [
+        "7",
+        "07:00",
+        "11:00",
+        "Sunday Baroque"
+      ],
+      [
+        "7",
+        "11:00",
+        "13:00",
+        "Classical 24"
+      ],
+      [
+        "7",
+        "13:00",
+        "14:00",
+        "Chamber Music Society of Lincoln Center"
+      ],
+      [
+        "7",
+        "15:00",
+        "16:00",
+        "From the Top"
+      ],
+      [
+        "7",
+        "16:00",
+        "18:00",
+        "SymphonyCast"
+      ]
+    ]
   }
 }

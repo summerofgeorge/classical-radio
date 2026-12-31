@@ -57,6 +57,7 @@ if (process.env.HEAD_CHECK !== "skip") {
     selected.filter(
       (s) =>
         !health[s.id] ||
+        (s.adapter === "review" && !health[s.id].reviewChecked) ||
         Date.now() - Date.parse(health[s.id].checked) > 20 * 3600000,
     ),
   );

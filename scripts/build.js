@@ -14,9 +14,15 @@ let latest = 0;
 if (stations.length !== new Set(stations.map((s) => s.id)).size)
   throw Error("Duplicate ID");
 for (const s of stations) {
-  for (let url of [s.url, s.schedule, s.stream, s.streamSource, s.staff].filter(
-    Boolean,
-  ))
+  for (let url of [
+    s.url,
+    s.schedule,
+    s.stream,
+    s.streamSource,
+    s.staff,
+    s.grid,
+    ...Object.values(s.shows || {}),
+  ].filter(Boolean))
     if (new URL(url).protocol !== "https:") throw Error("Bad URL");
   if (
     !s.schedule ||
@@ -67,7 +73,12 @@ for (const s of stations) {
       unknown,
       gaps,
       verified || "unverified",
-      error || "OK",
+      error ||
+        (s.health?.reviewLinkProblem
+          ? "Review link · " + s.health.reviewLinkProblem
+          : s.adapter === "review"
+            ? "Manual"
+            : "OK"),
       s.health?.audio ? "audio header" : s.health?.issue || "unchecked",
     ].join(" | "),
   );

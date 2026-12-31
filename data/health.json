@@ -69,7 +69,9 @@
     "audio": true
   },
   "wrcj": {
-    "checked": "2026-12-31T11:41:52.342Z",
+    "checked": "2026-12-31T12:17:05.557Z",
+    "reviewChecked": "2026-12-31T12:17:05.557Z",
+    "reviewLinkProblem": "HTTP 429",
     "issue": "Web player only"
   },
   "wned": {
@@ -113,11 +115,14 @@
     "issue": "HTTP 405"
   },
   "wfmt": {
-    "checked": "2026-12-31T11:41:55.014Z",
+    "checked": "2026-12-31T12:17:05.558Z",
+    "reviewChecked": "2026-12-31T12:17:05.558Z",
+    "reviewLinkProblem": "HTTP 403",
     "issue": "Web player only"
   },
   "wpr": {
-    "checked": "2026-12-31T11:41:55.014Z",
+    "checked": "2026-12-31T12:17:05.558Z",
+    "reviewChecked": "2026-12-31T12:17:05.558Z",
     "mime": "audio/mpeg",
     "audio": true
   },
@@ -230,11 +235,13 @@
     "audio": true
   },
   "khfm": {
-    "checked": "2026-12-31T11:55:58.907Z",
+    "checked": "2026-12-31T12:17:05.558Z",
+    "reviewChecked": "2026-12-31T12:17:05.558Z",
     "issue": "Web player only"
   },
   "kusc": {
-    "checked": "2026-12-31T12:07:57.003Z",
+    "checked": "2026-12-31T12:17:05.558Z",
+    "reviewChecked": "2026-12-31T12:17:05.558Z",
     "issue": "Web player only"
   },
   "kpbs": {
@@ -246,5 +253,11 @@
     "checked": "2026-12-31T12:07:57.003Z",
     "mime": "audio/mpeg",
     "audio": true
+  },
+  "kxpr": {
+    "checked": "2026-12-31T12:17:06.727Z",
+    "reviewChecked": "2026-12-31T12:17:06.727Z",
+    "audio": false,
+    "issue": "robots disallows"
   }
 }

@@ -5,6 +5,22 @@ export async function check(stations) {
     stations,
     async (s) => {
       const item = (status[s.id] = { checked: new Date().toISOString() });
+      if (s.adapter === "review") {
+        item.reviewChecked = item.checked;
+        for (const source of [s.schedule, s.grid].filter(Boolean)) {
+          try {
+            await request(source, "HEAD");
+          } catch (e) {
+            item.reviewLinkProblem = e.message.slice(0, 100);
+            console.warn(
+              "::warning::" +
+                s.code +
+                " manual schedule link could not be confirmed: " +
+                item.reviewLinkProblem,
+            );
+          }
+        }
+      }
       if (s.stream)
         try {
           const response = await request(s.stream, "HEAD");

@@ -4,6 +4,8 @@ The directory at [Classical Radio Watch](https://classicalradio.stringfestanalyt
 
 [Classical California](https://www.classicalcalifornia.org/articles/classical-californias-kdfc-is-the-1-music-station-in-san-francisco-in) broadcasts a shared schedule on KUSC Los Angeles and KDFC San Francisco. The guide counts that service once. Both cities have pins and can be used in distance searches. Check individual show pages in the station registry for hours. Saturday opera overruns and other variable slots are omitted.
 
+Sacramento’s [CapRadio Music](https://www.capradio.org/schedule) combines classical music and jazz. The [printable guide](https://www.capradio.org/media/12276472/programschedulebw.pdf) is dated January 2025 and still linked by the broadcaster. Its weekday hosts also appear on the [music page](https://www.capradio.org/classical/classical-music/). Review this partial schedule monthly, especially around opera-season changes.
+
 San Diego’s [KPBS](https://www.kpbs.org/radio/shows/classical-san-diego) carries Classical 24. The Central Coast has its own shows such as [KCBX in Concert](https://www.kcbx.org/show/kcbx-in-concert). A California address alone says nothing about who produced the program.
 
 - [Hawaiʻi Public Radio HPR-2](https://www.hawaiipublicradio.org/hpr-2-schedule) uses the classical channel in Honolulu. The second channel has its own schedule. Its local zone is Pacific/Honolulu.
