@@ -14,6 +14,7 @@ import {
   mpr,
 } from "../scripts/adapters.js";
 import { program, relevant } from "../scripts/programs.js";
+import { maintenance } from "../scripts/maintenance.js";
 import {
   bounds,
   day,
@@ -26,6 +27,67 @@ import {
   toWall,
 } from "../src/core.js";
 const zone = "America/New_York";
+test("A directly verified schedule must identify the expected station", () => {
+  const episode = {
+    programName: "Morning Classics",
+    start: { utc: "2027-01-01T13:00:00Z" },
+    end: { utc: "2027-01-01T14:00:00Z" },
+  };
+  const feed = { episodes: [{ episode }], total: 1 };
+  assert.throws(() => cadence(feed, "KBACH"), /branding/);
+  episode.programName = "KBACH's Up All Night";
+  assert.equal(cadence(feed, "KBACH").length, 1);
+});
+test("Sunday-only schedules keep two complete weeks at every weekday boundary", () => {
+  const rules = [
+    ["7", "06:00", "09:00", "Sacred Concert"],
+    ["7", "18:00", "19:00", "From the Top"],
+  ];
+  let before = [];
+  for (let n = 1; n <= 14; n++) {
+    const fresh = weekly(
+      rules,
+      "2027-01-" + String(n).padStart(2, "0"),
+      "America/Anchorage",
+    );
+    assert.equal(fresh.length, 4);
+    before = validate(fresh, before, 0);
+  }
+});
+test("Maintenance distinguishes manual reviews, transient failures and expiring data", () => {
+  const t = Date.parse("2027-02-03T12:00:00Z");
+  const station = {
+    id: "a",
+    code: "A",
+    adapter: "cadence",
+    verified: new Date(t - hour).toISOString(),
+    error: "Refresh failed",
+  };
+  const data = {
+    stations: [station],
+    programs: [{ station: "a" }],
+    events: [[t, t + 48 * hour, 0]],
+    latest: t - hour,
+  };
+  const run = (failures) => maintenance(data, { a: { failures } }, t);
+  assert.equal(run(1).retained.length, 1);
+  assert.deepEqual(run(1).attention, []);
+  assert.ok(
+    run(3).attention[0].reasons.includes("repeated collection failures"),
+  );
+  data.events[0][1] = t + hour;
+  assert.ok(
+    run(1).attention[0].reasons.includes("retained schedule ending soon"),
+  );
+  delete station.error;
+  station.adapter = "review";
+  station.verified = "2027-01-02";
+  assert.deepEqual(run(0).attention[0].reasons, ["review due"]);
+  assert.equal(run(0).manual[0].checked, station.verified);
+  assert.equal(run(0).lastAutomaticCheck, null);
+  data.events = [];
+  assert.ok(run(0).attention[0].reasons.includes("no upcoming listings"));
+});
 test("CoastAlaska maps rowspans from Sunday through Saturday and rejects malformed grids", () => {
   const grid =
     '<table class="ss_schedule"><thead><tr>' +

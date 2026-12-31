@@ -125,11 +125,30 @@ try {
     assert.equal(await p.locator("[data-key=zone]").inputValue(), "");
     await go("?when=week");
   }
+  await go("?when=week&station=kqac&origin=Local");
+  const portland = p.locator('.school-pin[title*="Portland"]');
+  await portland.waitFor();
+  assert.equal(await portland.getAttribute("title"), "KQAC · Portland, OR");
+  assert.equal(await p.locator(".school-pin.local").count(), 0);
+  assert.doesNotMatch(
+    await p.locator(".mapBar").innerText(),
+    /station-produced|syndicated|other shows/i,
+  );
+  assert.ok((await p.locator(".listing .Local").count()) > 0);
+  const pinColor = await portland.evaluate(
+    (el) => getComputedStyle(el).backgroundColor,
+  );
   await go("?when=week&q=Puerto+Rico");
   await p.locator('.school-pin[title*="San Juan"]').waitFor();
   assert.match(await p.locator("#results").innerText(), /Allegro Driving Time/);
   await go("?when=week&q=Guam");
   await p.locator('.school-pin[title*="Mangilao"]').waitFor();
+  assert.equal(
+    await p
+      .locator('.school-pin[title*="Mangilao"]')
+      .evaluate((el) => getComputedStyle(el).backgroundColor),
+    pinColor,
+  );
   assert.match(await p.locator("#results").innerText(), /Exploring Music/);
   await axe("Guam schedule");
   await go("?when=week");

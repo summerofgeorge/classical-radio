@@ -9502,6 +9502,18 @@
         1799420400000,
         "The Morning Show with Dave Wagner",
         "Weekly"
+      ],
+      [
+        1799661600000,
+        1799679600000,
+        "The Morning Show with Dave Wagner",
+        "Weekly"
+      ],
+      [
+        1799748000000,
+        1799766000000,
+        "The Morning Show with Dave Wagner",
+        "Weekly"
       ]
     ],
     "verified": "2026-12-31"
@@ -16069,6 +16081,18 @@
         1799424000000,
         "Mornings with Jan Weller",
         "Weekly"
+      ],
+      [
+        1799668800000,
+        1799683200000,
+        "Mornings with Jan Weller",
+        "Weekly"
+      ],
+      [
+        1799755200000,
+        1799769600000,
+        "Mornings with Jan Weller",
+        "Weekly"
       ]
     ],
     "verified": "2026-12-31"
@@ -16301,6 +16325,78 @@
         1799496000000,
         1799506800000,
         "Morning Classics",
+        "Weekly"
+      ],
+      [
+        1799582400000,
+        1799604000000,
+        "Morning Classics",
+        "Weekly"
+      ],
+      [
+        1799604000000,
+        1799611200000,
+        "Wisconsin Classical with Lori Skelton",
+        "Weekly"
+      ],
+      [
+        1799611200000,
+        1799618400000,
+        "Sunday Afternoon Classics & Specials",
+        "Weekly"
+      ],
+      [
+        1799618400000,
+        1799622000000,
+        "From the Top",
+        "Weekly"
+      ],
+      [
+        1799668800000,
+        1799683200000,
+        "Morning Classics with Ezra Wall",
+        "Weekly"
+      ],
+      [
+        1799683200000,
+        1799694000000,
+        "Midday Classics with Stephanie Elkins",
+        "Weekly"
+      ],
+      [
+        1799694000000,
+        1799704800000,
+        "Afternoon Classics with Lori Skelton",
+        "Weekly"
+      ],
+      [
+        1799704800000,
+        1799715600000,
+        "Drivetime Classics with Jason Heilman",
+        "Weekly"
+      ],
+      [
+        1799755200000,
+        1799769600000,
+        "Morning Classics with Ezra Wall",
+        "Weekly"
+      ],
+      [
+        1799769600000,
+        1799780400000,
+        "Midday Classics with Stephanie Elkins",
+        "Weekly"
+      ],
+      [
+        1799780400000,
+        1799791200000,
+        "Afternoon Classics with Lori Skelton",
+        "Weekly"
+      ],
+      [
+        1799791200000,
+        1799802000000,
+        "Drivetime Classics with Jason Heilman",
         "Weekly"
       ]
     ],
@@ -28250,8 +28346,7 @@
         "Dated"
       ]
     ],
-    "verified": "2026-12-31T11:45:13.592Z",
-    "error": "HTTP 403"
+    "verified": "2026-12-31T12:56:08.487Z"
   },
   "knau": {
     "rows": [
@@ -30890,6 +30985,96 @@
         1799553600000,
         "WFMT Orchestra Series",
         "Weekly"
+      ],
+      [
+        1799589600000,
+        1799600400000,
+        "The Sacred Hours with Kathlene Ritch",
+        "Weekly"
+      ],
+      [
+        1799600400000,
+        1799611200000,
+        "Sunday Baroque with Suzanne Bona",
+        "Weekly"
+      ],
+      [
+        1799611200000,
+        1799632800000,
+        "Sunday Afternoon with Brent Stevens",
+        "Weekly"
+      ],
+      [
+        1799632800000,
+        1799636400000,
+        "From the Top",
+        "Weekly"
+      ],
+      [
+        1799636400000,
+        1799643600000,
+        "Chicago Symphony Orchestra with Lisa Simeone",
+        "Weekly"
+      ],
+      [
+        1799672400000,
+        1799683200000,
+        "Mornings with Tanya Cole",
+        "Weekly"
+      ],
+      [
+        1799683200000,
+        1799690400000,
+        "Performance Today",
+        "Weekly"
+      ],
+      [
+        1799690400000,
+        1799704800000,
+        "Mid-Days with Amy O’Brien",
+        "Weekly"
+      ],
+      [
+        1799704800000,
+        1799719200000,
+        "Alexis in the Afternoons with Alexis Corbin",
+        "Weekly"
+      ],
+      [
+        1799719200000,
+        1799737200000,
+        "Weeknights with David Sinkus",
+        "Weekly"
+      ],
+      [
+        1799758800000,
+        1799769600000,
+        "Mornings with Tanya Cole",
+        "Weekly"
+      ],
+      [
+        1799769600000,
+        1799776800000,
+        "Performance Today",
+        "Weekly"
+      ],
+      [
+        1799776800000,
+        1799791200000,
+        "Mid-Days with Amy O’Brien",
+        "Weekly"
+      ],
+      [
+        1799791200000,
+        1799805600000,
+        "Alexis in the Afternoons with Alexis Corbin",
+        "Weekly"
+      ],
+      [
+        1799805600000,
+        1799823600000,
+        "Weeknights with David Sinkus",
+        "Weekly"
       ]
     ],
     "verified": "2026-12-31"
@@ -31278,6 +31463,126 @@
         1799481600000,
         1799506800000,
         "Classical California All-Night",
+        "Weekly"
+      ],
+      [
+        1799568000000,
+        1799593200000,
+        "Classical California All-Night",
+        "Weekly"
+      ],
+      [
+        1799593200000,
+        1799600400000,
+        "A Joyful Noise with Brian Lauritzen",
+        "Weekly"
+      ],
+      [
+        1799607600000,
+        1799636400000,
+        "Classical Music with Solomon Reynolds",
+        "Weekly"
+      ],
+      [
+        1799636400000,
+        1799643600000,
+        "NorCal Sunday Night",
+        "Weekly"
+      ],
+      [
+        1799643600000,
+        1799647200000,
+        "California Sings",
+        "Weekly"
+      ],
+      [
+        1799647200000,
+        1799654400000,
+        "Classical California All-Night",
+        "Weekly"
+      ],
+      [
+        1799654400000,
+        1799668800000,
+        "Classical California All-Night",
+        "Weekly"
+      ],
+      [
+        1799668800000,
+        1799686800000,
+        "Classical Music with Jennifer Miller Hammel",
+        "Weekly"
+      ],
+      [
+        1799686800000,
+        1799697600000,
+        "Classical Music with Maggie Clennon Reberg",
+        "Weekly"
+      ],
+      [
+        1799697600000,
+        1799708400000,
+        "Classical Music with Alan Chapman",
+        "Weekly"
+      ],
+      [
+        1799708400000,
+        1799715600000,
+        "Classical Music with Dianne Nicolini",
+        "Weekly"
+      ],
+      [
+        1799715600000,
+        1799726400000,
+        "Classical Music with Brian Lauritzen",
+        "Weekly"
+      ],
+      [
+        1799726400000,
+        1799740800000,
+        "Evening Music with Lara Downes",
+        "Weekly"
+      ],
+      [
+        1799740800000,
+        1799755200000,
+        "Classical California All-Night",
+        "Weekly"
+      ],
+      [
+        1799755200000,
+        1799773200000,
+        "Classical Music with Jennifer Miller Hammel",
+        "Weekly"
+      ],
+      [
+        1799773200000,
+        1799784000000,
+        "Classical Music with Maggie Clennon Reberg",
+        "Weekly"
+      ],
+      [
+        1799784000000,
+        1799794800000,
+        "Classical Music with Alan Chapman",
+        "Weekly"
+      ],
+      [
+        1799794800000,
+        1799802000000,
+        "Classical Music with Dianne Nicolini",
+        "Weekly"
+      ],
+      [
+        1799802000000,
+        1799812800000,
+        "Classical Music with Brian Lauritzen",
+        "Weekly"
+      ],
+      [
+        1799812800000,
+        1799827200000,
+        "Evening Music with Lara Downes",
         "Weekly"
       ]
     ],
@@ -32469,6 +32774,90 @@
         1799510400000,
         1799517600000,
         "Saturday Cinema",
+        "Weekly"
+      ],
+      [
+        1799568000000,
+        1799593200000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799593200000,
+        1799607600000,
+        "Sunday Baroque",
+        "Weekly"
+      ],
+      [
+        1799607600000,
+        1799614800000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799614800000,
+        1799618400000,
+        "Chamber Music Society of Lincoln Center",
+        "Weekly"
+      ],
+      [
+        1799622000000,
+        1799625600000,
+        "From the Top",
+        "Weekly"
+      ],
+      [
+        1799625600000,
+        1799632800000,
+        "SymphonyCast",
+        "Weekly"
+      ],
+      [
+        1799654400000,
+        1799676000000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799676000000,
+        1799690400000,
+        "Classical Music with Mike Nelson",
+        "Weekly"
+      ],
+      [
+        1799690400000,
+        1799704800000,
+        "Classical Music with Jennifer Reason",
+        "Weekly"
+      ],
+      [
+        1799704800000,
+        1799722800000,
+        "Classical Music with Victor Forman",
+        "Weekly"
+      ],
+      [
+        1799740800000,
+        1799762400000,
+        "Classical 24",
+        "Weekly"
+      ],
+      [
+        1799762400000,
+        1799776800000,
+        "Classical Music with Mike Nelson",
+        "Weekly"
+      ],
+      [
+        1799776800000,
+        1799791200000,
+        "Classical Music with Jennifer Reason",
+        "Weekly"
+      ],
+      [
+        1799791200000,
+        1799809200000,
+        "Classical Music with Victor Forman",
         "Weekly"
       ]
     ],
@@ -42904,6 +43293,18 @@
         1799035200000,
         "From the Top",
         "Weekly"
+      ],
+      [
+        1799593200000,
+        1799604000000,
+        "Sacred Concert",
+        "Weekly"
+      ],
+      [
+        1799636400000,
+        1799640000000,
+        "From the Top",
+        "Weekly"
       ]
     ],
     "verified": "2026-12-31"
@@ -49873,6 +50274,18 @@
       [
         1799442000000,
         1799449200000,
+        "Allegro Driving Time",
+        "Weekly"
+      ],
+      [
+        1799701200000,
+        1799708400000,
+        "Allegro Driving Time",
+        "Weekly"
+      ],
+      [
+        1799787600000,
+        1799794800000,
         "Allegro Driving Time",
         "Weekly"
       ]

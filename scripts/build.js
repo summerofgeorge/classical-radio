@@ -2,6 +2,7 @@ import fs from "node:fs";
 import { build } from "esbuild";
 import { program, relevant } from "./programs.js";
 import { validate } from "./adapters.js";
+import { maintenance } from "./maintenance.js";
 const load = (k) => JSON.parse(fs.readFileSync("data/" + k + ".json"));
 const stations = load("stations"),
   sources = load("sources"),
@@ -103,6 +104,17 @@ if (fs.existsSync("dist/radio.json")) {
 }
 const data = { latest, stations, programs, events };
 fs.writeFileSync("dist/radio.json", JSON.stringify(data));
+const checks = maintenance(data, sources);
+fs.writeFileSync(
+  "dist/maintenance.json",
+  JSON.stringify(checks, null, 2) + "\n",
+);
+console.log("Schedule health", JSON.stringify(checks));
+if (checks.attention.length)
+  console.warn(
+    "::warning::Check station schedules for " +
+      checks.attention.map((s) => s.code).join(", "),
+  );
 const reportText = [
   "Service | Listings | Titles | Unknown origin | Source gaps >2 min | Verified | Schedule | Stream",
   "---|---:|---:|---:|---:|---|---|---",

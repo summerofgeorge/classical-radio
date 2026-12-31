@@ -764,7 +764,7 @@ async function showMap(hits, near, selected) {
     .join(
       "",
     )}${button("focus", "Fit results", "secondary", 'data-id="fit"')}</div>
-  <div class="key"><i></i> Station-produced <i></i> Other shows</div>
+  <div class="key">Numbers group nearby stations</div>
   ${view === "list" ? button("togglemap", "Hide map", "link", 'aria-expanded="true"') : ""}</div><div class="mapSchedule" role="status" hidden></div>`;
   if (view === "map" && hits.length)
     $("#content").innerHTML =
@@ -809,20 +809,13 @@ async function showMap(hits, near, selected) {
     for (const s of points)
       for (const city of cities(s)) {
         const at = hits.find((e) => e.s === s),
-          live = current(s),
-          local = at.p.origin === "Local";
+          live = current(s);
         const marker = (markers[city.id] = L.marker([city.lat, city.lng], {
-          title:
-            city.code +
-            " · " +
-            city.city +
-            ", " +
-            city.state +
-            (local ? " · Station-produced" : ""),
+          title: city.code + " · " + city.city + ", " + city.state,
           alt: city.code,
           icon: L.divIcon({
             html: `<span>${favs.has(s.id) ? "♥" : esc(city.code)}</span>`,
-            className: "school-pin " + (local ? "local" : ""),
+            className: "school-pin",
             iconSize: [city.code.length > 5 ? 58 : 42, 35],
           }),
         }));

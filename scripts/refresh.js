@@ -30,7 +30,11 @@ async function refresh(s) {
     console.log(s.code, next.rows.length);
   } catch (e) {
     console.error(s.code, e.message.slice(0, 120));
-    sources[s.id] = { ...old, error: e.message.slice(0, 120) };
+    sources[s.id] = {
+      ...old,
+      error: e.message.slice(0, 120),
+      failures: (old.failures || 0) + 1,
+    };
   }
 }
 await Promise.all([

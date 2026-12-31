@@ -840,9 +840,6 @@ dialog::backdrop {
   border-radius: 7px;
   box-shadow: 0 1px 3px #0005;
 }
-.school-pin.local {
-  background: var(--wine);
-}
 .school-pin.schedulePin,
 .school-cluster.schedulePin {
   color: var(--ink);
@@ -1480,16 +1477,6 @@ dialog::backdrop {
   gap: 7px;
   margin-left: auto;
   color: var(--muted);
-}
-.key i {
-  display: inline-block;
-  height: 11px;
-  width: 11px;
-  background: var(--wine);
-}
-.key i + i {
-  margin-left: 7px;
-  background: var(--ink);
 }
 #frontMap .link {
   font-size: 14px;

@@ -18,7 +18,8 @@ export const wall = (day, min, zone) =>
   );
 const tidy = (str) => str?.replace(/\s+/g, " ").trim();
 const html = async (url) => (await request(url)).text();
-export function weekly(rules, start, zone, n = 11) {
+// Use whole weeks so Sunday-only schedules don't halve as the window moves.
+export function weekly(rules, start, zone, n = 14) {
   let rows = [];
   for (let i = 0; i < n; i++) {
     let d = date(start, i),
@@ -53,9 +54,19 @@ export function exceptions(rows, changes = [], zone) {
   }
   return rows;
 }
-export function cadence(json) {
+export function cadence(json, brand) {
   if (!Array.isArray(json.episodes) || json.episodes.length !== json.total)
     throw Error("Incomplete response");
+  if (
+    brand &&
+    !json.episodes.some(
+      ({ episode }) =>
+        episode.programName?.startsWith(brand + " ") ||
+        episode.programName?.startsWith(brand + "'s ") ||
+        episode.programName?.startsWith(brand + "’s "),
+    )
+  )
+    throw Error("Expected station branding missing from schedule");
   return json.episodes.map(({ episode: e }) => {
     const s = Date.parse(e.start.utc),
       end = Date.parse(e.end.utc);
@@ -256,8 +267,11 @@ export async function collect(s, today) {
     for (let d = start; d <= end; d = date(d, 1))
       rows.push(...mpr(await html(s.schedule + "/" + d)));
   } else {
-    const page = await html(s.schedule);
-    if (s.channelId && !page.includes(s.channelId))
+    // A confirmed branded Cadence feed can identify itself independently
+    // of the presentation page. Reject missing branding, even for a full grid.
+    const branded = s.adapter === "cadence" && s.channelBrand;
+    const page = branded ? null : await html(s.schedule);
+    if (!branded && s.channelId && !page.includes(s.channelId))
       throw Error("Channel changed on station page");
     switch (s.adapter) {
       case "cadence": {
@@ -274,7 +288,7 @@ export async function collect(s, today) {
             includeProgramDetails: true,
           },
         );
-        rows = cadence(await result.json());
+        rows = cadence(await result.json(), branded);
         break;
       }
       case "composer": {

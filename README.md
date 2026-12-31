@@ -19,6 +19,8 @@ For the Alaska and territory additions, check [coverage notes](docs/coverage.md)
 
 ## Publishing
 
+The cloud build writes a small [maintenance report](https://classicalradio.stringfestanalytics.com/maintenance.json) to the Pages artifact. It is regenerated from the snapshots at build time. Check the last automatic collection time even when the attention list is empty. A publishing job can succeed while some stations use retained listings. The report flags missing future programs, three failed collection attempts, retained data ending within 24 hours, automated sources older than 36 hours and manual reviews due after 30 days. A successful collection resets a station’s failure count. A link check does not renew a manual review. Rolling rules cover two whole weeks to keep weekend-only counts comparable.
+
 Use GitHub Pages with Actions as source. The first push builds the artifact. After enabling Pages, run Radio schedules and Pages manually to publish. Subsequent pushes publish after testing. Schedule collection runs at 04:23 and 16:23 America/New_York with audio header checks roughly daily. GitHub can delay scheduled runs. The workflow stores only the validated schedule and status snapshots. No personal deployment token is needed.
 
 Reserve classicalradio.stringfestanalytics.com in Pages before adding a DNS-only Cloudflare CNAME for classicalradio to summerofgeorge.github.io. Leave unrelated records alone. Enable HTTPS enforcement when the certificate is ready. Verify the redirect, certificate, homepage, radio.json, map, directory, calendar downloads and mobile guide. GitHub Pages controls cache lifetimes. Restore an earlier site with a reviewed revert on main.

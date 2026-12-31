@@ -899,6 +899,7 @@
     "streamSource": "https://kbaq.org/",
     "adapter": "cadence",
     "channelId": "eeee8880-c130-4ec1-bec5-802797e5747e",
+      "channelBrand": "KBACH",
     "partial": false,
     "mixed": false
   },

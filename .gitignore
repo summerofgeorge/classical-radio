@@ -13,3 +13,4 @@ node_modules/
 /preview/
 
 /scratch*.cjs
+/dist/maintenance.json
