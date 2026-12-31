@@ -136,6 +136,33 @@ try {
   await click("[data-do=focus]");
   await go("?when=week&region=Great+Lakes");
   assert.equal(await p.locator("#q").inputValue(), "Great Lakes");
+  await go("?when=week");
+  assert.equal(
+    await p.locator("[data-key=state] option[value]:not([value=''])").count(),
+    53,
+  );
+  for (const [state, code] of Object.entries({
+    DE: "WVUD",
+    MS: "WMPN-HD2",
+    NE: "KUCV",
+    NH: "WCNH",
+    ND: "KCND",
+    RI: "WCRI",
+    SD: "KUSD-HD2",
+  })) {
+    await p.selectOption("[data-key=state]", state);
+    await p
+      .locator('.school-pin[title^="' + code + '"]')
+      .first()
+      .waitFor();
+    assert.ok((await p.locator("#results").innerText()).includes(code), state);
+  }
+  await go("?when=now&state=DE");
+  if (!(await p.locator(".listing").count())) {
+    await p.locator(".schedulePin").first().waitFor();
+    await click("[data-do=areaWeek]");
+    assert.match(await p.locator("#results").innerText(), /Fine Tuning/);
+  }
   for (const [state, code] of [
     ["AK", "KLEF"],
     ["HI", "HPR2"],

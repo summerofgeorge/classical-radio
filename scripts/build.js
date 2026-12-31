@@ -117,6 +117,11 @@ fs.writeFileSync(
   JSON.stringify(checks, null, 2) + "\n",
 );
 console.log("Schedule health", JSON.stringify(checks));
+if (checks.coverage.missingStates.length)
+  console.warn(
+    "::warning::States without classical listings in the next seven days — " +
+      checks.coverage.missingStates.join(", "),
+  );
 if (checks.coverage.missingMarkets.length)
   console.warn(
     "::warning::No upcoming classical listings for " +

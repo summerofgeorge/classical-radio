@@ -1,6 +1,7 @@
 import { Temporal as T } from "@js-temporal/polyfill";
 import { load } from "cheerio";
 import { request } from "./http.js";
+import { relevant } from "./programs.js";
 import fs from "node:fs";
 const read = (name) => JSON.parse(fs.readFileSync("data/" + name + ".json"));
 export const date = (d, n = 0) =>
@@ -292,18 +293,27 @@ export function wqxr(raw, d, zone) {
 }
 // A recorded playlist supersedes the recurring schedule. A shorter segment
 // such as Bach Hour can also be nested inside a longer afternoon show.
-export function wkcr(items, from, until) {
+export function spinitron(items, from, until, code) {
+  const path = "/" + code + "/";
   const slots = items
     .map((x) => {
       const a = Date.parse(x.start),
         b = Date.parse(x.end);
-      if (!x.url?.startsWith("/WKCR/") || !(b > a) || !tidy(x.title))
-        throw Error("Invalid WKCR calendar");
+      if (!x.url?.startsWith(path) || !(b > a) || !tidy(x.title))
+        throw Error("Invalid " + code + " calendar");
+      let title = tidy(x.title);
+      // WVUD sometimes puts the presenter in a separate calendar field.
+      if (
+        code === "WVUD" &&
+        title === "Fine Tuning" &&
+        x.text === "Evan MacBride"
+      )
+        title += " with " + x.text;
       return {
         a,
         b,
-        title: tidy(x.title),
-        priority: x.url.startsWith("/WKCR/pl/") ? 2 : x.oneOff ? 1 : 0,
+        title,
+        priority: x.url.startsWith(path + "pl/") ? 2 : x.oneOff ? 1 : 0,
       };
     })
     .filter((x) => x.b > from && x.a < until)
@@ -519,26 +529,20 @@ export async function collect(s, today) {
       );
       rows.push(...wqxr(raw, d, zone));
     }
-  } else if (s.adapter === "wkcr") {
+  } else if (s.adapter === "spinitron") {
     const until = date(end, 1);
     const feed = await request(
       s.schedule + "-feed?timeslot=30&start=" + start + "&end=" + until,
     );
-    rows = wkcr(
+    rows = spinitron(
       await feed.json(),
       at(start, "00:00", zone),
       at(until, "00:00", zone),
+      s.code,
     );
-    if (
-      !rows.some(
-        ([a, , title]) =>
-          a >= at(today, "00:00", zone) &&
-          /classical|cereal music|bachfest|early music|at the opera/i.test(
-            title,
-          ),
-      )
-    )
-      throw Error("No upcoming WKCR classical schedule");
+    const todayStart = at(today, "00:00", zone);
+    if (!rows.some(([, b, title]) => b > todayStart && relevant(s, title)))
+      throw Error("No upcoming " + s.code + " classical schedule");
   } else if (s.adapter === "mpr") {
     rows = [];
     for (let d = start; d <= end; d = date(d, 1))

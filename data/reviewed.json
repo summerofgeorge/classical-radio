@@ -545,5 +545,60 @@
         "WABE Classical · 24-hour service"
       ]
     ]
+  },
+  "wcri": {
+    "checked": "2026-12-31",
+    "rules": [
+      [
+        "12345",
+        "18:00",
+        "20:00",
+        "Dinner Classics"
+      ],
+      [
+        "12345",
+        "21:00",
+        "22:00",
+        "All-Time Classics"
+      ],
+      [
+        "1",
+        "20:00",
+        "21:00",
+        "The Score with Edmund Stone"
+      ],
+      [
+        "3",
+        "20:00",
+        "21:00",
+        "Living Classical with Tyler Kline"
+      ],
+      [
+        "6",
+        "13:00",
+        "15:00",
+        "WCRI Saturday at the Symphony",
+        "2027-01-01",
+        "2027-04-30"
+      ],
+      [
+        "7",
+        "08:00",
+        "14:00",
+        "Sunday Brunch"
+      ],
+      [
+        "7",
+        "19:00",
+        "20:00",
+        "Conducting Conversations with Mike Maino"
+      ],
+      [
+        "7",
+        "20:00",
+        "21:00",
+        "WCRI Chamber Series"
+      ]
+    ]
   }
 }

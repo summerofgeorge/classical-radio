@@ -464,5 +464,37 @@
     "reviewChecked": "2026-12-31T13:14:04.660Z",
     "reviewLinkProblem": "HTTP 403",
     "issue": "Web player only"
+  },
+  "wvud": {
+    "checked": "2026-12-31T13:29:38.839Z",
+    "issue": "Web player only"
+  },
+  "wmpn": {
+    "checked": "2026-12-31T13:29:38.839Z",
+    "issue": "Web player only"
+  },
+  "kucv": {
+    "checked": "2026-12-31T13:29:38.840Z",
+    "issue": "Web player only"
+  },
+  "wcnh": {
+    "checked": "2026-12-31T13:29:38.840Z",
+    "mime": "audio/aac",
+    "audio": true
+  },
+  "kcnd": {
+    "checked": "2026-12-31T13:29:38.840Z",
+    "issue": "Web player only"
+  },
+  "wcri": {
+    "checked": "2026-12-31T13:29:38.840Z",
+    "reviewChecked": "2026-12-31T13:29:38.840Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "kusd": {
+    "checked": "2026-12-31T13:29:38.840Z",
+    "audio": false,
+    "issue": "robots disallows"
   }
 }

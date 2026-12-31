@@ -51,7 +51,10 @@ export function coverage(stations, upcoming) {
     }
   }
   const markets = Object.keys(watchlist);
+  const allStates = [...geography.keys()].filter((s) => s !== "DC");
+  const missingStates = allStates.filter((s) => !states.has(s)).sort();
   return {
+    statesWithListings: allStates.length - missingStates.length,
     marketsChecked: markets.length,
     missingMarkets: markets.filter(
       (m) => !watchlist[m].some((id) => available.has(id)),
@@ -61,9 +64,7 @@ export function coverage(stations, upcoming) {
         watchlist[m].some((id) => available.has(id)) &&
         watchlist[m].every((id) => !available.has(id) || partial.has(id)),
     ),
-    missingStates: [...geography.keys()]
-      .filter((s) => s !== "DC" && !states.has(s))
-      .sort(),
+    missingStates,
   };
 }
 // The site and the cloud check read the same published schedule. Keep the

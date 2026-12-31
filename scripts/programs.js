@@ -1,5 +1,46 @@
 // Editorial matches are scoped to the producing service. Generic host credits do not qualify.
 const stationCredits = {
+  kcnd: {
+    "Prebys on Classics": [
+      "Scott Prebys",
+      "https://news.prairiepublic.org/show/prebys-on-classics",
+      "Scott Prebys introduces recordings and shares listening notes on Prairie Public.",
+    ],
+  },
+  kucv: {
+    "Nebraska Concerts": [
+      "",
+      "https://nebraskapublicmedia.org/en/listen/meet-the-team/",
+      "Concert recordings from around Nebraska. The season may change, so check the station’s dated schedule.",
+    ],
+    "Morning Concert": [
+      "Genevieve Randall",
+      "https://nebraskapublicmedia.org/en/listen/meet-the-team/",
+      "Genevieve Randall hosts Nebraska Public Media’s morning classical program.",
+    ],
+    "Afternoon Concert": [
+      "Penelope Morrow",
+      "https://nebraskapublicmedia.org/en/listen/meet-the-team/",
+      "Penelope Morrow presents classical music on Nebraska Public Media.",
+    ],
+    "Classics by Request": [
+      "Penelope Morrow",
+      "https://nebraskapublicmedia.org/en/listen/meet-the-team/",
+      "Listeners choose the music for this Friday program.",
+    ],
+    "The Verge": [
+      "Genevieve Randall",
+      "https://nebraskapublicmedia.org/en/listen/meet-the-team/",
+      "Nebraska Public Media explores contemporary music, including video game scores.",
+    ],
+  },
+  wcri: {
+    "Conducting Conversations with Mike Maino": [
+      "Mike Maino",
+      "https://classical959.com/programs",
+      "Mike Maino interviews people from the local arts community and shares their music.",
+    ],
+  },
   wltr: {
     "Sonatas and Soundscapes": [
       "",
@@ -106,6 +147,7 @@ const stationCredits = {
   },
 };
 const origins = {
+  wvud: /^Fine Tuning(?: with (?:Evan MacBride|Larry Carr))?$/i,
   weta: /^(WETA Classical with .+|Choral Showcase)$/,
   king: /^(The Morning Show|Late Mornings|Mornings|Middays|Afternoons|Late Afternoons|Evenings|Northwest Focus Live|Second Inversion|Unmute The Voices) with /,
   wrr: /^(Morning Classical|The Homestretch|At Work|The Dinner Concert|The Evening Concert|Saturday Classical|Sunday Classical|Saturday Evening Concert|Sunday Evening Concert) with |^WRR Concert Hall$/,
@@ -143,6 +185,14 @@ const origins = {
 const apm = "American Public Media",
   wfmt = "WFMT Radio Network";
 const shows = [
+  [
+    /^Living Classical(?: with Tyler Kline)?$/i,
+    "Living Classical",
+    "Loose Leaf Transmissions",
+    "Tyler Kline presents new classical recordings.",
+    "National",
+    "https://www.looseleaftransmissions.com/living-classical-listen",
+  ],
   [
     /^Anytime Classical$/i,
     "Anytime Classical",
@@ -340,10 +390,17 @@ const specialty =
 const exclusions =
   /jazz|^morning edition|folk|^news |politics|capitol pressroom|^what.s next|city club forum|^marketplace|^florida matters|^the 90-second naturalist|^all things considered|^bbc |^fresh air|^afterglow$|^heart[s]? of space|^high country celtic|^swing |^the retro cocktail hour|^radio deluxe|^the midnight special|^sing out|^world cafe|^the daily$/i;
 export function relevant(s, t) {
+  if (s.id === "wcnh" && /^NH News Recap$/i.test(t)) return false;
   if (s.id === "weta" && /^PBS News ?Hour/i.test(t)) return false;
   if (s.id === "wltr" && /^(On the Keys|Sonatas and Soundscapes)$/.test(t))
     return true;
-  if (s.id === "wkcr") return origins.wkcr.test(t);
+  if (s.id === "wkcr" || s.id === "wvud") return origins[s.id].test(t);
+  if (s.id === "wmpn" && /^Baroque Down Palace$/i.test(t)) return false;
+  if (s.id === "wcri")
+    return /^(Dinner Classics|All-Time Classics|Sunday Brunch|The Score with Edmund Stone|Living Classical with Tyler Kline|WCRI Saturday at the Symphony|Conducting Conversations with Mike Maino|WCRI Chamber Series)$/.test(
+      t,
+    );
+  if (Array.isArray(stationCredits[s.id]?.[t])) return true;
   if (s.id === "wqxr" && /^(State of Affairs|Special Programming)/i.test(t))
     return false;
   // These slots may carry a municipal meeting in place of music.
@@ -369,6 +426,11 @@ export function program(s, raw) {
   let match = label.match(/^(.+?)\s+(?:with |w\/\s*)([\p{L} .,‘'’-]{3,54})$/iu);
   let host = match?.[2] || "",
     title = match?.[1] || label;
+  if (s.id === "wcnh" && /^Peter Van de Graaff$/i.test(label)) {
+    host = label;
+    title = "Classical music";
+  }
+  if (label === "Living Classical") host = "Tyler Kline";
   if (
     /^(The Cleveland Orchestra|the Tabernacle Choir|the Rose Ensemble)$/i.test(
       host,
@@ -559,6 +621,9 @@ export function program(s, raw) {
   if (/live hosted|hosted live/i.test(label)) format = "Live host";
   if (/pre.?recorded/i.test(label)) format = "Recorded";
   const tags = categories.filter((x) => x[1].test(label)).map((x) => x[0]);
+  if (s.id === "wcri" && label.startsWith("Conducting Conversations"))
+    tags.push("Interviews & commentary");
+  if (s.id === "kucv" && label === "The Verge") tags.push("Contemporary");
   if (s.id === "wipr" && label === "Allegro Driving Time")
     tags.push("Interviews & commentary");
   if (label === "Classical Connections" && s.id === "kpac")

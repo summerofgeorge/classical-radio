@@ -428,7 +428,7 @@ const listen = (s) =>
       )
     : ext(
         s.player || s.url,
-        "Station player",
+        s.id === "wvud" ? "Listen on TuneIn" : "Station player",
         `data-site="${s.id}" class="listen web"`,
       );
 const tag = (p) =>
@@ -849,7 +849,10 @@ async function showMap(hits, near, selected) {
     const preview = panel.querySelector(".mapSchedule");
     let upcoming = [];
     m.radioFocus = (k) => {
-      const dest = destinations[k],
+      const dest =
+          k === "state" && Object.hasOwn(areas, f.state)
+            ? { state: f.state, name: areas[f.state] }
+            : destinations[k],
         state = dest?.state;
       m.radioDestination = k;
       m.closePopup();
@@ -887,17 +890,26 @@ async function showMap(hits, near, selected) {
           : "No matching listings";
         const fullWeek =
           Object.keys(f).every(
-            (key) => key in defaults || key === "state" || !f[key],
+            (key) =>
+              key in defaults ||
+              ["state", "region", "division"].includes(key) ||
+              !f[key],
           ) &&
           f.when === "week" &&
           f.state === state;
         preview.innerHTML = `<span><b>${dest.name}</b> · ${summary}${upcoming.length ? " · Outlined pins show other times." : ""}</span>${fullWeek ? "" : button("areaWeek", dest.name + " this week →", "link", `data-id="${state}"`)}`;
       }
+      const coords = places.map((s) => [s.lat, s.lng]);
+      for (const pin of upcoming) coords.push(pin.getLatLng());
+      if (!coords.length && state)
+        coords.push(
+          ...stations
+            .filter((s) => s.state === state)
+            .flatMap(cities)
+            .map((s) => [s.lat, s.lng]),
+        );
       const fit =
-        dest?.bounds ||
-        (places.length
-          ? places.map((s) => [s.lat, s.lng])
-          : destinations.us.bounds);
+        dest?.bounds || (coords.length ? coords : destinations.us.bounds);
       const compact = m.getSize().x < 520;
       m.fitBounds(fit, {
         paddingTopLeft: [compact ? 29 : 52, 35],
@@ -912,9 +924,9 @@ async function showMap(hits, near, selected) {
       layer.zoomToShowLayer(marker, () => marker.openPopup());
     };
     const states = new Set(selected.map((e) => e.s.state));
-    const target = destinationFor(
-      f.state || (states.size === 1 && selected[0].s.state),
-    );
+    const target =
+      destinationFor(f.state || (states.size === 1 && selected[0].s.state)) ||
+      (f.state && !places.length && "state");
     m.radioFocus(
       target ||
         (places.length &&
@@ -1122,9 +1134,20 @@ function render() {
     return;
   }
   if (view === "directory") {
+    const activeStates = new Set(
+      rows
+        .filter(
+          (e) =>
+            e.b > now &&
+            e.a < now + 7 * day &&
+            !e.s.territory &&
+            e.s.state !== "DC",
+        )
+        .map((e) => e.s.state),
+    );
     main.innerHTML =
       heading(title) +
-      `<p>Open a station for its weekly schedule. “Partial” means we cover selected hours. Source gaps are intervals over two minutes between published slots, before filtering.</p><label>Search coverage<input id="directorySearch" type="search" placeholder="Station, region, division, state or schedule status" value="${esc(dirQuery)}"></label><div id="directory"></div>`;
+      `<p><b>${activeStates.size === 50 ? "All 50" : activeStates.size} states</b> have listings in the next seven days. Open a station for its weekly schedule. “Partial” means we cover selected hours or only have channel-level listings. Source gaps are intervals over two minutes between published slots, before filtering.</p><label>Search coverage<input id="directorySearch" type="search" placeholder="Station, region, division, state or schedule status" value="${esc(dirQuery)}"></label><div id="directory"></div>`;
     directory();
     return;
   }

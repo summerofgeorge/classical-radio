@@ -13,7 +13,7 @@ import {
   toledo,
   mpr,
   wqxr,
-  wkcr,
+  spinitron,
 } from "../scripts/adapters.js";
 import {
   geography,
@@ -39,6 +39,8 @@ test("Coverage notices a missing market even after registry removal", () => {
   const j = JSON.parse(fs.readFileSync("dist/radio.json"));
   const active = new Set(j.stations.filter((s) => s.count).map((s) => s.id));
   const report = coverage(j.stations, active);
+  assert.equal(report.statesWithListings, 50);
+  assert.deepEqual(report.missingStates, []);
   assert.deepEqual(report.missingMarkets, []);
   assert.ok(report.partialMarkets.includes("Pittsburgh"));
   assert.ok(!report.missingStates.includes("WA"));
@@ -51,6 +53,46 @@ test("Coverage notices a missing market even after registry removal", () => {
   );
   active.delete("king");
   assert.deepEqual(coverage(j.stations, active).missingMarkets, ["Seattle"]);
+  assert.deepEqual(coverage(j.stations, active).missingStates, ["WA"]);
+  active.delete("wvud");
+  assert.deepEqual(coverage(j.stations, active).missingStates, ["DE", "WA"]);
+});
+test("A state with only expired listings or distant events is a coverage gap", () => {
+  const t = Date.parse("2026-12-31T15:00Z");
+  const data = {
+    stations: [
+      { id: "wvud", state: "DE", verified: new Date(t).toISOString() },
+    ],
+    programs: [{ station: "wvud" }],
+    events: [
+      [t - hour, t, 0],
+      [t + 7 * day, t + 7 * day + hour, 0],
+    ],
+  };
+  assert.ok(maintenance(data, {}, t).coverage.missingStates.includes("DE"));
+  data.events.push([t + day, t + day + hour, 0]);
+  assert.ok(!maintenance(data, {}, t).coverage.missingStates.includes("DE"));
+});
+test("WVUD calendar data is station-specific, scoped to Fine Tuning", () => {
+  const entry = {
+    title: "Fine Tuning",
+    text: "Evan MacBride",
+    url: "/WVUD/show/222808/Fine-Tuning",
+    start: "2026-12-31T11:00:00-0500",
+    end: "2026-12-31T13:00:00-0500",
+  };
+  assert.throws(() => spinitron([entry], 0, Infinity, "WKCR"), /Invalid WKCR/);
+  const [[a, b, t]] = spinitron([entry], 0, Infinity, "WVUD");
+  assert.equal(b - a, 2 * hour);
+  assert.equal(program({ id: "wvud", code: "WVUD" }, t).host, "Evan MacBride");
+  assert.equal(relevant({ id: "wvud" }, "Jazz"), false);
+  assert.equal(
+    relevant({ id: "wmpn", mixed: true }, "Baroque Down Palace"),
+    false,
+  );
+  assert.ok(relevant({ id: "kcnd", mixed: true }, "Prebys on Classics"));
+  assert.equal(relevant({ id: "wcnh" }, "NH News Recap"), false);
+  assert.ok(!relevant({ id: "kcnd", mixed: true }, "Prebys on Jazz"));
 });
 test("NYC is a city query and is not a substring of SymphonyCast", () => {
   const f = { q: "NYC" };
@@ -119,7 +161,7 @@ test("WKCR removes overlaps and respects preemptions on a mixed schedule", () =>
     start: "2027-01-01T" + a + ":00:00-0500",
     end: "2027-01-01T" + b + ":00:00-0500",
   });
-  const slots = wkcr(
+  const slots = spinitron(
     [
       item("Afternoon Classical", 15, 18),
       item("Bach Hour", 17, 18),
@@ -127,6 +169,7 @@ test("WKCR removes overlaps and respects preemptions on a mixed schedule", () =>
     ],
     0,
     Infinity,
+    "WKCR",
   );
   validate(slots, [], 0);
   assert.deepEqual(
