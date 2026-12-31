@@ -693,7 +693,7 @@ function hostDetail(name) {
 }
 function directory() {
   let shown = stations.filter((s) =>
-    [s.city, s.code, s.name, s.state, s.region, status(s)]
+    [s.city, s.code, s.name, s.name.replaceAll("ʻ",""), s.state, s.region, status(s)]
       .join(" ")
       .toLowerCase()
       .includes(dirQuery.toLowerCase()),
@@ -1198,7 +1198,7 @@ async function init() {
         s.state,
         s.city,
         s.region,
-        s.frequency,
+        s.frequency, s.name.replaceAll("ʻ",""),
         ...p.tags,
       ]
         .join(" ")
@@ -1238,3 +1238,4 @@ init().catch((err) => {
   main.innerHTML =
     '<h1>Schedules could not load</h1><p>Please reload the guide in a moment. <a href="./radio.json">Check the data file</a>.</p>';
 });
+
