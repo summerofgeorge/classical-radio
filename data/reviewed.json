@@ -331,5 +331,33 @@
         "SymphonyCast"
       ]
     ]
+  },
+  "klef": {
+    "checked": "2026-12-31",
+    "rules": [
+      [
+        "7",
+        "06:00",
+        "09:00",
+        "Sacred Concert"
+      ],
+      [
+        "7",
+        "18:00",
+        "19:00",
+        "From the Top"
+      ]
+    ]
+  },
+  "wipr": {
+    "checked": "2026-12-31",
+    "rules": [
+      [
+        "12345",
+        "17:00",
+        "19:00",
+        "Allegro Driving Time"
+      ]
+    ]
   }
 }

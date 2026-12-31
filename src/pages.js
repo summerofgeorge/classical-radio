@@ -27,7 +27,12 @@ export function article({
   );
   const stats = [
     [count, "US services"],
-    [unique(stations.map((s) => s.state)).length, "states"],
+    [
+      unique(stations.filter((s) => !s.territory).map((s) => s.state)).length,
+      "states · " +
+        unique(stations.filter((s) => s.territory).map((s) => s.state)).length +
+        " territories",
+    ],
     [unique(programs.map((p) => p.key)).length, "programs"],
     [unique(networks.map((p) => p.provider)).length, "shared providers"],
     [unique(local.map((p) => p.key)).length, "station-produced programs"],
@@ -49,7 +54,7 @@ ${configured ? `<p>With your permission, Google Analytics uses cookies to measur
 <section class="criteria"><h2>What earns a listing</h2><ol><li>A US broadcaster with an identifiable classical service or recurring classical shows.</li><li>An official schedule with enough information to determine when a program starts and ends.</li><li>A way to listen on the station’s site or through its published stream.</li></ol></section>
 <h2>What’s covered</h2><div class="metrics">${stats.map(([n, label]) => `<div><b>${n}</b>${label}</div>`).join("")}</div>
 <p>Latest successful schedule check · ${fmt(latest, "short", "UTC")} at ${fmt(latest, "clock", "UTC")}. <a data-nav href="./stations.html">Search the coverage directory</a> for sources, dates and gaps.</p>
-<p>Each service counts once, even if translators carry it across a state. All services here are in one country, the United States. I started around Cleveland and the Great Lakes, including Pennsylvania and New York, to make smaller regional broadcasters easier to find alongside major stations.</p>
+<p>Each service counts once, even if several transmitters carry it. The guide includes US states and territories. Try a week in <a href="./?when=week&amp;state=AK">Alaska</a>, <a href="./?when=week&amp;state=HI">Hawaiʻi</a>, <a href="./?when=week&amp;state=GU">Guam</a> or <a href="./?when=week&amp;state=PR">Puerto Rico</a>. These links show times on your clock.</p>
 <p>Programs count distinct station listings by title and presenter, with recognized shared series counted once. Providers are distinct credited sources of shared shows. The local count includes shows originating at a station even if other stations carry them too.</p>
 <h2>How I read a schedule</h2>
 <p>Station sites, their embedded public radio schedules, host directories and published grids supply the facts. The guide reads dated program slots where available. A weekly label means a recurring time from a published timetable. It can miss a holiday substitution, a pledge drive or a change of host. A schedule never confirms that a program is actually on the air.</p>

@@ -109,6 +109,30 @@ try {
   assert.equal(await p.locator("#map").count(), 0);
   await click('[data-do="togglemap"]');
   await go("?when=week");
+  for (const [key, state, code] of [
+    ["alaska", "AK", "KLEF"],
+    ["hawaii", "HI", "HPR2"],
+    ["guam", "GU", "KPRG"],
+    ["puertoRico", "PR", "WIPR"],
+  ]) {
+    await p.locator("#map.leaflet-container").waitFor();
+    await click('[data-do=focus][data-id="' + key + '"]');
+    await p.locator('.mapSchedule [data-id="' + state + '"]').waitFor();
+    await click("[data-do=areaWeek]");
+    await p.locator(".listing").first().waitFor();
+    assert.equal(new URL(p.url()).searchParams.get("state"), state);
+    assert.ok((await p.locator("#results").innerText()).includes(code));
+    assert.equal(await p.locator("[data-key=zone]").inputValue(), "");
+    await go("?when=week");
+  }
+  await go("?when=week&q=Puerto+Rico");
+  await p.locator('.school-pin[title*="San Juan"]').waitFor();
+  assert.match(await p.locator("#results").innerText(), /Allegro Driving Time/);
+  await go("?when=week&q=Guam");
+  await p.locator('.school-pin[title*="Mangilao"]').waitFor();
+  assert.match(await p.locator("#results").innerText(), /Exploring Music/);
+  await axe("Guam schedule");
+  await go("?when=week");
   await p.locator("#browseSections .jump").last().click();
   assert.ok(await p.locator(".sectionBanner").first().isVisible());
   await click("[data-do=backlist]");

@@ -76,6 +76,55 @@ function clock(x) {
     (m[2] || "00")
   );
 }
+// CoastAlaska grids run Sunday first. A rowspan occupies that day until
+// the next start, so the cell index alone does not identify a weekday.
+export function coastAlaska(raw) {
+  const $ = load(raw),
+    grid = $("table.ss_schedule"),
+    days = grid
+      .find("thead tr")
+      .first()
+      .children()
+      .map((_, el) => tidy($(el).text()))
+      .get(),
+    lines = grid.find("tbody tr"),
+    rules = [],
+    busy = Array(7).fill(0);
+  if (
+    grid.length !== 1 ||
+    lines.length !== 48 ||
+    days.join(" ") !== "Time Sun Mon Tue Wed Thu Fri Sat"
+  )
+    throw Error("Unexpected CoastAlaska grid");
+  const time = (i) =>
+    String(Math.floor(i / 2) % 24).padStart(2, "0") + (i % 2 ? ":30" : ":00");
+  lines.each((i, tr) => {
+    if (clock(tidy($(tr).children("th").text())) !== time(i))
+      throw Error("Unexpected CoastAlaska time");
+    let col = 0;
+    $(tr)
+      .children("td")
+      .each((_, el) => {
+        while (busy[col] > i) col++;
+        const span = Number(el.attribs.rowspan || 1);
+        if (
+          col >= 7 ||
+          !Number.isInteger(span) ||
+          span < 1 ||
+          span + i > 48 ||
+          (el.attribs.colspan || "1") !== "1"
+        )
+          throw Error("Invalid CoastAlaska span");
+        busy[col] = i + span;
+        const title = tidy($(el).text());
+        if (title)
+          rules.push([String(col || 7), time(i), time(i + span), title]);
+        col++;
+      });
+    if (busy.some((end) => end <= i)) throw Error("Missing CoastAlaska cell");
+  });
+  return rules;
+}
 export function dayton(raw) {
   let $ = load(raw),
     rules = [];
@@ -248,6 +297,9 @@ export async function collect(s, today) {
           );
         break;
       }
+      case "coastAlaska":
+        rules = coastAlaska(page);
+        break;
       case "dayton":
         rules = dayton(page);
         break;

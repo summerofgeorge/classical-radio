@@ -843,6 +843,12 @@ dialog::backdrop {
 .school-pin.local {
   background: var(--wine);
 }
+.school-pin.schedulePin,
+.school-cluster.schedulePin {
+  color: var(--ink);
+  border-color: var(--ink);
+  background: white;
+}
 .school-cluster {
   border-radius: 50%;
   font-size: 16px;
@@ -1440,6 +1446,33 @@ dialog::backdrop {
 #frontMap .mapBar .secondary {
   padding: 7px 12px;
   min-height: 38px;
+}
+.mapDestinations, .mapSchedule:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.mapSchedule:not([hidden]) {
+  margin: -4px 0 14px;
+  padding: 4px 14px;
+  font-size: 14px;
+  background: #f3f1ea;
+  justify-content: space-between;
+}
+@media (max-width: 1100px) {
+  .mapDestinations { flex: 1 1 100%; }
+  .mapDestinations button { flex: 1 1 auto; }
+}
+@media (max-width: 750px) {
+  #frontMap .mapDestinations .secondary {
+    flex: 1 1 19%;
+    padding: 5px 4px;
+    font-size: 13px;
+  }
+  #frontMap .mapDestinations .secondary:nth-child(n+5) {
+    flex-basis: 27%;
+  }
 }
 #frontMap .key {
   display: flex;

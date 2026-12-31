@@ -8,11 +8,12 @@ import {
   validate,
   cadence,
   composer,
+  coastAlaska,
   dayton,
   toledo,
   mpr,
 } from "../scripts/adapters.js";
-import { program } from "../scripts/programs.js";
+import { program, relevant } from "../scripts/programs.js";
 import {
   bounds,
   day,
@@ -25,6 +26,88 @@ import {
   toWall,
 } from "../src/core.js";
 const zone = "America/New_York";
+test("CoastAlaska maps rowspans from Sunday through Saturday and rejects malformed grids", () => {
+  const grid =
+    '<table class="ss_schedule"><thead><tr>' +
+    "Time Sun Mon Tue Wed Thu Fri Sat"
+      .split(" ")
+      .map((d) => "<th>" + d + "</th>")
+      .join("") +
+    "</tr></thead><tbody>" +
+    Array.from({ length: 48 }, (_, i) => {
+      const time =
+        (Math.floor(i / 2) % 12 || 12) +
+        (i % 2 ? ":30" : ":00") +
+        (i < 24 ? " am" : " pm");
+      const cells =
+        i === 0
+          ? '<td rowspan="12">Morning</td>' +
+            '<td rowspan="48">Other</td>'.repeat(5) +
+            '<td rowspan="12">Morning</td>'
+          : i === 12
+            ? '<td rowspan="4">Sunday Classical</td><td rowspan="4">Early Classical</td>'
+            : i === 16
+              ? '<td rowspan="32">Later</td>'.repeat(2)
+              : "";
+      return "<tr><th>" + time + "</th>" + cells + "</tr>";
+    }).join("") +
+    "</tbody></table>";
+  const rules = coastAlaska(grid);
+  assert.deepEqual(
+    rules.filter((r) => r[1] === "06:00"),
+    [
+      ["7", "06:00", "08:00", "Sunday Classical"],
+      ["6", "06:00", "08:00", "Early Classical"],
+    ],
+  );
+  assert.throws(
+    () => coastAlaska(grid.replace('rowspan="4"', 'rowspan="3"')),
+    /Missing/,
+  );
+  assert.throws(() => coastAlaska(grid.replace("Sun", "Mon")), /Unexpected/);
+});
+test("Alaska uses daylight time, Puerto Rico and Guam stay fixed across seasons", () => {
+  for (const date of ["2027-01-04", "2027-07-05"]) {
+    const t = at(date, "11:00", "Pacific/Guam");
+    assert.equal(new Date(t).toISOString(), date + "T01:00:00.000Z");
+    assert.equal(
+      toWall(t, "America/Puerto_Rico"),
+      date.slice(0, 8) + (date.includes("-01-") ? "03" : "04") + "T21:00",
+    );
+    assert.equal(
+      toWall(t, "America/Anchorage").slice(-5),
+      date.includes("-01-") ? "16:00" : "17:00",
+    );
+  }
+});
+test("Production credit follows the station, excluding meeting alternatives and classic rock", () => {
+  for (const [id, t] of [
+    ["kuac", "Afternoon Concert"],
+    ["krbd", "Early Classical"],
+    ["klef", "Sacred Concert"],
+    ["wipr", "Allegro Driving Time"],
+  ])
+    assert.equal(program({ id }, t).origin, "Local");
+  assert.equal(program({ id: "kprg" }, "Exploring Music").origin, "National");
+  assert.equal(
+    relevant({ id: "kstk", mixed: true }, "Classic Rock Friday with Nell"),
+    false,
+  );
+  assert.equal(
+    relevant(
+      { id: "kuac", mixed: true },
+      "SymphonyCast or FNSB Borough Assembly Meeting",
+    ),
+    false,
+  );
+  assert.equal(
+    relevant(
+      { id: "kstk", mixed: true },
+      "CBW Assembly Meeting or Classical Guitar Alive",
+    ),
+    false,
+  );
+});
 const d = "2027-03-14",
   now = at(d, "06:00", zone);
 test("DST days span 23 and 25 elapsed hours", () => {
@@ -235,7 +318,10 @@ test("KUSC and KDFC share one regional schedule with two service cities", () => 
 test("Production follows the specific show, independently of geography", () => {
   const data = JSON.parse(fs.readFileSync("dist/radio.json"));
   const find = (station, title) =>
-    program(data.stations.find((s) => s.id === station), title);
+    program(
+      data.stations.find((s) => s.id === station),
+      title,
+    );
   assert.equal(find("hpr2", "Classical Pacific")?.origin, "Local");
   assert.equal(find("hpr2", "Classical 24")?.origin, "National");
   assert.equal(find("khfm", "Weeknights with David Sinkus")?.origin, "Local");
@@ -245,5 +331,8 @@ test("Production follows the specific show, independently of geography", () => {
       "classicalmusicindy.org",
     ),
   );
-  assert.equal(find("kxpr", "Classical Music with Victor Forman")?.origin, "Local");
+  assert.equal(
+    find("kxpr", "Classical Music with Victor Forman")?.origin,
+    "Local",
+  );
 });

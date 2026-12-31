@@ -344,5 +344,45 @@
     "checked": "2026-12-31T12:20:39.419Z",
     "audio": false,
     "issue": "robots disallows"
+  },
+  "klef": {
+    "checked": "2026-12-31T12:43:35.742Z",
+    "reviewChecked": "2026-12-31T12:43:35.742Z",
+    "issue": "Web player only"
+  },
+  "kuac": {
+    "checked": "2026-12-31T12:43:35.742Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "kbbi": {
+    "checked": "2026-12-31T12:43:35.742Z",
+    "mime": "audio/aacp",
+    "audio": true
+  },
+  "krbd": {
+    "checked": "2026-12-31T12:43:35.742Z",
+    "mime": "audio/mpeg",
+    "audio": true
+  },
+  "kfsk": {
+    "checked": "2026-12-31T12:43:35.742Z",
+    "mime": "audio/aac",
+    "audio": true
+  },
+  "kstk": {
+    "checked": "2026-12-31T12:43:36.367Z",
+    "mime": "audio/mpeg",
+    "audio": true
+  },
+  "kprg": {
+    "checked": "2026-12-31T12:43:36.939Z",
+    "audio": false,
+    "issue": "HTTP 405"
+  },
+  "wipr": {
+    "checked": "2026-12-31T12:43:37.141Z",
+    "reviewChecked": "2026-12-31T12:43:37.141Z",
+    "issue": "Web player only"
   }
 }

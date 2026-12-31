@@ -69,7 +69,7 @@ const labels = {
   host: "Host",
   network: "Provider",
   country: "Country",
-  state: "State",
+  state: "State or territory",
   near: "Near",
   radius: "Distance",
   favorites: "Favorites",
@@ -91,7 +91,124 @@ const zones = {
   "America/Los_Angeles": "Pacific",
   "America/Anchorage": "Alaska",
   "Pacific/Honolulu": "Hawaii",
+  "Pacific/Guam": "Guam",
+  "America/Puerto_Rico": "Puerto Rico",
 };
+const destinations = {
+  us: {
+    name: "Mainland",
+    bounds: [
+      [24, -125],
+      [50, -66],
+    ],
+  },
+  lakes: {
+    name: "Great Lakes",
+    bounds: [
+      [38, -94],
+      [49, -74],
+    ],
+  },
+  alaska: {
+    name: "Alaska",
+    state: "AK",
+    bounds: [
+      [54.5, -157],
+      [66.5, -130],
+    ],
+  },
+  hawaii: {
+    name: "Hawaiʻi",
+    state: "HI",
+    bounds: [
+      [18.8, -160.3],
+      [22.3, -154.7],
+    ],
+  },
+  guam: {
+    name: "Guam",
+    state: "GU",
+    bounds: [
+      [13.18, 144.52],
+      [13.7, 145.1],
+    ],
+    zoom: 9,
+  },
+  puertoRico: {
+    name: "Puerto Rico",
+    state: "PR",
+    bounds: [
+      [17.88, -67.4],
+      [18.56, -65.2],
+    ],
+    zoom: 9,
+  },
+};
+const destinationFor = (state) =>
+  state &&
+  Object.keys(destinations).find((k) => destinations[k].state === state);
+const areas = {
+  AL: "Alabama",
+  AK: "Alaska",
+  AZ: "Arizona",
+  AR: "Arkansas",
+  CA: "California",
+  CO: "Colorado",
+  CT: "Connecticut",
+  DE: "Delaware",
+  DC: "District of Columbia",
+  FL: "Florida",
+  GA: "Georgia",
+  GU: "Guam",
+  HI: "Hawaiʻi",
+  ID: "Idaho",
+  IL: "Illinois",
+  IN: "Indiana",
+  IA: "Iowa",
+  KS: "Kansas",
+  KY: "Kentucky",
+  LA: "Louisiana",
+  ME: "Maine",
+  MD: "Maryland",
+  MA: "Massachusetts",
+  MI: "Michigan",
+  MN: "Minnesota",
+  MS: "Mississippi",
+  MO: "Missouri",
+  MT: "Montana",
+  NE: "Nebraska",
+  NV: "Nevada",
+  NH: "New Hampshire",
+  NJ: "New Jersey",
+  NM: "New Mexico",
+  NY: "New York",
+  NC: "North Carolina",
+  ND: "North Dakota",
+  OH: "Ohio",
+  OK: "Oklahoma",
+  OR: "Oregon",
+  PA: "Pennsylvania",
+  PR: "Puerto Rico",
+  RI: "Rhode Island",
+  SC: "South Carolina",
+  SD: "South Dakota",
+  TN: "Tennessee",
+  TX: "Texas",
+  UT: "Utah",
+  VT: "Vermont",
+  VA: "Virginia",
+  WA: "Washington",
+  WV: "West Virginia",
+  WI: "Wisconsin",
+  WY: "Wyoming",
+};
+const areaSearch = (s) =>
+  [
+    areas[s.state],
+    s.state === "HI" ? "Hawaii" : "",
+    s.territory ? "US territories" : "",
+    s.id === "kprg" ? "Northern Mariana Islands CNMI" : "",
+  ].join(" ");
 const defaultZone =
   Intl.DateTimeFormat().resolvedOptions().timeZone || "America/New_York";
 let zoneChoice = read("selectedZone", "");
@@ -306,7 +423,11 @@ const listen = (s) =>
         "listen",
         `data-id="${s.id}" aria-label="${playing(s) ? "Pause" : "Listen live to"} ${s.code}" title="Live station stream"`,
       )
-    : ext(s.url, "Station player", `data-site="${s.id}" class="listen web"`);
+    : ext(
+        s.player || s.url,
+        "Station player",
+        `data-site="${s.id}" class="listen web"`,
+      );
 const tag = (p) =>
   p.origin === "Unknown"
     ? ""
@@ -363,7 +484,15 @@ function controls() {
  ${button("more", icon("filter") + (more ? "Fewer filters" : "More filters"), "secondary", `aria-expanded="${more}" aria-controls="extra"`)}</div>
  <div class="extra" id="extra" ${more ? "" : "hidden"}>
  ${select("station", stationOptions(false), "All stations")}${select("origin", originLabels, "All origins")}${select("host", unique(programs.map((p) => p.host)), "All hosts")}${select("network", unique(programs.map((p) => p.provider)), "All providers")}
- ${select("format", ["Live host", "Recorded", "Continuous", "Unspecified"], "All formats")}${select("country", { US: "United States" }, "All countries")}${select("state", unique(stations.map((s) => s.state)), "All states")}
+ ${select("format", ["Live host", "Recorded", "Continuous", "Unspecified"], "All formats")}${select("country", { US: "United States" }, "All countries")}${select(
+   "state",
+   Object.fromEntries(
+     unique(stations.map((s) => s.state))
+       .map((code) => [code, areas[code] || code])
+       .sort((a, b) => a[1].localeCompare(b[1])),
+   ),
+   "All states & territories",
+ )}
  ${select("near", { ...stationOptions(true), ...(position ? { device: "My location" } : {}) }, "Any city")}${select("radius", Object.fromEntries([50, 100, 200, 500, 1000].map((n) => [n, n + " miles"])))}
  ${button("locate", icon("map") + "Use my location", "link")}<p class="muted">Choose a city or share your location for this tab. Distance is measured to station cities.</p></div>
  <div class="actions"><label class="check"><input id="local" type="checkbox" ${f.origin === "Local" ? "checked" : ""}>Produced by the station</label><label class="check"><input type="checkbox" id="favonly" ${f.favorites || view === "mine" ? "checked" : ""} ${view === "mine" ? "disabled" : ""}>Favorites only</label>
@@ -594,12 +723,12 @@ function results() {
     note +=
       " Past listings are limited to retained schedules, not a broadcast archive.";
   if (!hits.length) {
-    if ($("#frontMap")) showMap([], near);
+    if ($("#frontMap")) showMap([], near, result.selected);
     holder.innerHTML = '<p class="note">' + esc(note) + "</p>" + empty();
     return;
   }
   holder.innerHTML = `<p class="note">${esc(note)} Times come from station schedules. Live broadcasts may differ. <span class="tip">${view === "map" ? "Markers show service cities, not FM range." : "Open a program for sources and station links."}</span></p><div id="content"></div>`;
-  if ($("#frontMap")) showMap(hits, near);
+  if ($("#frontMap")) showMap(hits, near, result.selected);
   if (view === "grid") showGrid(result);
   else if (view !== "map") $("#content").innerHTML = listHTML(hits, near);
 }
@@ -614,7 +743,7 @@ function script(src) {
   });
 }
 let libraries;
-async function showMap(hits, near) {
+async function showMap(hits, near, selected) {
   const points = [...new Set(hits.map((e) => e.s))];
   const places = points.flatMap(cities);
   const panel = $("#frontMap");
@@ -628,9 +757,15 @@ async function showMap(hits, near) {
     return;
   }
   panel.innerHTML = `<div id="map" aria-label="Station service cities"></div>
-  <div class="mapBar">${button("focus", "Mainland", "secondary", 'data-id="us"')}${button("focus", "Great Lakes", "secondary", 'data-id="lakes"')}${button("focus", "Hawaiʻi", "secondary", 'data-id="hawaii"')}${button("focus", "Fit results", "secondary", 'data-id="fit"')}
+  <div class="mapBar"><div class="mapDestinations">${Object.entries(
+    destinations,
+  )
+    .map(([k, d]) => button("focus", d.name, "secondary", `data-id="${k}"`))
+    .join(
+      "",
+    )}${button("focus", "Fit results", "secondary", 'data-id="fit"')}</div>
   <div class="key"><i></i> Station-produced <i></i> Other shows</div>
-  ${view === "list" ? button("togglemap", "Hide map", "link", 'aria-expanded="true"') : ""}</div>`;
+  ${view === "list" ? button("togglemap", "Hide map", "link", 'aria-expanded="true"') : ""}</div><div class="mapSchedule" role="status" hidden></div>`;
   if (view === "map" && hits.length)
     $("#content").innerHTML =
       `<h2>Stations on this map</h2><div class="mapList">${points.map((s) => button("pin", esc(stationName(s)), "under", `data-id="${s.id}"`)).join("")}</div>`;
@@ -651,17 +786,22 @@ async function showMap(hits, near) {
       zoomAnimation: false,
       zoomSnap: 0.25,
       maxZoom: 9,
-      minZoom: 2,
+      minZoom: 0,
       scrollWheelZoom: false,
     }));
 
     const layer = L.markerClusterGroup({
       maxClusterRadius: 48,
+      animate: false,
       showCoverageOnHover: false,
       iconCreateFunction: (c) =>
         L.divIcon({
           html: `<span>${c.getChildCount()}</span>`,
-          className: "school-cluster",
+          className:
+            "school-cluster" +
+            (c.getAllChildMarkers().every((x) => x.options.preview)
+              ? " schedulePin"
+              : ""),
           iconSize: [37, 37],
         }),
     });
@@ -704,41 +844,81 @@ async function showMap(hits, near) {
       }
     };
     m.addLayer(layer);
-    m.radioFocus = (k) =>
-      m.fitBounds(
-        k === "us" || (k === "fit" && !places.length)
-          ? [
-              [24, -125],
-              [50, -66],
-            ]
-          : k === "lakes"
-            ? [
-                [38, -94],
-                [49, -74],
-              ]
-            : k === "hawaii"
-              ? [
-                  [18.8, -160.3],
-                  [22.3, -154.7],
-                ]
-              : places.map((s) => [s.lat, s.lng]),
-        {
-          paddingTopLeft: [57, 39],
-          paddingBottomRight: [34, 39],
-          maxZoom: 7,
-          animate: false,
-        },
-      );
+    const preview = panel.querySelector(".mapSchedule");
+    let upcoming = [];
+    m.radioFocus = (k) => {
+      const dest = destinations[k],
+        state = dest?.state;
+      m.radioDestination = k;
+      m.closePopup();
+      if (upcoming.length) layer.removeLayers(upcoming);
+      upcoming = [];
+      preview.hidden = !state;
+      preview.replaceChildren();
+      if (state) {
+        // A part-time station can be between shows. Keep its next listing
+        // discoverable without counting it as a match for the chosen time.
+        const others = new Set(
+          selected
+            .filter(
+              (e) => e.s.state === state && !points.includes(e.s) && e.b > now,
+            )
+            .map((e) => e.s),
+        );
+        for (const s of others) {
+          const marker = L.marker([s.lat, s.lng], {
+            title: s.code + " · " + s.city + " · View schedule",
+            preview: true,
+            icon: L.divIcon({
+              html: esc(s.code),
+              className: "school-pin schedulePin",
+              iconSize: [45, 35],
+            }),
+          });
+          marker.on("click", () => stationDetail(s));
+          upcoming.push(marker);
+        }
+        if (upcoming.length) layer.addLayers(upcoming);
+        const n = points.filter((s) => s.state === state).length;
+        const summary = n
+          ? n + " matching station" + (n === 1 ? "" : "s")
+          : "No matching listings";
+        const fullWeek =
+          Object.keys(f).every(
+            (key) => key in defaults || key === "state" || !f[key],
+          ) &&
+          f.when === "week" &&
+          f.state === state;
+        preview.innerHTML = `<span><b>${dest.name}</b> · ${summary}${upcoming.length ? " · Outlined pins show other times." : ""}</span>${fullWeek ? "" : button("areaWeek", dest.name + " this week →", "link", `data-id="${state}"`)}`;
+      }
+      const fit =
+        dest?.bounds ||
+        (places.length
+          ? places.map((s) => [s.lat, s.lng])
+          : destinations.us.bounds);
+      const compact = m.getSize().x < 520;
+      m.fitBounds(fit, {
+        paddingTopLeft: [compact ? 29 : 52, 35],
+        paddingBottomRight: [compact ? 29 : 34, 35],
+        maxZoom: dest?.zoom || 7,
+        animate: false,
+      });
+    };
     m.radioPin = (id) => {
       const marker = markers[id];
       pane.scrollIntoView({ block: "center" });
       layer.zoomToShowLayer(marker, () => marker.openPopup());
     };
+    const states = new Set(selected.map((e) => e.s.state));
+    const target = destinationFor(
+      f.state || (states.size === 1 && selected[0].s.state),
+    );
     m.radioFocus(
-      places.length &&
+      target ||
+        (places.length &&
         (f.region || f.state || f.station || near || f.q || f.favorites)
-        ? "fit"
-        : "us",
+          ? "fit"
+          : "us"),
     );
     m.on("moveend", () => m.fire("schoolmarkerschange"));
     await addPoliticalBasemap(m);
@@ -827,6 +1007,7 @@ function stationDetail(s) {
     s.code + " · " + s.name,
     `<p>${esc(s.frequency)} · ${esc(locationLabel(s))}, US · ${esc(s.zone)}</p>
  <div class="line">${listen(s)} ${favorite(s.id, s.code, " Save station")}</div>
+ ${s.note ? `<p>${esc(s.note)}</p>` : ""}
  <h3>Scheduled now</h3>${live ? agenda([live]) : "<p>No current classical listing. Check the station for other programming.</p>"}${links(s)}
  <p>${status(s)} · ${s.verified?.slice(0, 10) || "No check"} · ${s.partial ? "Selected hours only. " : ""}${s.mixed ? "This service also airs other formats." : ""}</p>
  ${voices.length ? `<h3>Local voices</h3>${voices.map((host) => hostButton({ host })).join(" · ")}` : ""}
@@ -869,6 +1050,7 @@ function directory() {
       stationName(s),
       s.name.replaceAll("ʻ", ""),
       s.state,
+      areaSearch(s),
       s.region,
       status(s),
     ]
@@ -1222,6 +1404,11 @@ document.addEventListener("click", async (ev) => {
     case "focus":
       map?.radioFocus?.(id);
       break;
+    case "areaWeek":
+      f = { ...defaults, zone: f.zone, when: "week", state: id };
+      expanded = false;
+      navigate("list");
+      break;
     case "pin":
       if (map?.radioPin) map.radioPin(id);
       else stationDetail(lookup[id]);
@@ -1415,6 +1602,7 @@ async function init() {
         s.code,
         s.name,
         s.state,
+        areaSearch(s),
         s.city,
         s.region,
         s.frequency,
@@ -1449,10 +1637,15 @@ async function init() {
       results();
       if (scroll && $(".gridScroll")) $(".gridScroll").scrollLeft = scroll;
     } else if (map && !$(".leaflet-popup")) {
-      const pt = map.getCenter(),
+      const destination = map.radioDestination,
+        pt = map.getCenter(),
         zoom = map.getZoom();
       results();
-      queueMicrotask(() => map?.setView(pt, zoom, { animate: false }));
+      queueMicrotask(() => {
+        if (destination && map?.radioDestination !== destination)
+          map?.radioFocus?.(destination);
+        map?.setView(pt, zoom, { animate: false });
+      });
     }
   }, 60000);
 }

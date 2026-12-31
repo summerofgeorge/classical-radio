@@ -16,6 +16,7 @@ if (stations.length !== new Set(stations.map((s) => s.id)).size)
 for (const s of stations) {
   for (let url of [
     s.url,
+    s.player,
     s.schedule,
     s.stream,
     s.streamSource,

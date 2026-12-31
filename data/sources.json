@@ -42889,5 +42889,6993 @@
       ]
     ],
     "verified": "2026-12-31T12:20:34.777Z"
+  },
+  "klef": {
+    "rows": [
+      [
+        1798988400000,
+        1798999200000,
+        "Sacred Concert",
+        "Weekly"
+      ],
+      [
+        1799031600000,
+        1799035200000,
+        "From the Top",
+        "Weekly"
+      ]
+    ],
+    "verified": "2026-12-31"
+  },
+  "kuac": {
+    "rows": [
+      [
+        1798621200000,
+        1798639200000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798639200000,
+        1798650000000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798650000000,
+        1798657200000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1798657200000,
+        1798660800000,
+        "Line One: Your Health Connection",
+        "Dated"
+      ],
+      [
+        1798660800000,
+        1798664400000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798664400000,
+        1798668000000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798668000000,
+        1798669800000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1798669800000,
+        1798675200000,
+        "Afternoon Concert",
+        "Dated"
+      ],
+      [
+        1798675200000,
+        1798678800000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798678800000,
+        1798686000000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798686000000,
+        1798687800000,
+        "Alaska News Nightly",
+        "Dated"
+      ],
+      [
+        1798687800000,
+        1798689600000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1798689600000,
+        1798693200000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1798693200000,
+        1798696800000,
+        "Banjo Signal or Listenin' with Mace",
+        "Dated"
+      ],
+      [
+        1798696800000,
+        1798704000000,
+        "'Round Midnight",
+        "Dated"
+      ],
+      [
+        1798704000000,
+        1798707600000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1798707600000,
+        1798725600000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798725600000,
+        1798736400000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798736400000,
+        1798743600000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1798743600000,
+        1798747200000,
+        "Planet Money/How I Built This or the FNSB Board of Ed Meeting",
+        "Dated"
+      ],
+      [
+        1798747200000,
+        1798750800000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798750800000,
+        1798754400000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798754400000,
+        1798756200000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1798756200000,
+        1798761600000,
+        "Classical 24",
+        "Special"
+      ],
+      [
+        1798761600000,
+        1798765200000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798765200000,
+        1798772400000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798772400000,
+        1798774200000,
+        "Alaska News Nightly",
+        "Dated"
+      ],
+      [
+        1798774200000,
+        1798776000000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1798776000000,
+        1798783200000,
+        "SymphonyCast or FNSB Borough Assembly Meeting",
+        "Dated"
+      ],
+      [
+        1798783200000,
+        1798790400000,
+        "'Round Midnight",
+        "Dated"
+      ],
+      [
+        1798790400000,
+        1798794000000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1798794000000,
+        1798812000000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798812000000,
+        1798822800000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798822800000,
+        1798830000000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1798830000000,
+        1798837200000,
+        "Science Friday",
+        "Special"
+      ],
+      [
+        1798837200000,
+        1798840800000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798840800000,
+        1798842600000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1798842600000,
+        1798848000000,
+        "Classical 24",
+        "Special"
+      ],
+      [
+        1798848000000,
+        1798851600000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798851600000,
+        1798858800000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798858800000,
+        1798860600000,
+        "Alaska News Nightly",
+        "Dated"
+      ],
+      [
+        1798860600000,
+        1798862400000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1798862400000,
+        1798866000000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1798866000000,
+        1798869600000,
+        "Alaska's Fresh Catch",
+        "Dated"
+      ],
+      [
+        1798869600000,
+        1798880400000,
+        "'Round Midnight",
+        "Dated"
+      ],
+      [
+        1798880400000,
+        1798902000000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798902000000,
+        1798905600000,
+        "Freakonomics",
+        "Dated"
+      ],
+      [
+        1798905600000,
+        1798912800000,
+        "Weekend Edition",
+        "Dated"
+      ],
+      [
+        1798912800000,
+        1798916400000,
+        "A Way With Words",
+        "Special"
+      ],
+      [
+        1798916400000,
+        1798920000000,
+        "Wait Wait... Don't Tell Me",
+        "Dated"
+      ],
+      [
+        1798920000000,
+        1798923600000,
+        "Tiny Desk Radio",
+        "Dated"
+      ],
+      [
+        1798923600000,
+        1798927200000,
+        "Acoustic Accents",
+        "Dated"
+      ],
+      [
+        1798927200000,
+        1798930800000,
+        "Travel with Rick Steves",
+        "Dated"
+      ],
+      [
+        1798930800000,
+        1798934400000,
+        "Big Picture Science",
+        "Dated"
+      ],
+      [
+        1798934400000,
+        1798938000000,
+        "RadioLab",
+        "Dated"
+      ],
+      [
+        1798938000000,
+        1798941600000,
+        "Weekend All Things Considered",
+        "Dated"
+      ],
+      [
+        1798941600000,
+        1798948800000,
+        "Mountain Stage",
+        "Dated"
+      ],
+      [
+        1798948800000,
+        1798956000000,
+        "Any Old Time",
+        "Dated"
+      ],
+      [
+        1798956000000,
+        1798966800000,
+        "The Oldies Show",
+        "Dated"
+      ],
+      [
+        1798966800000,
+        1798988400000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798988400000,
+        1798992000000,
+        "This Old House Radio Hour",
+        "Dated"
+      ],
+      [
+        1798992000000,
+        1798999200000,
+        "Weekend Edition",
+        "Dated"
+      ],
+      [
+        1798999200000,
+        1799002800000,
+        "On the Media",
+        "Dated"
+      ],
+      [
+        1799002800000,
+        1799006400000,
+        "The Splendid Table",
+        "Dated"
+      ],
+      [
+        1799006400000,
+        1799010000000,
+        "From the Top",
+        "Dated"
+      ],
+      [
+        1799010000000,
+        1799020800000,
+        "Opera",
+        "Dated"
+      ],
+      [
+        1799020800000,
+        1799024400000,
+        "After the Opera",
+        "Special"
+      ],
+      [
+        1799024400000,
+        1799028000000,
+        "Weekend All Things Considered",
+        "Dated"
+      ],
+      [
+        1799028000000,
+        1799031600000,
+        "TED Radio Hour",
+        "Dated"
+      ],
+      [
+        1799031600000,
+        1799035200000,
+        "Postcards",
+        "Dated"
+      ],
+      [
+        1799035200000,
+        1799042400000,
+        "Funk Roots",
+        "Dated"
+      ],
+      [
+        1799042400000,
+        1799046000000,
+        "Jazz Night in America",
+        "Dated"
+      ],
+      [
+        1799046000000,
+        1799049600000,
+        "Hearts of Space",
+        "Dated"
+      ],
+      [
+        1799049600000,
+        1799053200000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799053200000,
+        1799071200000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799071200000,
+        1799082000000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799082000000,
+        1799089200000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1799089200000,
+        1799092800000,
+        "Hidden Brain",
+        "Dated"
+      ],
+      [
+        1799092800000,
+        1799096400000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799096400000,
+        1799100000000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799100000000,
+        1799101800000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799101800000,
+        1799107200000,
+        "Classical 24",
+        "Special"
+      ],
+      [
+        1799107200000,
+        1799110800000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799110800000,
+        1799118000000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799118000000,
+        1799119800000,
+        "Alaska News Nightly",
+        "Dated"
+      ],
+      [
+        1799119800000,
+        1799121600000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799121600000,
+        1799125200000,
+        "eTown",
+        "Dated"
+      ],
+      [
+        1799125200000,
+        1799128800000,
+        "Beale Street Caravan",
+        "Dated"
+      ],
+      [
+        1799128800000,
+        1799136000000,
+        "'Round Midnight",
+        "Dated"
+      ],
+      [
+        1799136000000,
+        1799139600000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1799139600000,
+        1799157600000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799157600000,
+        1799168400000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799168400000,
+        1799175600000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1799175600000,
+        1799179200000,
+        "Talk of Alaska",
+        "Dated"
+      ],
+      [
+        1799179200000,
+        1799182800000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799182800000,
+        1799186400000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799186400000,
+        1799188200000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799188200000,
+        1799193600000,
+        "Classical 24",
+        "Special"
+      ],
+      [
+        1799193600000,
+        1799197200000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799197200000,
+        1799204400000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799204400000,
+        1799206200000,
+        "Alaska News Nightly",
+        "Dated"
+      ],
+      [
+        1799206200000,
+        1799208000000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799208000000,
+        1799211600000,
+        "The More You Look/FNSB School Board 1st and 3rd Tuesdays",
+        "Dated"
+      ],
+      [
+        1799211600000,
+        1799215200000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1799215200000,
+        1799222400000,
+        "'Round Midnight",
+        "Dated"
+      ],
+      [
+        1799222400000,
+        1799226000000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1799226000000,
+        1799244000000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799244000000,
+        1799254800000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799254800000,
+        1799262000000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1799262000000,
+        1799265600000,
+        "Line One: Your Health Connection",
+        "Dated"
+      ],
+      [
+        1799265600000,
+        1799269200000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799269200000,
+        1799272800000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799272800000,
+        1799274600000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799274600000,
+        1799280000000,
+        "Afternoon Concert",
+        "Dated"
+      ],
+      [
+        1799280000000,
+        1799283600000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799283600000,
+        1799290800000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799290800000,
+        1799292600000,
+        "Alaska News Nightly",
+        "Dated"
+      ],
+      [
+        1799292600000,
+        1799294400000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799294400000,
+        1799298000000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1799298000000,
+        1799301600000,
+        "Banjo Signal or Listenin' with Mace",
+        "Dated"
+      ],
+      [
+        1799301600000,
+        1799308800000,
+        "'Round Midnight",
+        "Dated"
+      ],
+      [
+        1799308800000,
+        1799312400000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1799312400000,
+        1799330400000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799330400000,
+        1799341200000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799341200000,
+        1799348400000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1799348400000,
+        1799352000000,
+        "Planet Money/How I Built This or the FNSB Board of Ed Meeting",
+        "Dated"
+      ],
+      [
+        1799352000000,
+        1799355600000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799355600000,
+        1799359200000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799359200000,
+        1799361000000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799361000000,
+        1799366400000,
+        "Classical 24",
+        "Special"
+      ],
+      [
+        1799366400000,
+        1799370000000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799370000000,
+        1799377200000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799377200000,
+        1799379000000,
+        "Alaska News Nightly",
+        "Dated"
+      ],
+      [
+        1799379000000,
+        1799380800000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799380800000,
+        1799388000000,
+        "SymphonyCast or FNSB Borough Assembly Meeting",
+        "Dated"
+      ],
+      [
+        1799388000000,
+        1799395200000,
+        "'Round Midnight",
+        "Dated"
+      ],
+      [
+        1799395200000,
+        1799398800000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1799398800000,
+        1799416800000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799416800000,
+        1799427600000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799427600000,
+        1799434800000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1799434800000,
+        1799442000000,
+        "Science Friday",
+        "Special"
+      ],
+      [
+        1799442000000,
+        1799445600000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799445600000,
+        1799447400000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799447400000,
+        1799452800000,
+        "Classical 24",
+        "Special"
+      ],
+      [
+        1799452800000,
+        1799456400000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799456400000,
+        1799463600000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799463600000,
+        1799465400000,
+        "Alaska News Nightly",
+        "Dated"
+      ],
+      [
+        1799465400000,
+        1799467200000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799467200000,
+        1799470800000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1799470800000,
+        1799474400000,
+        "Alaska's Fresh Catch",
+        "Dated"
+      ],
+      [
+        1799474400000,
+        1799485200000,
+        "'Round Midnight",
+        "Dated"
+      ],
+      [
+        1799485200000,
+        1799506800000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799506800000,
+        1799510400000,
+        "Freakonomics",
+        "Dated"
+      ],
+      [
+        1799510400000,
+        1799517600000,
+        "Weekend Edition",
+        "Dated"
+      ],
+      [
+        1799517600000,
+        1799521200000,
+        "A Way With Words",
+        "Special"
+      ],
+      [
+        1799521200000,
+        1799524800000,
+        "Wait Wait... Don't Tell Me",
+        "Dated"
+      ],
+      [
+        1799524800000,
+        1799528400000,
+        "Tiny Desk Radio",
+        "Dated"
+      ],
+      [
+        1799528400000,
+        1799532000000,
+        "Acoustic Accents",
+        "Dated"
+      ],
+      [
+        1799532000000,
+        1799535600000,
+        "Travel with Rick Steves",
+        "Dated"
+      ],
+      [
+        1799535600000,
+        1799539200000,
+        "Big Picture Science",
+        "Dated"
+      ],
+      [
+        1799539200000,
+        1799542800000,
+        "RadioLab",
+        "Dated"
+      ],
+      [
+        1799542800000,
+        1799546400000,
+        "Weekend All Things Considered",
+        "Dated"
+      ],
+      [
+        1799546400000,
+        1799553600000,
+        "Mountain Stage",
+        "Dated"
+      ],
+      [
+        1799553600000,
+        1799560800000,
+        "Any Old Time",
+        "Dated"
+      ],
+      [
+        1799560800000,
+        1799571600000,
+        "The Oldies Show",
+        "Dated"
+      ]
+    ],
+    "verified": "2026-12-31T12:43:32.975Z"
+  },
+  "kbbi": {
+    "rows": [
+      [
+        1798621200000,
+        1798628400000,
+        "Echoes",
+        "Dated"
+      ],
+      [
+        1798628400000,
+        1798630200000,
+        "BBC World Service",
+        "Special"
+      ],
+      [
+        1798630200000,
+        1798632000000,
+        "Analysis (BBC WS)",
+        "Special"
+      ],
+      [
+        1798632000000,
+        1798639200000,
+        "BBC World Service",
+        "Special"
+      ],
+      [
+        1798639200000,
+        1798642800000,
+        "Democracy Now",
+        "Dated"
+      ],
+      [
+        1798642800000,
+        1798650000000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798650000000,
+        1798653600000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1798653600000,
+        1798660800000,
+        "Candlelight Carols with the Homer High School Swing Choir",
+        "Special"
+      ],
+      [
+        1798660800000,
+        1798664400000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798664400000,
+        1798668000000,
+        "The World",
+        "Dated"
+      ],
+      [
+        1798668000000,
+        1798675200000,
+        "The Wheel Watch",
+        "Special"
+      ],
+      [
+        1798675200000,
+        1798678800000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798678800000,
+        1798686000000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798686000000,
+        1798687800000,
+        "Alaska News Nightly",
+        "Dated"
+      ],
+      [
+        1798687800000,
+        1798689600000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1798689600000,
+        1798696800000,
+        "Under the Radar",
+        "Special"
+      ],
+      [
+        1798696800000,
+        1798704000000,
+        "Drifter's Escape",
+        "Special"
+      ],
+      [
+        1798704000000,
+        1798707600000,
+        "Putumayo World Music Hour",
+        "Dated"
+      ],
+      [
+        1798707600000,
+        1798714800000,
+        "Echoes",
+        "Dated"
+      ],
+      [
+        1798714800000,
+        1798716600000,
+        "BBC World Service",
+        "Special"
+      ],
+      [
+        1798716600000,
+        1798718400000,
+        "Analysis (BBC WS)",
+        "Special"
+      ],
+      [
+        1798718400000,
+        1798725600000,
+        "BBC World Service",
+        "Special"
+      ],
+      [
+        1798725600000,
+        1798729200000,
+        "Democracy Now",
+        "Dated"
+      ],
+      [
+        1798729200000,
+        1798736400000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798736400000,
+        1798740000000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1798740000000,
+        1798743600000,
+        "Native America Calling",
+        "Special"
+      ],
+      [
+        1798743600000,
+        1798747200000,
+        "RadioLab",
+        "Dated"
+      ],
+      [
+        1798747200000,
+        1798750800000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798750800000,
+        1798754400000,
+        "The World",
+        "Dated"
+      ],
+      [
+        1798754400000,
+        1798761600000,
+        "DJ Wes",
+        "Special"
+      ],
+      [
+        1798761600000,
+        1798765200000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798765200000,
+        1798772400000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798772400000,
+        1798774200000,
+        "Alaska News Nightly",
+        "Dated"
+      ],
+      [
+        1798774200000,
+        1798776000000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1798776000000,
+        1798783200000,
+        "The Mixtape",
+        "Special"
+      ],
+      [
+        1798783200000,
+        1798786800000,
+        "Many Moods of Ben Vaughn",
+        "Special"
+      ],
+      [
+        1798786800000,
+        1798790400000,
+        "International Americana Music Show",
+        "Special"
+      ],
+      [
+        1798790400000,
+        1798794000000,
+        "Afropop Worldwide",
+        "Dated"
+      ],
+      [
+        1798794000000,
+        1798801200000,
+        "Echoes",
+        "Dated"
+      ],
+      [
+        1798801200000,
+        1798803000000,
+        "BBC World Service",
+        "Special"
+      ],
+      [
+        1798803000000,
+        1798804800000,
+        "Analysis (BBC WS)",
+        "Special"
+      ],
+      [
+        1798804800000,
+        1798812000000,
+        "BBC World Service",
+        "Special"
+      ],
+      [
+        1798812000000,
+        1798815600000,
+        "Democracy Now",
+        "Dated"
+      ],
+      [
+        1798815600000,
+        1798822800000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798822800000,
+        1798826400000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1798826400000,
+        1798830000000,
+        "Slack Tide",
+        "Dated"
+      ],
+      [
+        1798830000000,
+        1798837200000,
+        "Science Friday",
+        "Special"
+      ],
+      [
+        1798837200000,
+        1798840800000,
+        "The World",
+        "Dated"
+      ],
+      [
+        1798840800000,
+        1798848000000,
+        "Potluck",
+        "Special"
+      ],
+      [
+        1798848000000,
+        1798851600000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798851600000,
+        1798858800000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798858800000,
+        1798860600000,
+        "Alaska News Nightly",
+        "Dated"
+      ],
+      [
+        1798860600000,
+        1798862400000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1798862400000,
+        1798869600000,
+        "Faking Friday",
+        "Dated"
+      ],
+      [
+        1798869600000,
+        1798876800000,
+        "Blues, Etc.",
+        "Dated"
+      ],
+      [
+        1798876800000,
+        1798880340000,
+        "Atomic Age Cocktail Party",
+        "Special"
+      ],
+      [
+        1798880400000,
+        1798884000000,
+        "Live From Jorma Kaukonen's Fur Peace Ranch",
+        "Special"
+      ],
+      [
+        1798884000000,
+        1798887600000,
+        "Bluegrass Breakdown",
+        "Special"
+      ],
+      [
+        1798887600000,
+        1798902000000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798902000000,
+        1798914900000,
+        "Weekend Edition Saturday",
+        "Dated"
+      ],
+      [
+        1798914900000,
+        1798915140000,
+        "Kachemak Currents",
+        "Special"
+      ],
+      [
+        1798915140000,
+        1798916400000,
+        "Weekend Edition Saturday",
+        "Dated"
+      ],
+      [
+        1798916400000,
+        1798920000000,
+        "Wait Wait... Don't Tell Me",
+        "Dated"
+      ],
+      [
+        1798920000000,
+        1798923600000,
+        "Big Picture Science",
+        "Dated"
+      ],
+      [
+        1798923600000,
+        1798924440000,
+        "Alaska Fisheries Report",
+        "Dated"
+      ],
+      [
+        1798924500000,
+        1798927140000,
+        "The Deeper Cuts Mix",
+        "Special"
+      ],
+      [
+        1798927200000,
+        1798930800000,
+        "Acoustic Accents",
+        "Special"
+      ],
+      [
+        1798930800000,
+        1798938000000,
+        "American Routes",
+        "Dated"
+      ],
+      [
+        1798938000000,
+        1798941600000,
+        "Weekend All Things Considered",
+        "Dated"
+      ],
+      [
+        1798941600000,
+        1798948800000,
+        "Mountain Stage",
+        "Special"
+      ],
+      [
+        1798948800000,
+        1798956000000,
+        "Set Net",
+        "Special"
+      ],
+      [
+        1798956000000,
+        1798963200000,
+        "The Heart of Saturday Night",
+        "Dated"
+      ],
+      [
+        1798963200000,
+        1798966800000,
+        "Blues Before Sunrise",
+        "Dated"
+      ],
+      [
+        1798966800000,
+        1798974000000,
+        "Blues Before Sunrise",
+        "Dated"
+      ],
+      [
+        1798974000000,
+        1798988400000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798988400000,
+        1799002800000,
+        "Weekend Edition Sunday",
+        "Dated"
+      ],
+      [
+        1799002800000,
+        1799006400000,
+        "Sunday Baroque",
+        "Dated"
+      ],
+      [
+        1799006400000,
+        1799010000000,
+        "From the Top",
+        "Dated"
+      ],
+      [
+        1799010000000,
+        1799013600000,
+        "Milk Street Radio",
+        "Dated"
+      ],
+      [
+        1799013600000,
+        1799017200000,
+        "Travel with Rick Steves",
+        "Dated"
+      ],
+      [
+        1799017200000,
+        1799020800000,
+        "This Old House Radio Hour",
+        "Dated"
+      ],
+      [
+        1799020800000,
+        1799022600000,
+        "Counterspin",
+        "Dated"
+      ],
+      [
+        1799022600000,
+        1799024400000,
+        "Bioneers",
+        "Dated"
+      ],
+      [
+        1799024400000,
+        1799028000000,
+        "Weekend All Things Considered",
+        "Dated"
+      ],
+      [
+        1799028000000,
+        1799031600000,
+        "The New Yorker Radio Hour",
+        "Dated"
+      ],
+      [
+        1799031600000,
+        1799035200000,
+        "This American Life",
+        "Dated"
+      ],
+      [
+        1799035200000,
+        1799042400000,
+        "Fringe Benefits",
+        "Dated"
+      ],
+      [
+        1799042400000,
+        1799046000000,
+        "Jazz Night in America",
+        "Dated"
+      ],
+      [
+        1799046000000,
+        1799049600000,
+        "New Dimensions",
+        "Dated"
+      ],
+      [
+        1799049600000,
+        1799053200000,
+        "Hearts of Space",
+        "Dated"
+      ],
+      [
+        1799053200000,
+        1799060400000,
+        "Echoes",
+        "Dated"
+      ],
+      [
+        1799060400000,
+        1799071200000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799071200000,
+        1799074800000,
+        "Democracy Now",
+        "Dated"
+      ],
+      [
+        1799074800000,
+        1799082000000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799082000000,
+        1799085600000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1799085600000,
+        1799089200000,
+        "Living on Earth",
+        "Dated"
+      ],
+      [
+        1799089200000,
+        1799092800000,
+        "On the Media",
+        "Dated"
+      ],
+      [
+        1799092800000,
+        1799096400000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799096400000,
+        1799100000000,
+        "The World",
+        "Dated"
+      ],
+      [
+        1799100000000,
+        1799107200000,
+        "My Generation",
+        "Special"
+      ],
+      [
+        1799107200000,
+        1799110800000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799110800000,
+        1799118000000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799118000000,
+        1799119800000,
+        "Alaska News Nightly",
+        "Dated"
+      ],
+      [
+        1799119800000,
+        1799121600000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799121600000,
+        1799128800000,
+        "Rhythm World",
+        "Special"
+      ],
+      [
+        1799128800000,
+        1799136000000,
+        "Global Village",
+        "Special"
+      ],
+      [
+        1799136000000,
+        1799139600000,
+        "Retro Cocktail Hour",
+        "Dated"
+      ],
+      [
+        1799139600000,
+        1799146800000,
+        "Echoes",
+        "Dated"
+      ],
+      [
+        1799146800000,
+        1799148600000,
+        "BBC World Service",
+        "Special"
+      ],
+      [
+        1799148600000,
+        1799150400000,
+        "Analysis (BBC WS)",
+        "Special"
+      ],
+      [
+        1799150400000,
+        1799157600000,
+        "BBC World Service",
+        "Special"
+      ],
+      [
+        1799157600000,
+        1799161200000,
+        "Democracy Now",
+        "Dated"
+      ],
+      [
+        1799161200000,
+        1799168400000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799168400000,
+        1799172000000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1799172000000,
+        1799175600000,
+        "TED Radio Hour",
+        "Dated"
+      ],
+      [
+        1799175600000,
+        1799179200000,
+        "Talk of Alaska",
+        "Dated"
+      ],
+      [
+        1799179200000,
+        1799182800000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799182800000,
+        1799186400000,
+        "The World",
+        "Dated"
+      ],
+      [
+        1799186400000,
+        1799193600000,
+        "Song and Dance",
+        "Special"
+      ],
+      [
+        1799193600000,
+        1799197200000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799197200000,
+        1799204400000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799204400000,
+        1799206200000,
+        "Alaska News Nightly",
+        "Dated"
+      ],
+      [
+        1799206200000,
+        1799208000000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799208000000,
+        1799215200000,
+        "Positive Vibrations",
+        "Special"
+      ],
+      [
+        1799215200000,
+        1799218800000,
+        "The Moth Radio Hour",
+        "Special"
+      ],
+      [
+        1799218800000,
+        1799222400000,
+        "Hidden Brain",
+        "Dated"
+      ],
+      [
+        1799222400000,
+        1799226000000,
+        "Beale Street Caravan",
+        "Dated"
+      ],
+      [
+        1799226000000,
+        1799233200000,
+        "Echoes",
+        "Dated"
+      ],
+      [
+        1799233200000,
+        1799235000000,
+        "BBC World Service",
+        "Special"
+      ],
+      [
+        1799235000000,
+        1799236800000,
+        "Analysis (BBC WS)",
+        "Special"
+      ],
+      [
+        1799236800000,
+        1799244000000,
+        "BBC World Service",
+        "Special"
+      ],
+      [
+        1799244000000,
+        1799247600000,
+        "Democracy Now",
+        "Dated"
+      ],
+      [
+        1799247600000,
+        1799254800000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799254800000,
+        1799258400000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1799258400000,
+        1799262000000,
+        "CoffeeTable",
+        "Dated"
+      ],
+      [
+        1799262000000,
+        1799265600000,
+        "Line One Health Connection",
+        "Special"
+      ],
+      [
+        1799265600000,
+        1799269200000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799269200000,
+        1799272800000,
+        "The World",
+        "Dated"
+      ],
+      [
+        1799272800000,
+        1799280000000,
+        "The Wheel Watch",
+        "Special"
+      ],
+      [
+        1799280000000,
+        1799283600000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799283600000,
+        1799290800000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799290800000,
+        1799292600000,
+        "Alaska News Nightly",
+        "Dated"
+      ],
+      [
+        1799292600000,
+        1799294400000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799294400000,
+        1799301600000,
+        "Under the Radar",
+        "Special"
+      ],
+      [
+        1799301600000,
+        1799308800000,
+        "Drifter's Escape",
+        "Special"
+      ],
+      [
+        1799308800000,
+        1799312400000,
+        "Putumayo World Music Hour",
+        "Dated"
+      ],
+      [
+        1799312400000,
+        1799319600000,
+        "Echoes",
+        "Dated"
+      ],
+      [
+        1799319600000,
+        1799321400000,
+        "BBC World Service",
+        "Special"
+      ],
+      [
+        1799321400000,
+        1799323200000,
+        "Analysis (BBC WS)",
+        "Special"
+      ],
+      [
+        1799323200000,
+        1799330400000,
+        "BBC World Service",
+        "Special"
+      ],
+      [
+        1799330400000,
+        1799334000000,
+        "Democracy Now",
+        "Dated"
+      ],
+      [
+        1799334000000,
+        1799341200000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799341200000,
+        1799344800000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1799344800000,
+        1799348400000,
+        "Native America Calling",
+        "Special"
+      ],
+      [
+        1799348400000,
+        1799352000000,
+        "RadioLab",
+        "Dated"
+      ],
+      [
+        1799352000000,
+        1799355600000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799355600000,
+        1799359200000,
+        "The World",
+        "Dated"
+      ],
+      [
+        1799359200000,
+        1799366400000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1799366400000,
+        1799370000000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799370000000,
+        1799377200000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799377200000,
+        1799379000000,
+        "Alaska News Nightly",
+        "Dated"
+      ],
+      [
+        1799379000000,
+        1799380800000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799380800000,
+        1799388000000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1799388000000,
+        1799391600000,
+        "Many Moods of Ben Vaughn",
+        "Special"
+      ],
+      [
+        1799391600000,
+        1799395200000,
+        "International Americana Music Show",
+        "Special"
+      ],
+      [
+        1799395200000,
+        1799398800000,
+        "Afropop Worldwide",
+        "Dated"
+      ],
+      [
+        1799398800000,
+        1799406000000,
+        "Echoes",
+        "Dated"
+      ],
+      [
+        1799406000000,
+        1799407800000,
+        "BBC World Service",
+        "Special"
+      ],
+      [
+        1799407800000,
+        1799409600000,
+        "Analysis (BBC WS)",
+        "Special"
+      ],
+      [
+        1799409600000,
+        1799416800000,
+        "BBC World Service",
+        "Special"
+      ],
+      [
+        1799416800000,
+        1799420400000,
+        "Democracy Now",
+        "Dated"
+      ],
+      [
+        1799420400000,
+        1799427600000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799427600000,
+        1799431200000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1799431200000,
+        1799434800000,
+        "Slack Tide",
+        "Dated"
+      ],
+      [
+        1799434800000,
+        1799442000000,
+        "Science Friday",
+        "Special"
+      ],
+      [
+        1799442000000,
+        1799445600000,
+        "The World",
+        "Dated"
+      ],
+      [
+        1799445600000,
+        1799452800000,
+        "Potluck",
+        "Special"
+      ],
+      [
+        1799452800000,
+        1799456400000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799456400000,
+        1799463600000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799463600000,
+        1799465400000,
+        "Alaska News Nightly",
+        "Dated"
+      ],
+      [
+        1799465400000,
+        1799467200000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799467200000,
+        1799474400000,
+        "Faking Friday",
+        "Dated"
+      ],
+      [
+        1799474400000,
+        1799481600000,
+        "Blues, Etc.",
+        "Dated"
+      ],
+      [
+        1799481600000,
+        1799485140000,
+        "Atomic Age Cocktail Party",
+        "Special"
+      ],
+      [
+        1799485200000,
+        1799488800000,
+        "Live From Jorma Kaukonen's Fur Peace Ranch",
+        "Special"
+      ],
+      [
+        1799488800000,
+        1799492400000,
+        "Bluegrass Breakdown",
+        "Special"
+      ],
+      [
+        1799492400000,
+        1799506800000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799506800000,
+        1799519700000,
+        "Weekend Edition Saturday",
+        "Dated"
+      ],
+      [
+        1799519700000,
+        1799519940000,
+        "Kachemak Currents",
+        "Special"
+      ],
+      [
+        1799519940000,
+        1799521200000,
+        "Weekend Edition Saturday",
+        "Dated"
+      ],
+      [
+        1799521200000,
+        1799524800000,
+        "Wait Wait... Don't Tell Me",
+        "Dated"
+      ],
+      [
+        1799524800000,
+        1799528400000,
+        "Big Picture Science",
+        "Dated"
+      ],
+      [
+        1799528400000,
+        1799529240000,
+        "Alaska Fisheries Report",
+        "Dated"
+      ],
+      [
+        1799529300000,
+        1799531940000,
+        "The Deeper Cuts Mix",
+        "Special"
+      ],
+      [
+        1799532000000,
+        1799535600000,
+        "Acoustic Accents",
+        "Special"
+      ],
+      [
+        1799535600000,
+        1799542800000,
+        "American Routes",
+        "Dated"
+      ],
+      [
+        1799542800000,
+        1799546400000,
+        "Weekend All Things Considered",
+        "Dated"
+      ],
+      [
+        1799546400000,
+        1799553600000,
+        "Mountain Stage",
+        "Special"
+      ],
+      [
+        1799553600000,
+        1799560800000,
+        "Set Net",
+        "Special"
+      ],
+      [
+        1799560800000,
+        1799568000000,
+        "The Midnight Special",
+        "Special"
+      ],
+      [
+        1799568000000,
+        1799571600000,
+        "Blues Before Sunrise",
+        "Dated"
+      ]
+    ],
+    "verified": "2026-12-31T12:43:34.353Z"
+  },
+  "krbd": {
+    "rows": [
+      [
+        1798621200000,
+        1798624800000,
+        "1A",
+        "Weekly"
+      ],
+      [
+        1798624800000,
+        1798628400000,
+        "Fresh Air",
+        "Weekly"
+      ],
+      [
+        1798628400000,
+        1798632000000,
+        "Alternative Radio",
+        "Weekly"
+      ],
+      [
+        1798632000000,
+        1798635600000,
+        "A Way With Words",
+        "Weekly"
+      ],
+      [
+        1798635600000,
+        1798642800000,
+        "Morning Edition",
+        "Weekly"
+      ],
+      [
+        1798642800000,
+        1798653600000,
+        "Morning Edition - Local News",
+        "Weekly"
+      ],
+      [
+        1798653600000,
+        1798657200000,
+        "Fresh Air",
+        "Weekly"
+      ],
+      [
+        1798657200000,
+        1798660800000,
+        "Line One: Your Health Connection",
+        "Weekly"
+      ],
+      [
+        1798660800000,
+        1798664400000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1798664400000,
+        1798668000000,
+        "1A",
+        "Weekly"
+      ],
+      [
+        1798668000000,
+        1798671600000,
+        "Bullseye with Jesse Thorn",
+        "Weekly"
+      ],
+      [
+        1798671600000,
+        1798678800000,
+        "Over the Hump",
+        "Weekly"
+      ],
+      [
+        1798678800000,
+        1798686000000,
+        "All Things Considered / KRBD Evening Report",
+        "Weekly"
+      ],
+      [
+        1798686000000,
+        1798687800000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1798687800000,
+        1798689600000,
+        "To the Best of Our Knowledge",
+        "Weekly"
+      ],
+      [
+        1798689600000,
+        1798696800000,
+        "The Breakfast Show",
+        "Weekly"
+      ],
+      [
+        1798696800000,
+        1798704000000,
+        "Isostatic Rebound",
+        "Weekly"
+      ],
+      [
+        1798704000000,
+        1798707600000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1798707600000,
+        1798711200000,
+        "1A",
+        "Weekly"
+      ],
+      [
+        1798711200000,
+        1798714800000,
+        "Fresh Air",
+        "Weekly"
+      ],
+      [
+        1798714800000,
+        1798718400000,
+        "Paleo Nerds",
+        "Weekly"
+      ],
+      [
+        1798718400000,
+        1798722000000,
+        "Hidden Brain",
+        "Weekly"
+      ],
+      [
+        1798722000000,
+        1798729200000,
+        "Morning Edition",
+        "Weekly"
+      ],
+      [
+        1798729200000,
+        1798740000000,
+        "Morning Edition - Local News",
+        "Weekly"
+      ],
+      [
+        1798740000000,
+        1798743600000,
+        "Fresh Air",
+        "Weekly"
+      ],
+      [
+        1798743600000,
+        1798750800000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1798750800000,
+        1798754400000,
+        "1A",
+        "Weekly"
+      ],
+      [
+        1798754400000,
+        1798758000000,
+        "Travel with Rick Steves",
+        "Weekly"
+      ],
+      [
+        1798758000000,
+        1798765200000,
+        "NirBonna",
+        "Weekly"
+      ],
+      [
+        1798765200000,
+        1798772400000,
+        "All Things Considered / KRBD Evening Report",
+        "Weekly"
+      ],
+      [
+        1798772400000,
+        1798774200000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1798774200000,
+        1798776000000,
+        "The Book Show",
+        "Weekly"
+      ],
+      [
+        1798776000000,
+        1798783200000,
+        "Babblefish",
+        "Weekly"
+      ],
+      [
+        1798783200000,
+        1798786800000,
+        "Acoustic Accents",
+        "Weekly"
+      ],
+      [
+        1798786800000,
+        1798790400000,
+        "Gunalcheesh!",
+        "Weekly"
+      ],
+      [
+        1798790400000,
+        1798794000000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1798794000000,
+        1798797600000,
+        "1A",
+        "Weekly"
+      ],
+      [
+        1798797600000,
+        1798801200000,
+        "Fresh Air",
+        "Weekly"
+      ],
+      [
+        1798801200000,
+        1798808400000,
+        "Mountain Stage",
+        "Weekly"
+      ],
+      [
+        1798808400000,
+        1798815600000,
+        "Morning Edition",
+        "Weekly"
+      ],
+      [
+        1798815600000,
+        1798826400000,
+        "Morning Edition - Local News",
+        "Weekly"
+      ],
+      [
+        1798826400000,
+        1798830000000,
+        "Fresh Air",
+        "Weekly"
+      ],
+      [
+        1798830000000,
+        1798837200000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1798837200000,
+        1798840800000,
+        "1A",
+        "Weekly"
+      ],
+      [
+        1798840800000,
+        1798844400000,
+        "Wait Wait, Don't Tell Me",
+        "Weekly"
+      ],
+      [
+        1798844400000,
+        1798851600000,
+        "Fresh Friday Show",
+        "Weekly"
+      ],
+      [
+        1798851600000,
+        1798858800000,
+        "All Things Considered / KRBD Evening Report",
+        "Weekly"
+      ],
+      [
+        1798858800000,
+        1798860600000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1798860600000,
+        1798862400000,
+        "Alt. Latino",
+        "Weekly"
+      ],
+      [
+        1798862400000,
+        1798869600000,
+        "TGI Awesome",
+        "Weekly"
+      ],
+      [
+        1798869600000,
+        1798873200000,
+        "Desi Vibes",
+        "Weekly"
+      ],
+      [
+        1798873200000,
+        1798876800000,
+        "Night Drive",
+        "Weekly"
+      ],
+      [
+        1798876800000,
+        1798880400000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1798880400000,
+        1798884000000,
+        "Left, Right and Center",
+        "Weekly"
+      ],
+      [
+        1798884000000,
+        1798887600000,
+        "Philosophy Talk",
+        "Weekly"
+      ],
+      [
+        1798887600000,
+        1798889400000,
+        "Cambridge Forum",
+        "Weekly"
+      ],
+      [
+        1798889400000,
+        1798891200000,
+        "To the Best of Our Knowledge",
+        "Weekly"
+      ],
+      [
+        1798891200000,
+        1798893000000,
+        "Poetry Lounge",
+        "Weekly"
+      ],
+      [
+        1798893000000,
+        1798894800000,
+        "The Book Show",
+        "Weekly"
+      ],
+      [
+        1798894800000,
+        1798902000000,
+        "Weekend Edition",
+        "Weekly"
+      ],
+      [
+        1798902000000,
+        1798909200000,
+        "Early Classical",
+        "Weekly"
+      ],
+      [
+        1798909200000,
+        1798916400000,
+        "Weekend Edition",
+        "Weekly"
+      ],
+      [
+        1798916400000,
+        1798920000000,
+        "Brazilian Hour",
+        "Weekly"
+      ],
+      [
+        1798920000000,
+        1798923600000,
+        "Paleo Nerds",
+        "Weekly"
+      ],
+      [
+        1798923600000,
+        1798930800000,
+        "Howlin' Gales",
+        "Weekly"
+      ],
+      [
+        1798930800000,
+        1798934400000,
+        "TED Radio Hour",
+        "Weekly"
+      ],
+      [
+        1798934400000,
+        1798938000000,
+        "Left, Right and Center",
+        "Weekly"
+      ],
+      [
+        1798938000000,
+        1798941600000,
+        "Weekend All Things Considered",
+        "Weekly"
+      ],
+      [
+        1798941600000,
+        1798948800000,
+        "Prehistoric Rock",
+        "Weekly"
+      ],
+      [
+        1798948800000,
+        1798956000000,
+        "Island Exposure",
+        "Weekly"
+      ],
+      [
+        1798956000000,
+        1798959600000,
+        "Drifter's Escape",
+        "Weekly"
+      ],
+      [
+        1798959600000,
+        1798963200000,
+        "Beale Street Caravan",
+        "Weekly"
+      ],
+      [
+        1798963200000,
+        1798966800000,
+        "Travel With Rick Steves",
+        "Weekly"
+      ],
+      [
+        1798966800000,
+        1798974000000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1798974000000,
+        1798977600000,
+        "With Good Reason",
+        "Weekly"
+      ],
+      [
+        1798977600000,
+        1798979400000,
+        "Alt. Latino",
+        "Weekly"
+      ],
+      [
+        1798979400000,
+        1798981200000,
+        "All Songs Considered",
+        "Weekly"
+      ],
+      [
+        1798981200000,
+        1798988400000,
+        "Weekend Edition",
+        "Weekly"
+      ],
+      [
+        1798988400000,
+        1798995600000,
+        "Sunday Classical",
+        "Weekly"
+      ],
+      [
+        1798995600000,
+        1799002800000,
+        "Weekend Edition",
+        "Weekly"
+      ],
+      [
+        1799002800000,
+        1799010000000,
+        "The Jazz Room",
+        "Weekly"
+      ],
+      [
+        1799010000000,
+        1799013600000,
+        "A Way With Words",
+        "Weekly"
+      ],
+      [
+        1799013600000,
+        1799017200000,
+        "This American Life",
+        "Weekly"
+      ],
+      [
+        1799017200000,
+        1799020800000,
+        "Wait Wait, Don't Tell Me",
+        "Weekly"
+      ],
+      [
+        1799020800000,
+        1799024400000,
+        "On the Media",
+        "Weekly"
+      ],
+      [
+        1799024400000,
+        1799028000000,
+        "Weekend All Things Considered",
+        "Weekly"
+      ],
+      [
+        1799028000000,
+        1799035200000,
+        "Classically Driven",
+        "Weekly"
+      ],
+      [
+        1799035200000,
+        1799038800000,
+        "Philosophy Talk",
+        "Weekly"
+      ],
+      [
+        1799038800000,
+        1799042400000,
+        "Throughline",
+        "Weekly"
+      ],
+      [
+        1799042400000,
+        1799049600000,
+        "The Show Formerly Known as Sunday Jazz",
+        "Weekly"
+      ],
+      [
+        1799049600000,
+        1799053200000,
+        "Hidden Brain",
+        "Weekly"
+      ],
+      [
+        1799053200000,
+        1799056800000,
+        "Radio Lab",
+        "Weekly"
+      ],
+      [
+        1799056800000,
+        1799060400000,
+        "Fresh Air",
+        "Weekly"
+      ],
+      [
+        1799060400000,
+        1799064000000,
+        "Wait Wait, Don't Tell Me",
+        "Weekly"
+      ],
+      [
+        1799064000000,
+        1799067600000,
+        "Snap Judgment",
+        "Weekly"
+      ],
+      [
+        1799067600000,
+        1799074800000,
+        "Morning Edition",
+        "Weekly"
+      ],
+      [
+        1799074800000,
+        1799085600000,
+        "Morning Edition - Local News",
+        "Weekly"
+      ],
+      [
+        1799085600000,
+        1799089200000,
+        "Fresh Air",
+        "Weekly"
+      ],
+      [
+        1799089200000,
+        1799096400000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1799096400000,
+        1799100000000,
+        "1A",
+        "Weekly"
+      ],
+      [
+        1799100000000,
+        1799103600000,
+        "E-town",
+        "Weekly"
+      ],
+      [
+        1799103600000,
+        1799110800000,
+        "Jan's Place",
+        "Weekly"
+      ],
+      [
+        1799110800000,
+        1799118000000,
+        "All Things Considered / KRBD Evening Report",
+        "Weekly"
+      ],
+      [
+        1799118000000,
+        1799119800000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1799119800000,
+        1799121600000,
+        "Poetry Lounge",
+        "Weekly"
+      ],
+      [
+        1799121600000,
+        1799128800000,
+        "The Mindless Side of Town",
+        "Weekly"
+      ],
+      [
+        1799128800000,
+        1799136000000,
+        "Mountain Stage",
+        "Weekly"
+      ],
+      [
+        1799136000000,
+        1799139600000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1799139600000,
+        1799143200000,
+        "1A",
+        "Weekly"
+      ],
+      [
+        1799143200000,
+        1799146800000,
+        "Fresh Air",
+        "Weekly"
+      ],
+      [
+        1799146800000,
+        1799150400000,
+        "Big Picture Science",
+        "Weekly"
+      ],
+      [
+        1799150400000,
+        1799154000000,
+        "This American Life",
+        "Weekly"
+      ],
+      [
+        1799154000000,
+        1799161200000,
+        "Morning Edition",
+        "Weekly"
+      ],
+      [
+        1799161200000,
+        1799172000000,
+        "Morning Edition - Local News",
+        "Weekly"
+      ],
+      [
+        1799172000000,
+        1799175600000,
+        "Fresh Air",
+        "Weekly"
+      ],
+      [
+        1799175600000,
+        1799179200000,
+        "Talk of Alaska",
+        "Weekly"
+      ],
+      [
+        1799179200000,
+        1799182800000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1799182800000,
+        1799186400000,
+        "1A",
+        "Weekly"
+      ],
+      [
+        1799186400000,
+        1799190000000,
+        "Beale Street Caravan",
+        "Weekly"
+      ],
+      [
+        1799190000000,
+        1799197200000,
+        "Willie's Mixed Bag",
+        "Weekly"
+      ],
+      [
+        1799197200000,
+        1799204400000,
+        "All Things Considered / KRBD Evening Report",
+        "Weekly"
+      ],
+      [
+        1799204400000,
+        1799206200000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1799206200000,
+        1799208000000,
+        "With Good Reason",
+        "Weekly"
+      ],
+      [
+        1799208000000,
+        1799215200000,
+        "Eclectic Ladyland",
+        "Weekly"
+      ],
+      [
+        1799215200000,
+        1799226000000,
+        "The Soul Show",
+        "Weekly"
+      ],
+      [
+        1799226000000,
+        1799229600000,
+        "1A",
+        "Weekly"
+      ],
+      [
+        1799229600000,
+        1799233200000,
+        "Fresh Air",
+        "Weekly"
+      ],
+      [
+        1799233200000,
+        1799236800000,
+        "Alternative Radio",
+        "Weekly"
+      ],
+      [
+        1799236800000,
+        1799240400000,
+        "A Way With Words",
+        "Weekly"
+      ],
+      [
+        1799240400000,
+        1799247600000,
+        "Morning Edition",
+        "Weekly"
+      ],
+      [
+        1799247600000,
+        1799258400000,
+        "Morning Edition - Local News",
+        "Weekly"
+      ],
+      [
+        1799258400000,
+        1799262000000,
+        "Fresh Air",
+        "Weekly"
+      ],
+      [
+        1799262000000,
+        1799265600000,
+        "Line One: Your Health Connection",
+        "Weekly"
+      ],
+      [
+        1799265600000,
+        1799269200000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1799269200000,
+        1799272800000,
+        "1A",
+        "Weekly"
+      ],
+      [
+        1799272800000,
+        1799276400000,
+        "Bullseye with Jesse Thorn",
+        "Weekly"
+      ],
+      [
+        1799276400000,
+        1799283600000,
+        "Over the Hump",
+        "Weekly"
+      ],
+      [
+        1799283600000,
+        1799290800000,
+        "All Things Considered / KRBD Evening Report",
+        "Weekly"
+      ],
+      [
+        1799290800000,
+        1799292600000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1799292600000,
+        1799294400000,
+        "To the Best of Our Knowledge",
+        "Weekly"
+      ],
+      [
+        1799294400000,
+        1799301600000,
+        "The Breakfast Show",
+        "Weekly"
+      ],
+      [
+        1799301600000,
+        1799308800000,
+        "Isostatic Rebound",
+        "Weekly"
+      ],
+      [
+        1799308800000,
+        1799312400000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1799312400000,
+        1799316000000,
+        "1A",
+        "Weekly"
+      ],
+      [
+        1799316000000,
+        1799319600000,
+        "Fresh Air",
+        "Weekly"
+      ],
+      [
+        1799319600000,
+        1799323200000,
+        "Paleo Nerds",
+        "Weekly"
+      ],
+      [
+        1799323200000,
+        1799326800000,
+        "Hidden Brain",
+        "Weekly"
+      ],
+      [
+        1799326800000,
+        1799334000000,
+        "Morning Edition",
+        "Weekly"
+      ],
+      [
+        1799334000000,
+        1799344800000,
+        "Morning Edition - Local News",
+        "Weekly"
+      ],
+      [
+        1799344800000,
+        1799348400000,
+        "Fresh Air",
+        "Weekly"
+      ],
+      [
+        1799348400000,
+        1799355600000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1799355600000,
+        1799359200000,
+        "1A",
+        "Weekly"
+      ],
+      [
+        1799359200000,
+        1799362800000,
+        "Travel with Rick Steves",
+        "Weekly"
+      ],
+      [
+        1799362800000,
+        1799370000000,
+        "NirBonna",
+        "Weekly"
+      ],
+      [
+        1799370000000,
+        1799377200000,
+        "All Things Considered / KRBD Evening Report",
+        "Weekly"
+      ],
+      [
+        1799377200000,
+        1799379000000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1799379000000,
+        1799380800000,
+        "The Book Show",
+        "Weekly"
+      ],
+      [
+        1799380800000,
+        1799388000000,
+        "Babblefish",
+        "Weekly"
+      ],
+      [
+        1799388000000,
+        1799391600000,
+        "Acoustic Accents",
+        "Weekly"
+      ],
+      [
+        1799391600000,
+        1799395200000,
+        "Gunalcheesh!",
+        "Weekly"
+      ],
+      [
+        1799395200000,
+        1799398800000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1799398800000,
+        1799402400000,
+        "1A",
+        "Weekly"
+      ],
+      [
+        1799402400000,
+        1799406000000,
+        "Fresh Air",
+        "Weekly"
+      ],
+      [
+        1799406000000,
+        1799413200000,
+        "Mountain Stage",
+        "Weekly"
+      ],
+      [
+        1799413200000,
+        1799420400000,
+        "Morning Edition",
+        "Weekly"
+      ],
+      [
+        1799420400000,
+        1799431200000,
+        "Morning Edition - Local News",
+        "Weekly"
+      ],
+      [
+        1799431200000,
+        1799434800000,
+        "Fresh Air",
+        "Weekly"
+      ],
+      [
+        1799434800000,
+        1799442000000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1799442000000,
+        1799445600000,
+        "1A",
+        "Weekly"
+      ],
+      [
+        1799445600000,
+        1799449200000,
+        "Wait Wait, Don't Tell Me",
+        "Weekly"
+      ],
+      [
+        1799449200000,
+        1799456400000,
+        "Fresh Friday Show",
+        "Weekly"
+      ],
+      [
+        1799456400000,
+        1799463600000,
+        "All Things Considered / KRBD Evening Report",
+        "Weekly"
+      ],
+      [
+        1799463600000,
+        1799465400000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1799465400000,
+        1799467200000,
+        "Alt. Latino",
+        "Weekly"
+      ],
+      [
+        1799467200000,
+        1799474400000,
+        "TGI Awesome",
+        "Weekly"
+      ],
+      [
+        1799474400000,
+        1799478000000,
+        "Desi Vibes",
+        "Weekly"
+      ],
+      [
+        1799478000000,
+        1799481600000,
+        "Night Drive",
+        "Weekly"
+      ],
+      [
+        1799481600000,
+        1799485200000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1799485200000,
+        1799488800000,
+        "Left, Right and Center",
+        "Weekly"
+      ],
+      [
+        1799488800000,
+        1799492400000,
+        "Philosophy Talk",
+        "Weekly"
+      ],
+      [
+        1799492400000,
+        1799494200000,
+        "Cambridge Forum",
+        "Weekly"
+      ],
+      [
+        1799494200000,
+        1799496000000,
+        "To the Best of Our Knowledge",
+        "Weekly"
+      ],
+      [
+        1799496000000,
+        1799497800000,
+        "Poetry Lounge",
+        "Weekly"
+      ],
+      [
+        1799497800000,
+        1799499600000,
+        "The Book Show",
+        "Weekly"
+      ],
+      [
+        1799499600000,
+        1799506800000,
+        "Weekend Edition",
+        "Weekly"
+      ],
+      [
+        1799506800000,
+        1799514000000,
+        "Early Classical",
+        "Weekly"
+      ],
+      [
+        1799514000000,
+        1799521200000,
+        "Weekend Edition",
+        "Weekly"
+      ],
+      [
+        1799521200000,
+        1799524800000,
+        "Brazilian Hour",
+        "Weekly"
+      ],
+      [
+        1799524800000,
+        1799528400000,
+        "Paleo Nerds",
+        "Weekly"
+      ],
+      [
+        1799528400000,
+        1799535600000,
+        "Howlin' Gales",
+        "Weekly"
+      ],
+      [
+        1799535600000,
+        1799539200000,
+        "TED Radio Hour",
+        "Weekly"
+      ],
+      [
+        1799539200000,
+        1799542800000,
+        "Left, Right and Center",
+        "Weekly"
+      ],
+      [
+        1799542800000,
+        1799546400000,
+        "Weekend All Things Considered",
+        "Weekly"
+      ],
+      [
+        1799546400000,
+        1799553600000,
+        "Prehistoric Rock",
+        "Weekly"
+      ],
+      [
+        1799553600000,
+        1799560800000,
+        "Island Exposure",
+        "Weekly"
+      ],
+      [
+        1799560800000,
+        1799564400000,
+        "Drifter's Escape",
+        "Weekly"
+      ],
+      [
+        1799564400000,
+        1799568000000,
+        "Beale Street Caravan",
+        "Weekly"
+      ],
+      [
+        1799568000000,
+        1799571600000,
+        "Travel With Rick Steves",
+        "Weekly"
+      ]
+    ],
+    "verified": "2026-12-31T12:43:32.137Z"
+  },
+  "kfsk": {
+    "rows": [
+      [
+        1798621200000,
+        1798635600000,
+        "BBC World Service",
+        "Weekly"
+      ],
+      [
+        1798635600000,
+        1798639200000,
+        "BBC News Hour",
+        "Weekly"
+      ],
+      [
+        1798639200000,
+        1798651800000,
+        "Morning Edition",
+        "Weekly"
+      ],
+      [
+        1798651800000,
+        1798657200000,
+        "Tradio 9am and Rising Tide with Isaiah Bowen-Karlyn and Joe Bertagnoli",
+        "Weekly"
+      ],
+      [
+        1798657200000,
+        1798660800000,
+        "Line One",
+        "Weekly"
+      ],
+      [
+        1798660800000,
+        1798664400000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1798664400000,
+        1798666200000,
+        "Midday Magazine",
+        "Weekly"
+      ],
+      [
+        1798666200000,
+        1798673400000,
+        "Street Beat",
+        "Weekly"
+      ],
+      [
+        1798673400000,
+        1798675200000,
+        "In the Garden with Daniel Rowan Tucker",
+        "Weekly"
+      ],
+      [
+        1798675200000,
+        1798678800000,
+        "High Country",
+        "Weekly"
+      ],
+      [
+        1798678800000,
+        1798686000000,
+        "All Things Considered",
+        "Weekly"
+      ],
+      [
+        1798686000000,
+        1798687800000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1798687800000,
+        1798696800000,
+        "Ebb tide with Britton Erickson",
+        "Weekly"
+      ],
+      [
+        1798696800000,
+        1798700400000,
+        "Tiny Desk Radio",
+        "Weekly"
+      ],
+      [
+        1798700400000,
+        1798707600000,
+        "Radio Free Petersburg with Chelsea Tremblay",
+        "Weekly"
+      ],
+      [
+        1798707600000,
+        1798722000000,
+        "BBC World Service",
+        "Weekly"
+      ],
+      [
+        1798722000000,
+        1798725600000,
+        "BBC News Hour",
+        "Weekly"
+      ],
+      [
+        1798725600000,
+        1798738200000,
+        "Morning Edition",
+        "Weekly"
+      ],
+      [
+        1798738200000,
+        1798743600000,
+        "Rising Tide with Cindi Lagoudakis",
+        "Weekly"
+      ],
+      [
+        1798743600000,
+        1798750800000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1798750800000,
+        1798752600000,
+        "Midday Magazine",
+        "Weekly"
+      ],
+      [
+        1798752600000,
+        1798759800000,
+        "Street Beat",
+        "Weekly"
+      ],
+      [
+        1798759800000,
+        1798765200000,
+        "High Country",
+        "Weekly"
+      ],
+      [
+        1798765200000,
+        1798772400000,
+        "All Things Considered",
+        "Weekly"
+      ],
+      [
+        1798772400000,
+        1798774200000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1798774200000,
+        1798783200000,
+        "Performance Today with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1798783200000,
+        1798786800000,
+        "New Yorker Radio Hour",
+        "Weekly"
+      ],
+      [
+        1798786800000,
+        1798794000000,
+        "Radio Free Petersburg with Chris Weiss",
+        "Weekly"
+      ],
+      [
+        1798794000000,
+        1798808400000,
+        "BBC World Service",
+        "Weekly"
+      ],
+      [
+        1798808400000,
+        1798812000000,
+        "BBC News Hour",
+        "Weekly"
+      ],
+      [
+        1798812000000,
+        1798824600000,
+        "Morning Edition",
+        "Weekly"
+      ],
+      [
+        1798824600000,
+        1798830000000,
+        "Tradio 9am and Rising Tide with Isaiah Bowen-Karlyn and Chris Weiss",
+        "Weekly"
+      ],
+      [
+        1798830000000,
+        1798837200000,
+        "Science Friday",
+        "Weekly"
+      ],
+      [
+        1798837200000,
+        1798839000000,
+        "Midday Magazine",
+        "Weekly"
+      ],
+      [
+        1798839000000,
+        1798846200000,
+        "Street Beat",
+        "Weekly"
+      ],
+      [
+        1798846200000,
+        1798851600000,
+        "After School Notes",
+        "Weekly"
+      ],
+      [
+        1798851600000,
+        1798858800000,
+        "All Things Considered",
+        "Weekly"
+      ],
+      [
+        1798858800000,
+        1798860600000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1798860600000,
+        1798869600000,
+        "Ebb Tide with Mark McCallum",
+        "Weekly"
+      ],
+      [
+        1798869600000,
+        1798873200000,
+        "Alaska's Fresh Catch",
+        "Weekly"
+      ],
+      [
+        1798873200000,
+        1798880400000,
+        "Radio Free Petersburg with Abbey Hardie",
+        "Weekly"
+      ],
+      [
+        1798880400000,
+        1798887600000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1798887600000,
+        1798898400000,
+        "BBC World Service",
+        "Weekly"
+      ],
+      [
+        1798898400000,
+        1798909200000,
+        "Weekend Edition Saturday",
+        "Weekly"
+      ],
+      [
+        1798909200000,
+        1798912800000,
+        "Moth Radio Hour",
+        "Weekly"
+      ],
+      [
+        1798912800000,
+        1798916400000,
+        "Paul Ingles' Music Archive Showcase",
+        "Weekly"
+      ],
+      [
+        1798916400000,
+        1798920000000,
+        "Wait, Wait, Don't Tell Me",
+        "Weekly"
+      ],
+      [
+        1798920000000,
+        1798923600000,
+        "TED Radio Hour",
+        "Weekly"
+      ],
+      [
+        1798923600000,
+        1798927200000,
+        "BBC Newshour",
+        "Weekly"
+      ],
+      [
+        1798927200000,
+        1798930800000,
+        "E-Town",
+        "Weekly"
+      ],
+      [
+        1798930800000,
+        1798934400000,
+        "Acoustic Accents",
+        "Weekly"
+      ],
+      [
+        1798934400000,
+        1798938000000,
+        "Ozarks Highland Radio",
+        "Weekly"
+      ],
+      [
+        1798938000000,
+        1798941600000,
+        "Weekend All Things Considered",
+        "Weekly"
+      ],
+      [
+        1798941600000,
+        1798945200000,
+        "Alternative Radio",
+        "Weekly"
+      ],
+      [
+        1798945200000,
+        1798948800000,
+        "Fresh Air Weekend",
+        "Weekly"
+      ],
+      [
+        1798948800000,
+        1798952400000,
+        "Jazz Night In America",
+        "Weekly"
+      ],
+      [
+        1798952400000,
+        1798956000000,
+        "Blues After Hours",
+        "Weekly"
+      ],
+      [
+        1798956000000,
+        1798959600000,
+        "Conversations from the World Cafe",
+        "Weekly"
+      ],
+      [
+        1798959600000,
+        1798966800000,
+        "Radio Free Petersburg with Heidi Brantuas",
+        "Weekly"
+      ],
+      [
+        1798966800000,
+        1798974000000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1798974000000,
+        1798988400000,
+        "BBC World Service",
+        "Weekly"
+      ],
+      [
+        1798988400000,
+        1798992000000,
+        "No Small Endeavor",
+        "Weekly"
+      ],
+      [
+        1798992000000,
+        1798995600000,
+        "This Old House Radio Show",
+        "Weekly"
+      ],
+      [
+        1798995600000,
+        1799002800000,
+        "Weekend Edition Sunday",
+        "Weekly"
+      ],
+      [
+        1799002800000,
+        1799006400000,
+        "Radio Lab",
+        "Weekly"
+      ],
+      [
+        1799006400000,
+        1799010000000,
+        "Sports In America with David Greene",
+        "Weekly"
+      ],
+      [
+        1799010000000,
+        1799013600000,
+        "BBC Newshour",
+        "Weekly"
+      ],
+      [
+        1799013600000,
+        1799017200000,
+        "Beale Street Caravan",
+        "Weekly"
+      ],
+      [
+        1799017200000,
+        1799024400000,
+        "American Routes",
+        "Weekly"
+      ],
+      [
+        1799024400000,
+        1799028000000,
+        "Weekend All Things Considered",
+        "Weekly"
+      ],
+      [
+        1799028000000,
+        1799031600000,
+        "Travel with Rick Steves",
+        "Weekly"
+      ],
+      [
+        1799031600000,
+        1799038800000,
+        "Mountain Stage",
+        "Weekly"
+      ],
+      [
+        1799038800000,
+        1799042400000,
+        "This American Life",
+        "Weekly"
+      ],
+      [
+        1799042400000,
+        1799046000000,
+        "Le Show",
+        "Weekly"
+      ],
+      [
+        1799046000000,
+        1799053200000,
+        "Audio Aftermath Radio",
+        "Weekly"
+      ],
+      [
+        1799053200000,
+        1799067600000,
+        "BBC World Service",
+        "Weekly"
+      ],
+      [
+        1799067600000,
+        1799071200000,
+        "BBC News Hour",
+        "Weekly"
+      ],
+      [
+        1799071200000,
+        1799083800000,
+        "Morning Edition",
+        "Weekly"
+      ],
+      [
+        1799083800000,
+        1799089200000,
+        "Rising Tide with Steve Berry",
+        "Weekly"
+      ],
+      [
+        1799089200000,
+        1799096400000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1799096400000,
+        1799098200000,
+        "Midday Magazine",
+        "Weekly"
+      ],
+      [
+        1799098200000,
+        1799105400000,
+        "Street Beat",
+        "Weekly"
+      ],
+      [
+        1799105400000,
+        1799110800000,
+        "High Country",
+        "Weekly"
+      ],
+      [
+        1799110800000,
+        1799118000000,
+        "All Things Considered",
+        "Weekly"
+      ],
+      [
+        1799118000000,
+        1799119800000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1799119800000,
+        1799128800000,
+        "Hodge Podge with Josef Quitslund",
+        "Weekly"
+      ],
+      [
+        1799128800000,
+        1799130600000,
+        "Alt.Latino",
+        "Weekly"
+      ],
+      [
+        1799130600000,
+        1799132400000,
+        "All Songs Considered",
+        "Weekly"
+      ],
+      [
+        1799132400000,
+        1799139600000,
+        "Radio Free Petersburg with Rich Jennings",
+        "Weekly"
+      ],
+      [
+        1799139600000,
+        1799154000000,
+        "BBC World Service",
+        "Weekly"
+      ],
+      [
+        1799154000000,
+        1799157600000,
+        "BBC News Hour",
+        "Weekly"
+      ],
+      [
+        1799157600000,
+        1799170200000,
+        "Morning Edition",
+        "Weekly"
+      ],
+      [
+        1799170200000,
+        1799175600000,
+        "Rising Tide with Pia Reilly",
+        "Weekly"
+      ],
+      [
+        1799175600000,
+        1799179200000,
+        "Talk of Alaska",
+        "Weekly"
+      ],
+      [
+        1799179200000,
+        1799182800000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1799182800000,
+        1799184600000,
+        "Midday Magazine",
+        "Weekly"
+      ],
+      [
+        1799184600000,
+        1799191800000,
+        "Street Beat",
+        "Weekly"
+      ],
+      [
+        1799191800000,
+        1799197200000,
+        "High Country",
+        "Weekly"
+      ],
+      [
+        1799197200000,
+        1799204400000,
+        "All Things Considered",
+        "Weekly"
+      ],
+      [
+        1799204400000,
+        1799206200000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1799206200000,
+        1799215200000,
+        "Ebb Tide with RENA BRISENTINE",
+        "Weekly"
+      ],
+      [
+        1799215200000,
+        1799218800000,
+        "Brazilian Hour",
+        "Weekly"
+      ],
+      [
+        1799218800000,
+        1799226000000,
+        "Radio Free Petersburg with Julie Spiglemyre",
+        "Weekly"
+      ],
+      [
+        1799226000000,
+        1799240400000,
+        "BBC World Service",
+        "Weekly"
+      ],
+      [
+        1799240400000,
+        1799244000000,
+        "BBC News Hour",
+        "Weekly"
+      ],
+      [
+        1799244000000,
+        1799256600000,
+        "Morning Edition",
+        "Weekly"
+      ],
+      [
+        1799256600000,
+        1799262000000,
+        "Tradio 9am and Rising Tide with Isaiah Bowen-Karlyn and Joe Bertagnoli",
+        "Weekly"
+      ],
+      [
+        1799262000000,
+        1799265600000,
+        "Line One",
+        "Weekly"
+      ],
+      [
+        1799265600000,
+        1799269200000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1799269200000,
+        1799271000000,
+        "Midday Magazine",
+        "Weekly"
+      ],
+      [
+        1799271000000,
+        1799278200000,
+        "Street Beat",
+        "Weekly"
+      ],
+      [
+        1799278200000,
+        1799280000000,
+        "In the Garden with Daniel Rowan Tucker",
+        "Weekly"
+      ],
+      [
+        1799280000000,
+        1799283600000,
+        "High Country",
+        "Weekly"
+      ],
+      [
+        1799283600000,
+        1799290800000,
+        "All Things Considered",
+        "Weekly"
+      ],
+      [
+        1799290800000,
+        1799292600000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1799292600000,
+        1799301600000,
+        "Ebb tide with Britton Erickson",
+        "Weekly"
+      ],
+      [
+        1799301600000,
+        1799305200000,
+        "Tiny Desk Radio",
+        "Weekly"
+      ],
+      [
+        1799305200000,
+        1799312400000,
+        "Radio Free Petersburg with Chelsea Tremblay",
+        "Weekly"
+      ],
+      [
+        1799312400000,
+        1799326800000,
+        "BBC World Service",
+        "Weekly"
+      ],
+      [
+        1799326800000,
+        1799330400000,
+        "BBC News Hour",
+        "Weekly"
+      ],
+      [
+        1799330400000,
+        1799343000000,
+        "Morning Edition",
+        "Weekly"
+      ],
+      [
+        1799343000000,
+        1799348400000,
+        "Rising Tide with Cindi Lagoudakis",
+        "Weekly"
+      ],
+      [
+        1799348400000,
+        1799355600000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1799355600000,
+        1799357400000,
+        "Midday Magazine",
+        "Weekly"
+      ],
+      [
+        1799357400000,
+        1799364600000,
+        "Street Beat",
+        "Weekly"
+      ],
+      [
+        1799364600000,
+        1799370000000,
+        "High Country",
+        "Weekly"
+      ],
+      [
+        1799370000000,
+        1799377200000,
+        "All Things Considered",
+        "Weekly"
+      ],
+      [
+        1799377200000,
+        1799379000000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1799379000000,
+        1799388000000,
+        "Performance Today with Valerie Kahler",
+        "Weekly"
+      ],
+      [
+        1799388000000,
+        1799391600000,
+        "New Yorker Radio Hour",
+        "Weekly"
+      ],
+      [
+        1799391600000,
+        1799398800000,
+        "Radio Free Petersburg with Chris Weiss",
+        "Weekly"
+      ],
+      [
+        1799398800000,
+        1799413200000,
+        "BBC World Service",
+        "Weekly"
+      ],
+      [
+        1799413200000,
+        1799416800000,
+        "BBC News Hour",
+        "Weekly"
+      ],
+      [
+        1799416800000,
+        1799429400000,
+        "Morning Edition",
+        "Weekly"
+      ],
+      [
+        1799429400000,
+        1799434800000,
+        "Tradio 9am and Rising Tide with Isaiah Bowen-Karlyn and Chris Weiss",
+        "Weekly"
+      ],
+      [
+        1799434800000,
+        1799442000000,
+        "Science Friday",
+        "Weekly"
+      ],
+      [
+        1799442000000,
+        1799443800000,
+        "Midday Magazine",
+        "Weekly"
+      ],
+      [
+        1799443800000,
+        1799451000000,
+        "Street Beat",
+        "Weekly"
+      ],
+      [
+        1799451000000,
+        1799456400000,
+        "After School Notes",
+        "Weekly"
+      ],
+      [
+        1799456400000,
+        1799463600000,
+        "All Things Considered",
+        "Weekly"
+      ],
+      [
+        1799463600000,
+        1799465400000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1799465400000,
+        1799474400000,
+        "Ebb Tide with Mark McCallum",
+        "Weekly"
+      ],
+      [
+        1799474400000,
+        1799478000000,
+        "Alaska's Fresh Catch",
+        "Weekly"
+      ],
+      [
+        1799478000000,
+        1799485200000,
+        "Radio Free Petersburg with Abbey Hardie",
+        "Weekly"
+      ],
+      [
+        1799485200000,
+        1799492400000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1799492400000,
+        1799503200000,
+        "BBC World Service",
+        "Weekly"
+      ],
+      [
+        1799503200000,
+        1799514000000,
+        "Weekend Edition Saturday",
+        "Weekly"
+      ],
+      [
+        1799514000000,
+        1799517600000,
+        "Moth Radio Hour",
+        "Weekly"
+      ],
+      [
+        1799517600000,
+        1799521200000,
+        "Paul Ingles' Music Archive Showcase",
+        "Weekly"
+      ],
+      [
+        1799521200000,
+        1799524800000,
+        "Wait, Wait, Don't Tell Me",
+        "Weekly"
+      ],
+      [
+        1799524800000,
+        1799528400000,
+        "TED Radio Hour",
+        "Weekly"
+      ],
+      [
+        1799528400000,
+        1799532000000,
+        "BBC Newshour",
+        "Weekly"
+      ],
+      [
+        1799532000000,
+        1799535600000,
+        "E-Town",
+        "Weekly"
+      ],
+      [
+        1799535600000,
+        1799539200000,
+        "Acoustic Accents",
+        "Weekly"
+      ],
+      [
+        1799539200000,
+        1799542800000,
+        "Ozarks Highland Radio",
+        "Weekly"
+      ],
+      [
+        1799542800000,
+        1799546400000,
+        "Weekend All Things Considered",
+        "Weekly"
+      ],
+      [
+        1799546400000,
+        1799550000000,
+        "Alternative Radio",
+        "Weekly"
+      ],
+      [
+        1799550000000,
+        1799553600000,
+        "Fresh Air Weekend",
+        "Weekly"
+      ],
+      [
+        1799553600000,
+        1799557200000,
+        "Jazz Night In America",
+        "Weekly"
+      ],
+      [
+        1799557200000,
+        1799560800000,
+        "Blues After Hours",
+        "Weekly"
+      ],
+      [
+        1799560800000,
+        1799564400000,
+        "Conversations from the World Cafe",
+        "Weekly"
+      ],
+      [
+        1799564400000,
+        1799571600000,
+        "Radio Free Petersburg with Heidi Brantuas",
+        "Weekly"
+      ]
+    ],
+    "verified": "2026-12-31T12:43:32.044Z"
+  },
+  "kstk": {
+    "rows": [
+      [
+        1798621200000,
+        1798628400000,
+        "The Main Stream",
+        "Weekly"
+      ],
+      [
+        1798628400000,
+        1798635600000,
+        "Morning Edition - NPR",
+        "Weekly"
+      ],
+      [
+        1798635600000,
+        1798646400000,
+        "Morning Edition - NPR",
+        "Weekly"
+      ],
+      [
+        1798646400000,
+        1798651800000,
+        "Local News, Alaska Morning News, Morning Edition",
+        "Weekly"
+      ],
+      [
+        1798651800000,
+        1798657200000,
+        "Coffee Break Music",
+        "Weekly"
+      ],
+      [
+        1798657200000,
+        1798660800000,
+        "Line One: Your Health Connection",
+        "Weekly"
+      ],
+      [
+        1798660800000,
+        1798664400000,
+        "Emerald Island Bluegrass",
+        "Weekly"
+      ],
+      [
+        1798664400000,
+        1798666200000,
+        "Mid-Day News",
+        "Weekly"
+      ],
+      [
+        1798666200000,
+        1798668000000,
+        "All Things Considered",
+        "Weekly"
+      ],
+      [
+        1798668000000,
+        1798671600000,
+        "Radio Lab",
+        "Weekly"
+      ],
+      [
+        1798671600000,
+        1798678800000,
+        "Folk Alley",
+        "Weekly"
+      ],
+      [
+        1798678800000,
+        1798682400000,
+        "All Things Considered, Local News & NNN at 4:48",
+        "Weekly"
+      ],
+      [
+        1798682400000,
+        1798684200000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1798684200000,
+        1798686000000,
+        "With Good Reason",
+        "Weekly"
+      ],
+      [
+        1798686000000,
+        1798693200000,
+        "Concierto",
+        "Weekly"
+      ],
+      [
+        1798693200000,
+        1798696800000,
+        "International Americana Music Show",
+        "Weekly"
+      ],
+      [
+        1798696800000,
+        1798700400000,
+        "Snap Judgment",
+        "Weekly"
+      ],
+      [
+        1798700400000,
+        1798704000000,
+        "The Brazilian Hour",
+        "Weekly"
+      ],
+      [
+        1798704000000,
+        1798707600000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1798707600000,
+        1798714800000,
+        "The Main Stream",
+        "Weekly"
+      ],
+      [
+        1798714800000,
+        1798722000000,
+        "Morning Edition - NPR",
+        "Weekly"
+      ],
+      [
+        1798722000000,
+        1798732800000,
+        "Morning Edition - NPR",
+        "Weekly"
+      ],
+      [
+        1798732800000,
+        1798738200000,
+        "Local News, Alaska Morning News, Morning Edition",
+        "Weekly"
+      ],
+      [
+        1798738200000,
+        1798743600000,
+        "Coffee Break Music",
+        "Weekly"
+      ],
+      [
+        1798743600000,
+        1798747200000,
+        "Coffee Break Music",
+        "Weekly"
+      ],
+      [
+        1798747200000,
+        1798750800000,
+        "Acoustic Accents",
+        "Weekly"
+      ],
+      [
+        1798750800000,
+        1798752600000,
+        "Mid-Day News",
+        "Weekly"
+      ],
+      [
+        1798752600000,
+        1798754400000,
+        "All Things Considered",
+        "Weekly"
+      ],
+      [
+        1798754400000,
+        1798761600000,
+        "Afternoon Matinee",
+        "Weekly"
+      ],
+      [
+        1798761600000,
+        1798765200000,
+        "Beale Street Caravan",
+        "Weekly"
+      ],
+      [
+        1798765200000,
+        1798768800000,
+        "All Things Considered, Local News & NNN at 4:48",
+        "Weekly"
+      ],
+      [
+        1798768800000,
+        1798770600000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1798770600000,
+        1798772400000,
+        "Our Living Lands + Music",
+        "Weekly"
+      ],
+      [
+        1798772400000,
+        1798776000000,
+        "The Wind Down with Will Downing",
+        "Weekly"
+      ],
+      [
+        1798776000000,
+        1798783200000,
+        "Sky Dog Show with Steve Forrest",
+        "Weekly"
+      ],
+      [
+        1798783200000,
+        1798790400000,
+        "Mountain Stage Music",
+        "Weekly"
+      ],
+      [
+        1798790400000,
+        1798794000000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1798794000000,
+        1798801200000,
+        "The Main Stream",
+        "Weekly"
+      ],
+      [
+        1798801200000,
+        1798808400000,
+        "Morning Edition - NPR",
+        "Weekly"
+      ],
+      [
+        1798808400000,
+        1798819200000,
+        "Morning Edition - NPR",
+        "Weekly"
+      ],
+      [
+        1798819200000,
+        1798824600000,
+        "Local News, Alaska Morning News, Morning Edition",
+        "Weekly"
+      ],
+      [
+        1798824600000,
+        1798830000000,
+        "Coffee Break Music",
+        "Weekly"
+      ],
+      [
+        1798830000000,
+        1798837200000,
+        "Old-Time Country Music With Byrd",
+        "Weekly"
+      ],
+      [
+        1798837200000,
+        1798839000000,
+        "Mid-Day News",
+        "Weekly"
+      ],
+      [
+        1798839000000,
+        1798840800000,
+        "All Things Considered",
+        "Weekly"
+      ],
+      [
+        1798840800000,
+        1798851600000,
+        "Classic Rock Friday with Nell",
+        "Weekly"
+      ],
+      [
+        1798851600000,
+        1798855200000,
+        "All Things Considered, Local News & NNN at 4:48",
+        "Weekly"
+      ],
+      [
+        1798855200000,
+        1798857000000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1798857000000,
+        1798858800000,
+        "AK Fisheries Report",
+        "Weekly"
+      ],
+      [
+        1798858800000,
+        1798862400000,
+        "Albums w/ DJ Darla",
+        "Weekly"
+      ],
+      [
+        1798862400000,
+        1798869600000,
+        "Reelin' in the Years w/ Ryan Janson",
+        "Weekly"
+      ],
+      [
+        1798869600000,
+        1798876800000,
+        "Set Net",
+        "Weekly"
+      ],
+      [
+        1798876800000,
+        1798880400000,
+        "The Main Stream",
+        "Weekly"
+      ],
+      [
+        1798880400000,
+        1798887600000,
+        "The Main Stream",
+        "Weekly"
+      ],
+      [
+        1798887600000,
+        1798894800000,
+        "Midnight Special",
+        "Weekly"
+      ],
+      [
+        1798894800000,
+        1798909200000,
+        "Weekend Edition Saturday - NPR",
+        "Weekly"
+      ],
+      [
+        1798909200000,
+        1798912800000,
+        "Travel w/ Rick Steves",
+        "Weekly"
+      ],
+      [
+        1798912800000,
+        1798916400000,
+        "The Children's Hour",
+        "Weekly"
+      ],
+      [
+        1798916400000,
+        1798920000000,
+        "Alaska's Fresh Catch",
+        "Weekly"
+      ],
+      [
+        1798920000000,
+        1798923600000,
+        "E.Town!!",
+        "Weekly"
+      ],
+      [
+        1798923600000,
+        1798927200000,
+        "Tech Nation",
+        "Weekly"
+      ],
+      [
+        1798927200000,
+        1798930800000,
+        "Weekend All Things Considered",
+        "Weekly"
+      ],
+      [
+        1798930800000,
+        1798934400000,
+        "Paleo Nerds or The Main Stream",
+        "Weekly"
+      ],
+      [
+        1798934400000,
+        1798938000000,
+        "Wait Wait... Don't Tell Me!",
+        "Weekly"
+      ],
+      [
+        1798938000000,
+        1798941600000,
+        "Weekend All Things Considered",
+        "Weekly"
+      ],
+      [
+        1798941600000,
+        1798945200000,
+        "From the Top",
+        "Weekly"
+      ],
+      [
+        1798945200000,
+        1798952400000,
+        "American Routes",
+        "Weekly"
+      ],
+      [
+        1798952400000,
+        1798959600000,
+        "The Mainstream",
+        "Weekly"
+      ],
+      [
+        1798959600000,
+        1798966800000,
+        "The Mainstream",
+        "Weekly"
+      ],
+      [
+        1798966800000,
+        1798970400000,
+        "The Main Stream",
+        "Weekly"
+      ],
+      [
+        1798970400000,
+        1798974000000,
+        "The Main Stream",
+        "Weekly"
+      ],
+      [
+        1798974000000,
+        1798981200000,
+        "Mountain Stage",
+        "Weekly"
+      ],
+      [
+        1798981200000,
+        1798995600000,
+        "Weekend Edition Sunday - NPR",
+        "Weekly"
+      ],
+      [
+        1798995600000,
+        1798999200000,
+        "Person, Places, Things + Energy Switch",
+        "Weekly"
+      ],
+      [
+        1798999200000,
+        1799002800000,
+        "With Good Reason",
+        "Weekly"
+      ],
+      [
+        1799002800000,
+        1799004600000,
+        "A way to Garden w/ Margaret Roach",
+        "Weekly"
+      ],
+      [
+        1799004600000,
+        1799006400000,
+        "The Mainstream",
+        "Weekly"
+      ],
+      [
+        1799006400000,
+        1799010000000,
+        "The Mainstream + Sounds Wild!!",
+        "Weekly"
+      ],
+      [
+        1799010000000,
+        1799011800000,
+        "Fronteras",
+        "Weekly"
+      ],
+      [
+        1799011800000,
+        1799013600000,
+        "All Songs Considered",
+        "Weekly"
+      ],
+      [
+        1799013600000,
+        1799017200000,
+        "Weekend All Things Considered - Sunday",
+        "Weekly"
+      ],
+      [
+        1799017200000,
+        1799020800000,
+        "A Way with Words",
+        "Weekly"
+      ],
+      [
+        1799020800000,
+        1799024400000,
+        "Radio Lab",
+        "Weekly"
+      ],
+      [
+        1799024400000,
+        1799028000000,
+        "Fresh Air Weekend",
+        "Weekly"
+      ],
+      [
+        1799028000000,
+        1799031600000,
+        "Big Picture Science",
+        "Weekly"
+      ],
+      [
+        1799031600000,
+        1799038800000,
+        "Tonic: The Funky Groove Show",
+        "Weekly"
+      ],
+      [
+        1799038800000,
+        1799042400000,
+        "The New Yorker Radio Hour",
+        "Weekly"
+      ],
+      [
+        1799042400000,
+        1799046000000,
+        "The Main Stream",
+        "Weekly"
+      ],
+      [
+        1799046000000,
+        1799053200000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1799053200000,
+        1799060400000,
+        "The Main Stream",
+        "Weekly"
+      ],
+      [
+        1799060400000,
+        1799067600000,
+        "Morning Edition - NPR",
+        "Weekly"
+      ],
+      [
+        1799067600000,
+        1799078400000,
+        "Morning Edition - NPR",
+        "Weekly"
+      ],
+      [
+        1799078400000,
+        1799083800000,
+        "Local News, Alaska Morning News, Morning Edition",
+        "Weekly"
+      ],
+      [
+        1799083800000,
+        1799085600000,
+        "Coffee Break Music",
+        "Weekly"
+      ],
+      [
+        1799085600000,
+        1799096400000,
+        "Nell's Variety Show!!",
+        "Weekly"
+      ],
+      [
+        1799096400000,
+        1799098200000,
+        "Mid-Day News",
+        "Weekly"
+      ],
+      [
+        1799098200000,
+        1799100000000,
+        "All Things Considered",
+        "Weekly"
+      ],
+      [
+        1799100000000,
+        1799103600000,
+        "Gunalchéesh",
+        "Weekly"
+      ],
+      [
+        1799103600000,
+        1799107200000,
+        "Vinyl Monday with Virginia Oliver",
+        "Weekly"
+      ],
+      [
+        1799107200000,
+        1799110800000,
+        "Ted Radio Hour",
+        "Weekly"
+      ],
+      [
+        1799110800000,
+        1799114400000,
+        "All Things Considered, Local News & NNN at 4:48",
+        "Weekly"
+      ],
+      [
+        1799114400000,
+        1799116200000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1799116200000,
+        1799118000000,
+        "The Main Stream !!",
+        "Weekly"
+      ],
+      [
+        1799118000000,
+        1799121600000,
+        "Minnesota HomeBrew Music Show",
+        "Weekly"
+      ],
+      [
+        1799121600000,
+        1799128800000,
+        "Upfront Soul w/ Sanguine Fromage",
+        "Weekly"
+      ],
+      [
+        1799128800000,
+        1799136000000,
+        "Indigenous in Music w/ Larry K",
+        "Weekly"
+      ],
+      [
+        1799136000000,
+        1799139600000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1799139600000,
+        1799146800000,
+        "The Main Stream",
+        "Weekly"
+      ],
+      [
+        1799146800000,
+        1799154000000,
+        "Morning Edition - NPR",
+        "Weekly"
+      ],
+      [
+        1799154000000,
+        1799164800000,
+        "Morning Edition - NPR",
+        "Weekly"
+      ],
+      [
+        1799164800000,
+        1799170200000,
+        "Local News, Alaska Morning News, Morning Edition",
+        "Weekly"
+      ],
+      [
+        1799170200000,
+        1799175600000,
+        "Coffee Break Music",
+        "Weekly"
+      ],
+      [
+        1799175600000,
+        1799179200000,
+        "Talk of Alaska",
+        "Weekly"
+      ],
+      [
+        1799179200000,
+        1799182800000,
+        "Jam Live",
+        "Weekly"
+      ],
+      [
+        1799182800000,
+        1799184600000,
+        "Mid-Day News",
+        "Weekly"
+      ],
+      [
+        1799184600000,
+        1799186400000,
+        "All Things Considered",
+        "Weekly"
+      ],
+      [
+        1799186400000,
+        1799188200000,
+        "All Songs Considered",
+        "Weekly"
+      ],
+      [
+        1799188200000,
+        1799190000000,
+        "Americana Music",
+        "Weekly"
+      ],
+      [
+        1799190000000,
+        1799193600000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1799193600000,
+        1799197200000,
+        "Deeper Cuts",
+        "Weekly"
+      ],
+      [
+        1799197200000,
+        1799200800000,
+        "All Things Considered, Local News & NNN at 4:48",
+        "Weekly"
+      ],
+      [
+        1799200800000,
+        1799202600000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1799202600000,
+        1799204400000,
+        "The Mainstream!!",
+        "Weekly"
+      ],
+      [
+        1799204400000,
+        1799208000000,
+        "CBW Assembly Meeting or Classical Guitar Alive",
+        "Weekly"
+      ],
+      [
+        1799208000000,
+        1799211600000,
+        "The Media Project",
+        "Weekly"
+      ],
+      [
+        1799211600000,
+        1799215200000,
+        "Freakonomics",
+        "Weekly"
+      ],
+      [
+        1799215200000,
+        1799218800000,
+        "Soul Deluxe",
+        "Weekly"
+      ],
+      [
+        1799218800000,
+        1799222400000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1799222400000,
+        1799226000000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1799226000000,
+        1799233200000,
+        "The Main Stream",
+        "Weekly"
+      ],
+      [
+        1799233200000,
+        1799240400000,
+        "Morning Edition - NPR",
+        "Weekly"
+      ],
+      [
+        1799240400000,
+        1799251200000,
+        "Morning Edition - NPR",
+        "Weekly"
+      ],
+      [
+        1799251200000,
+        1799256600000,
+        "Local News, Alaska Morning News, Morning Edition",
+        "Weekly"
+      ],
+      [
+        1799256600000,
+        1799262000000,
+        "Coffee Break Music",
+        "Weekly"
+      ],
+      [
+        1799262000000,
+        1799265600000,
+        "Line One: Your Health Connection",
+        "Weekly"
+      ],
+      [
+        1799265600000,
+        1799269200000,
+        "Emerald Island Bluegrass",
+        "Weekly"
+      ],
+      [
+        1799269200000,
+        1799271000000,
+        "Mid-Day News",
+        "Weekly"
+      ],
+      [
+        1799271000000,
+        1799272800000,
+        "All Things Considered",
+        "Weekly"
+      ],
+      [
+        1799272800000,
+        1799276400000,
+        "Radio Lab",
+        "Weekly"
+      ],
+      [
+        1799276400000,
+        1799283600000,
+        "Folk Alley",
+        "Weekly"
+      ],
+      [
+        1799283600000,
+        1799287200000,
+        "All Things Considered, Local News & NNN at 4:48",
+        "Weekly"
+      ],
+      [
+        1799287200000,
+        1799289000000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1799289000000,
+        1799290800000,
+        "With Good Reason",
+        "Weekly"
+      ],
+      [
+        1799290800000,
+        1799298000000,
+        "Concierto",
+        "Weekly"
+      ],
+      [
+        1799298000000,
+        1799301600000,
+        "International Americana Music Show",
+        "Weekly"
+      ],
+      [
+        1799301600000,
+        1799305200000,
+        "Snap Judgment",
+        "Weekly"
+      ],
+      [
+        1799305200000,
+        1799308800000,
+        "The Brazilian Hour",
+        "Weekly"
+      ],
+      [
+        1799308800000,
+        1799312400000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1799312400000,
+        1799319600000,
+        "The Main Stream",
+        "Weekly"
+      ],
+      [
+        1799319600000,
+        1799326800000,
+        "Morning Edition - NPR",
+        "Weekly"
+      ],
+      [
+        1799326800000,
+        1799337600000,
+        "Morning Edition - NPR",
+        "Weekly"
+      ],
+      [
+        1799337600000,
+        1799343000000,
+        "Local News, Alaska Morning News, Morning Edition",
+        "Weekly"
+      ],
+      [
+        1799343000000,
+        1799348400000,
+        "Coffee Break Music",
+        "Weekly"
+      ],
+      [
+        1799348400000,
+        1799352000000,
+        "Coffee Break Music",
+        "Weekly"
+      ],
+      [
+        1799352000000,
+        1799355600000,
+        "Acoustic Accents",
+        "Weekly"
+      ],
+      [
+        1799355600000,
+        1799357400000,
+        "Mid-Day News",
+        "Weekly"
+      ],
+      [
+        1799357400000,
+        1799359200000,
+        "All Things Considered",
+        "Weekly"
+      ],
+      [
+        1799359200000,
+        1799366400000,
+        "Afternoon Matinee",
+        "Weekly"
+      ],
+      [
+        1799366400000,
+        1799370000000,
+        "Beale Street Caravan",
+        "Weekly"
+      ],
+      [
+        1799370000000,
+        1799373600000,
+        "All Things Considered, Local News & NNN at 4:48",
+        "Weekly"
+      ],
+      [
+        1799373600000,
+        1799375400000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1799375400000,
+        1799377200000,
+        "Our Living Lands + Music",
+        "Weekly"
+      ],
+      [
+        1799377200000,
+        1799380800000,
+        "The Wind Down with Will Downing",
+        "Weekly"
+      ],
+      [
+        1799380800000,
+        1799388000000,
+        "Sky Dog Show with Steve Forrest",
+        "Weekly"
+      ],
+      [
+        1799388000000,
+        1799395200000,
+        "Mountain Stage Music",
+        "Weekly"
+      ],
+      [
+        1799395200000,
+        1799398800000,
+        "World Cafe",
+        "Weekly"
+      ],
+      [
+        1799398800000,
+        1799406000000,
+        "The Main Stream",
+        "Weekly"
+      ],
+      [
+        1799406000000,
+        1799413200000,
+        "Morning Edition - NPR",
+        "Weekly"
+      ],
+      [
+        1799413200000,
+        1799424000000,
+        "Morning Edition - NPR",
+        "Weekly"
+      ],
+      [
+        1799424000000,
+        1799429400000,
+        "Local News, Alaska Morning News, Morning Edition",
+        "Weekly"
+      ],
+      [
+        1799429400000,
+        1799434800000,
+        "Coffee Break Music",
+        "Weekly"
+      ],
+      [
+        1799434800000,
+        1799442000000,
+        "Old-Time Country Music With Byrd",
+        "Weekly"
+      ],
+      [
+        1799442000000,
+        1799443800000,
+        "Mid-Day News",
+        "Weekly"
+      ],
+      [
+        1799443800000,
+        1799445600000,
+        "All Things Considered",
+        "Weekly"
+      ],
+      [
+        1799445600000,
+        1799456400000,
+        "Classic Rock Friday with Nell",
+        "Weekly"
+      ],
+      [
+        1799456400000,
+        1799460000000,
+        "All Things Considered, Local News & NNN at 4:48",
+        "Weekly"
+      ],
+      [
+        1799460000000,
+        1799461800000,
+        "AK News Nightly",
+        "Weekly"
+      ],
+      [
+        1799461800000,
+        1799463600000,
+        "AK Fisheries Report",
+        "Weekly"
+      ],
+      [
+        1799463600000,
+        1799467200000,
+        "Albums w/ DJ Darla",
+        "Weekly"
+      ],
+      [
+        1799467200000,
+        1799474400000,
+        "Reelin' in the Years w/ Ryan Janson",
+        "Weekly"
+      ],
+      [
+        1799474400000,
+        1799481600000,
+        "Set Net",
+        "Weekly"
+      ],
+      [
+        1799481600000,
+        1799485200000,
+        "The Main Stream",
+        "Weekly"
+      ],
+      [
+        1799485200000,
+        1799492400000,
+        "The Main Stream",
+        "Weekly"
+      ],
+      [
+        1799492400000,
+        1799499600000,
+        "Midnight Special",
+        "Weekly"
+      ],
+      [
+        1799499600000,
+        1799514000000,
+        "Weekend Edition Saturday - NPR",
+        "Weekly"
+      ],
+      [
+        1799514000000,
+        1799517600000,
+        "Travel w/ Rick Steves",
+        "Weekly"
+      ],
+      [
+        1799517600000,
+        1799521200000,
+        "The Children's Hour",
+        "Weekly"
+      ],
+      [
+        1799521200000,
+        1799524800000,
+        "Alaska's Fresh Catch",
+        "Weekly"
+      ],
+      [
+        1799524800000,
+        1799528400000,
+        "E.Town!!",
+        "Weekly"
+      ],
+      [
+        1799528400000,
+        1799532000000,
+        "Tech Nation",
+        "Weekly"
+      ],
+      [
+        1799532000000,
+        1799535600000,
+        "Weekend All Things Considered",
+        "Weekly"
+      ],
+      [
+        1799535600000,
+        1799539200000,
+        "Paleo Nerds or The Main Stream",
+        "Weekly"
+      ],
+      [
+        1799539200000,
+        1799542800000,
+        "Wait Wait... Don't Tell Me!",
+        "Weekly"
+      ],
+      [
+        1799542800000,
+        1799546400000,
+        "Weekend All Things Considered",
+        "Weekly"
+      ],
+      [
+        1799546400000,
+        1799550000000,
+        "From the Top",
+        "Weekly"
+      ],
+      [
+        1799550000000,
+        1799557200000,
+        "American Routes",
+        "Weekly"
+      ],
+      [
+        1799557200000,
+        1799564400000,
+        "The Mainstream",
+        "Weekly"
+      ],
+      [
+        1799564400000,
+        1799571600000,
+        "The Mainstream",
+        "Weekly"
+      ]
+    ],
+    "verified": "2026-12-31T12:43:33.654Z"
+  },
+  "kprg": {
+    "rows": [
+      [
+        1798380000000,
+        1798387200000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798387200000,
+        1798398000000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798398000000,
+        1798401600000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798401600000,
+        1798408800000,
+        "Weekend Edition",
+        "Dated"
+      ],
+      [
+        1798408800000,
+        1798412400000,
+        "Weekend All Things Considered",
+        "Dated"
+      ],
+      [
+        1798412400000,
+        1798416000000,
+        "Wait! Wait! Don't Tell Me!",
+        "Dated"
+      ],
+      [
+        1798416000000,
+        1798419600000,
+        "This American Life",
+        "Dated"
+      ],
+      [
+        1798419600000,
+        1798423200000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1798423200000,
+        1798426800000,
+        "The Mainstream",
+        "Dated"
+      ],
+      [
+        1798426800000,
+        1798434000000,
+        "Your Wayback Soundtrack with Jefferson Cronin",
+        "Dated"
+      ],
+      [
+        1798434000000,
+        1798441200000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1798441200000,
+        1798444800000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798444800000,
+        1798448400000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798448400000,
+        1798455600000,
+        "Chicago Symphony",
+        "Dated"
+      ],
+      [
+        1798455600000,
+        1798462800000,
+        "Blue Monday Micronesia",
+        "Dated"
+      ],
+      [
+        1798462800000,
+        1798466400000,
+        "Alternative Radio",
+        "Dated"
+      ],
+      [
+        1798466400000,
+        1798473600000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798473600000,
+        1798484400000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798484400000,
+        1798491600000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1798491600000,
+        1798498800000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798498800000,
+        1798500600000,
+        "Market Place",
+        "Dated"
+      ],
+      [
+        1798500600000,
+        1798502400000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1798502400000,
+        1798506000000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1798506000000,
+        1798509600000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1798509600000,
+        1798513200000,
+        "The Mainstream",
+        "Dated"
+      ],
+      [
+        1798513200000,
+        1798520400000,
+        "The Gig",
+        "Dated"
+      ],
+      [
+        1798520400000,
+        1798527600000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1798527600000,
+        1798531200000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798531200000,
+        1798534800000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798534800000,
+        1798538400000,
+        "Root & Branch",
+        "Dated"
+      ],
+      [
+        1798542000000,
+        1798549200000,
+        "The Soul Show",
+        "Dated"
+      ],
+      [
+        1798549200000,
+        1798552800000,
+        "Travel with Rick Steves",
+        "Dated"
+      ],
+      [
+        1798552800000,
+        1798560000000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798560000000,
+        1798570800000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798570800000,
+        1798578000000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1798578000000,
+        1798585200000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798585200000,
+        1798587000000,
+        "Market Place",
+        "Dated"
+      ],
+      [
+        1798587000000,
+        1798588800000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1798588800000,
+        1798592400000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1798592400000,
+        1798596000000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1798596000000,
+        1798599600000,
+        "The Mainstream",
+        "Dated"
+      ],
+      [
+        1798599600000,
+        1798606800000,
+        "The Mainstream",
+        "Dated"
+      ],
+      [
+        1798606800000,
+        1798614000000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1798614000000,
+        1798617600000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798617600000,
+        1798621200000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798621200000,
+        1798624800000,
+        "Women In Music",
+        "Dated"
+      ],
+      [
+        1798624800000,
+        1798628400000,
+        "TasteBuds",
+        "Dated"
+      ],
+      [
+        1798628400000,
+        1798639200000,
+        "RAW Reggae",
+        "Dated"
+      ],
+      [
+        1798639200000,
+        1798646400000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798646400000,
+        1798657200000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798657200000,
+        1798664400000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1798664400000,
+        1798671600000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798671600000,
+        1798673400000,
+        "Market Place",
+        "Dated"
+      ],
+      [
+        1798673400000,
+        1798675200000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1798675200000,
+        1798678800000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1798678800000,
+        1798682400000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1798682400000,
+        1798686000000,
+        "The Mainstream",
+        "Dated"
+      ],
+      [
+        1798686000000,
+        1798693200000,
+        "The Gig",
+        "Dated"
+      ],
+      [
+        1798693200000,
+        1798700400000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1798700400000,
+        1798704000000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798704000000,
+        1798707600000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798707600000,
+        1798714800000,
+        "S Block",
+        "Dated"
+      ],
+      [
+        1798714800000,
+        1798722000000,
+        "Show with No Name",
+        "Dated"
+      ],
+      [
+        1798722000000,
+        1798725600000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798725600000,
+        1798732800000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798732800000,
+        1798743600000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798743600000,
+        1798750800000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1798750800000,
+        1798758000000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798758000000,
+        1798759800000,
+        "Market Place",
+        "Dated"
+      ],
+      [
+        1798759800000,
+        1798761600000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1798761600000,
+        1798765200000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1798765200000,
+        1798768800000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1798768800000,
+        1798772400000,
+        "The Mainstream",
+        "Dated"
+      ],
+      [
+        1798772400000,
+        1798779600000,
+        "Aftertaste",
+        "Dated"
+      ],
+      [
+        1798779600000,
+        1798786800000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1798786800000,
+        1798790400000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798790400000,
+        1798794000000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798794000000,
+        1798801200000,
+        "Rockin' in the Days of Confusion",
+        "Dated"
+      ],
+      [
+        1798801200000,
+        1798808400000,
+        "Roots, Rhythm, & Reggae",
+        "Dated"
+      ],
+      [
+        1798808400000,
+        1798812000000,
+        "Headbanger 671",
+        "Dated"
+      ],
+      [
+        1798812000000,
+        1798819200000,
+        "Friends of the Blues",
+        "Dated"
+      ],
+      [
+        1798819200000,
+        1798830000000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798830000000,
+        1798837200000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1798837200000,
+        1798844400000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798844400000,
+        1798848000000,
+        "Weekend All Things Considered",
+        "Dated"
+      ],
+      [
+        1798848000000,
+        1798851600000,
+        "This American Life",
+        "Dated"
+      ],
+      [
+        1798851600000,
+        1798855200000,
+        "Le Show",
+        "Dated"
+      ],
+      [
+        1798855200000,
+        1798858800000,
+        "KCRW's Left Right and Center",
+        "Dated"
+      ],
+      [
+        1798858800000,
+        1798862400000,
+        "This American Life",
+        "Dated"
+      ],
+      [
+        1798862400000,
+        1798873200000,
+        "Route 66",
+        "Dated"
+      ],
+      [
+        1798873200000,
+        1798876800000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798876800000,
+        1798880400000,
+        "Brazilian Hour",
+        "Dated"
+      ],
+      [
+        1798880400000,
+        1798887600000,
+        "No Words",
+        "Dated"
+      ],
+      [
+        1798887600000,
+        1798894800000,
+        "The Retro Cocktail Hour",
+        "Dated"
+      ],
+      [
+        1798894800000,
+        1798898400000,
+        "Saturday Night New Orleans Radio",
+        "Dated"
+      ],
+      [
+        1798898400000,
+        1798902000000,
+        "Saturday Night New Orleans Radio",
+        "Dated"
+      ],
+      [
+        1798902000000,
+        1798909200000,
+        "S Block",
+        "Dated"
+      ],
+      [
+        1798909200000,
+        1798916400000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1798916400000,
+        1798920000000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798920000000,
+        1798927200000,
+        "Weekend Edition",
+        "Dated"
+      ],
+      [
+        1798927200000,
+        1798930800000,
+        "Weekend All Things Considered",
+        "Dated"
+      ],
+      [
+        1798930800000,
+        1798934400000,
+        "Sunday Baroque",
+        "Dated"
+      ],
+      [
+        1798934400000,
+        1798938000000,
+        "TED Radio Hour",
+        "Dated"
+      ],
+      [
+        1798938000000,
+        1798941600000,
+        "RadioLab",
+        "Dated"
+      ],
+      [
+        1798941600000,
+        1798945200000,
+        "Wait Wait... Don't Tell Me!",
+        "Dated"
+      ],
+      [
+        1798945200000,
+        1798948800000,
+        "New Yorker Radio Hour",
+        "Dated"
+      ],
+      [
+        1798948800000,
+        1798952400000,
+        "Freakonomics",
+        "Dated"
+      ],
+      [
+        1798952400000,
+        1798956000000,
+        "Snap Judgement",
+        "Dated"
+      ],
+      [
+        1798956000000,
+        1798959600000,
+        "On the Media",
+        "Dated"
+      ],
+      [
+        1798959600000,
+        1798963200000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798963200000,
+        1798981200000,
+        "Jazz on the 7th Day",
+        "Dated"
+      ],
+      [
+        1798981200000,
+        1798984800000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798984800000,
+        1798992000000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798992000000,
+        1799002800000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799002800000,
+        1799006400000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799006400000,
+        1799013600000,
+        "Weekend Edition",
+        "Dated"
+      ],
+      [
+        1799013600000,
+        1799017200000,
+        "Weekend All Things Considered",
+        "Dated"
+      ],
+      [
+        1799017200000,
+        1799020800000,
+        "Wait! Wait! Don't Tell Me!",
+        "Dated"
+      ],
+      [
+        1799020800000,
+        1799024400000,
+        "This American Life",
+        "Dated"
+      ],
+      [
+        1799024400000,
+        1799028000000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1799028000000,
+        1799031600000,
+        "The Mainstream",
+        "Dated"
+      ],
+      [
+        1799031600000,
+        1799038800000,
+        "Your Wayback Soundtrack with Jefferson Cronin",
+        "Dated"
+      ],
+      [
+        1799038800000,
+        1799046000000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1799046000000,
+        1799049600000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799049600000,
+        1799053200000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799053200000,
+        1799060400000,
+        "Chicago Symphony",
+        "Dated"
+      ],
+      [
+        1799060400000,
+        1799067600000,
+        "Blue Monday Micronesia",
+        "Dated"
+      ],
+      [
+        1799067600000,
+        1799071200000,
+        "Alternative Radio",
+        "Dated"
+      ],
+      [
+        1799071200000,
+        1799078400000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799078400000,
+        1799089200000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799089200000,
+        1799096400000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1799096400000,
+        1799103600000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799103600000,
+        1799105400000,
+        "Market Place",
+        "Dated"
+      ],
+      [
+        1799105400000,
+        1799107200000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799107200000,
+        1799110800000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1799110800000,
+        1799114400000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1799114400000,
+        1799118000000,
+        "The Mainstream",
+        "Dated"
+      ],
+      [
+        1799118000000,
+        1799125200000,
+        "The Gig",
+        "Dated"
+      ],
+      [
+        1799125200000,
+        1799132400000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1799132400000,
+        1799136000000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799136000000,
+        1799139600000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799139600000,
+        1799143200000,
+        "Root & Branch",
+        "Dated"
+      ],
+      [
+        1799146800000,
+        1799154000000,
+        "The Soul Show",
+        "Dated"
+      ],
+      [
+        1799154000000,
+        1799157600000,
+        "Travel with Rick Steves",
+        "Dated"
+      ],
+      [
+        1799157600000,
+        1799164800000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799164800000,
+        1799175600000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799175600000,
+        1799182800000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1799182800000,
+        1799190000000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799190000000,
+        1799191800000,
+        "Market Place",
+        "Dated"
+      ],
+      [
+        1799191800000,
+        1799193600000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799193600000,
+        1799197200000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1799197200000,
+        1799200800000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1799200800000,
+        1799204400000,
+        "The Mainstream",
+        "Dated"
+      ],
+      [
+        1799204400000,
+        1799211600000,
+        "The Mainstream",
+        "Dated"
+      ],
+      [
+        1799211600000,
+        1799218800000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1799218800000,
+        1799222400000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799222400000,
+        1799226000000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799226000000,
+        1799229600000,
+        "Women In Music",
+        "Dated"
+      ],
+      [
+        1799229600000,
+        1799233200000,
+        "TasteBuds",
+        "Dated"
+      ],
+      [
+        1799233200000,
+        1799244000000,
+        "RAW Reggae",
+        "Dated"
+      ],
+      [
+        1799244000000,
+        1799251200000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799251200000,
+        1799262000000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799262000000,
+        1799269200000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1799269200000,
+        1799276400000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799276400000,
+        1799278200000,
+        "Market Place",
+        "Dated"
+      ],
+      [
+        1799278200000,
+        1799280000000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799280000000,
+        1799283600000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1799283600000,
+        1799287200000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1799287200000,
+        1799290800000,
+        "The Mainstream",
+        "Dated"
+      ],
+      [
+        1799290800000,
+        1799298000000,
+        "The Gig",
+        "Dated"
+      ],
+      [
+        1799298000000,
+        1799305200000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1799305200000,
+        1799308800000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799308800000,
+        1799312400000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799312400000,
+        1799319600000,
+        "S Block",
+        "Dated"
+      ],
+      [
+        1799319600000,
+        1799326800000,
+        "Show with No Name",
+        "Dated"
+      ],
+      [
+        1799326800000,
+        1799330400000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799330400000,
+        1799337600000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799337600000,
+        1799348400000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799348400000,
+        1799355600000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1799355600000,
+        1799362800000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799362800000,
+        1799364600000,
+        "Market Place",
+        "Dated"
+      ],
+      [
+        1799364600000,
+        1799366400000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799366400000,
+        1799370000000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1799370000000,
+        1799373600000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1799373600000,
+        1799377200000,
+        "The Mainstream",
+        "Dated"
+      ],
+      [
+        1799377200000,
+        1799384400000,
+        "Aftertaste",
+        "Dated"
+      ],
+      [
+        1799384400000,
+        1799391600000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1799391600000,
+        1799395200000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799395200000,
+        1799398800000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799398800000,
+        1799406000000,
+        "Rockin' in the Days of Confusion",
+        "Dated"
+      ],
+      [
+        1799406000000,
+        1799413200000,
+        "Roots, Rhythm, & Reggae",
+        "Dated"
+      ],
+      [
+        1799413200000,
+        1799416800000,
+        "Headbanger 671",
+        "Dated"
+      ],
+      [
+        1799416800000,
+        1799424000000,
+        "Friends of the Blues",
+        "Dated"
+      ],
+      [
+        1799424000000,
+        1799434800000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799434800000,
+        1799442000000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1799442000000,
+        1799449200000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799449200000,
+        1799452800000,
+        "Weekend All Things Considered",
+        "Dated"
+      ],
+      [
+        1799452800000,
+        1799456400000,
+        "This American Life",
+        "Dated"
+      ],
+      [
+        1799456400000,
+        1799460000000,
+        "Le Show",
+        "Dated"
+      ],
+      [
+        1799460000000,
+        1799463600000,
+        "KCRW's Left Right and Center",
+        "Dated"
+      ],
+      [
+        1799463600000,
+        1799467200000,
+        "This American Life",
+        "Dated"
+      ],
+      [
+        1799467200000,
+        1799478000000,
+        "Route 66",
+        "Dated"
+      ],
+      [
+        1799478000000,
+        1799481600000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799481600000,
+        1799485200000,
+        "Brazilian Hour",
+        "Dated"
+      ],
+      [
+        1799485200000,
+        1799492400000,
+        "No Words",
+        "Dated"
+      ],
+      [
+        1799492400000,
+        1799499600000,
+        "The Retro Cocktail Hour",
+        "Dated"
+      ],
+      [
+        1799499600000,
+        1799503200000,
+        "Saturday Night New Orleans Radio",
+        "Dated"
+      ],
+      [
+        1799503200000,
+        1799506800000,
+        "Saturday Night New Orleans Radio",
+        "Dated"
+      ],
+      [
+        1799506800000,
+        1799514000000,
+        "S Block",
+        "Dated"
+      ],
+      [
+        1799514000000,
+        1799521200000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1799521200000,
+        1799524800000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799524800000,
+        1799532000000,
+        "Weekend Edition",
+        "Dated"
+      ],
+      [
+        1799532000000,
+        1799535600000,
+        "Weekend All Things Considered",
+        "Dated"
+      ],
+      [
+        1799535600000,
+        1799539200000,
+        "Sunday Baroque",
+        "Dated"
+      ],
+      [
+        1799539200000,
+        1799542800000,
+        "TED Radio Hour",
+        "Dated"
+      ],
+      [
+        1799542800000,
+        1799546400000,
+        "RadioLab",
+        "Dated"
+      ],
+      [
+        1799546400000,
+        1799550000000,
+        "Wait Wait... Don't Tell Me!",
+        "Dated"
+      ],
+      [
+        1799550000000,
+        1799553600000,
+        "New Yorker Radio Hour",
+        "Dated"
+      ],
+      [
+        1799553600000,
+        1799557200000,
+        "Freakonomics",
+        "Dated"
+      ],
+      [
+        1799557200000,
+        1799560800000,
+        "Snap Judgement",
+        "Dated"
+      ],
+      [
+        1799560800000,
+        1799564400000,
+        "On the Media",
+        "Dated"
+      ],
+      [
+        1799564400000,
+        1799568000000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799568000000,
+        1799586000000,
+        "Jazz on the 7th Day",
+        "Dated"
+      ],
+      [
+        1799586000000,
+        1799589600000,
+        "BBC World Service",
+        "Dated"
+      ]
+    ],
+    "verified": "2026-12-31T12:43:35.733Z"
+  },
+  "wipr": {
+    "rows": [
+      [
+        1798664400000,
+        1798671600000,
+        "Allegro Driving Time",
+        "Weekly"
+      ],
+      [
+        1798750800000,
+        1798758000000,
+        "Allegro Driving Time",
+        "Weekly"
+      ],
+      [
+        1798837200000,
+        1798844400000,
+        "Allegro Driving Time",
+        "Weekly"
+      ],
+      [
+        1799096400000,
+        1799103600000,
+        "Allegro Driving Time",
+        "Weekly"
+      ],
+      [
+        1799182800000,
+        1799190000000,
+        "Allegro Driving Time",
+        "Weekly"
+      ],
+      [
+        1799269200000,
+        1799276400000,
+        "Allegro Driving Time",
+        "Weekly"
+      ],
+      [
+        1799355600000,
+        1799362800000,
+        "Allegro Driving Time",
+        "Weekly"
+      ],
+      [
+        1799442000000,
+        1799449200000,
+        "Allegro Driving Time",
+        "Weekly"
+      ]
+    ],
+    "verified": "2026-12-31"
   }
 }

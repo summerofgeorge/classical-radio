@@ -1,5 +1,26 @@
 // Editorial matches are scoped to the producing service. Generic host credits do not qualify.
 const stationCredits = {
+  kuac: {
+    "Afternoon Concert": [
+      "",
+      "https://fm.kuac.org/show/afternoon-concert",
+      "Fairbanks hosts choose the music and sometimes welcome visiting artists for Alaska Live.",
+    ],
+  },
+  klef: {
+    "Sacred Concert": [
+      "Jon Sharpe",
+      "https://www.klef98.com/on-air",
+      "Jon Sharpe produces and hosts this Sunday morning program of sacred music in Anchorage.",
+    ],
+  },
+  wipr: {
+    "Allegro Driving Time": [
+      "John Márquez",
+      "https://wipr.pr/allegro-driving-time-nuevo-espacio-radial-por-allegro-91-3-fm/",
+      "A weekday drive home with stories about composers and their music, in Spanish. Hours follow WIPR’s 2025 announcement.",
+    ],
+  },
   kpac: {
     "Classical Connections": [
       "Barry Brake",
@@ -47,6 +68,7 @@ const stationCredits = {
   },
 };
 const origins = {
+  krbd: /^(Early Classical|Sunday Classical|Classically Driven)$/,
   kcbx: /^KCBX in Concert$/i,
   khfm: /^(Mornings with Tanya Cole|Mid-Days with Amy O'Brien|Weeknights with David Sinkus|(Saturday Mornings|Sunday Afternoon) with Brent Stevens|The Sacred Hours with Kathlene Ritch|Alexis in the Afternoons with Alexis Corbin)$/,
   hpr2: /^(Morning Caf[eé]\/Morning Concert|Classical Pacific|Evening Concert|Howard's Day Off|Sunday Brunch with Gene Schiller)$/i,
@@ -270,6 +292,11 @@ const specialty =
 const exclusions =
   /jazz|^morning edition|folk|^news |politics|capitol pressroom|^what.s next|city club forum|^marketplace|^florida matters|^the 90-second naturalist|^all things considered|^bbc |^fresh air|^afterglow$|^heart[s]? of space|^high country celtic|^swing |^the retro cocktail hour|^radio deluxe|^the midnight special|^sing out|^world cafe|^the daily$/i;
 export function relevant(s, t) {
+  // These slots may carry a municipal meeting in place of music.
+  if (s.id === "kuac" && /or FNSB Borough Assembly Meeting/i.test(t))
+    return false;
+  if (s.id === "kstk" && /Assembly Meeting or/i.test(t)) return false;
+  if (/^Classic Rock\b/i.test(t)) return false;
   return (
     !exclusions.test(t) &&
     (!s.mixed ||
@@ -464,6 +491,8 @@ export function program(s, raw) {
   if (/live hosted|hosted live/i.test(label)) format = "Live host";
   if (/pre.?recorded/i.test(label)) format = "Recorded";
   const tags = categories.filter((x) => x[1].test(label)).map((x) => x[0]);
+  if (s.id === "wipr" && label === "Allegro Driving Time")
+    tags.push("Interviews & commentary");
   if (label === "Classical Connections" && s.id === "kpac")
     tags.push("Interviews & commentary");
   if (label === "Classics Live" && s.id === "kanu") tags.push("Concerts");
