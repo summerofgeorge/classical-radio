@@ -232,5 +232,19 @@
   "khfm": {
     "checked": "2026-12-31T11:55:58.907Z",
     "issue": "Web player only"
+  },
+  "kusc": {
+    "checked": "2026-12-31T12:07:57.003Z",
+    "issue": "Web player only"
+  },
+  "kpbs": {
+    "checked": "2026-12-31T12:07:57.003Z",
+    "mime": "audio/mpeg",
+    "audio": true
+  },
+  "kcbx": {
+    "checked": "2026-12-31T12:07:57.003Z",
+    "mime": "audio/mpeg",
+    "audio": true
   }
 }

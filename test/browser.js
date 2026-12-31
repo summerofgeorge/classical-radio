@@ -80,11 +80,37 @@ try {
   };
   await go("?when=now");
   assert.equal(calls, 0);
+  await p.locator("#frontMap .school-pin").first().waitFor();
+  assert.ok(
+    await p.evaluate(
+      () =>
+        document.querySelector("#map").getBoundingClientRect().bottom <
+        document.querySelector(".listing").getBoundingClientRect().top,
+    ),
+  );
+  assert.ok(
+    await p.evaluate(
+      () =>
+        new Set(
+          [...document.querySelectorAll(".listing")].map(
+            (el) => getComputedStyle(el).backgroundColor,
+          ),
+        ).size === 2,
+    ),
+  );
+  assert.equal(await p.locator(".listing .Unknown").count(), 0);
   await axe("home");
   await p.keyboard.press("Tab");
   assert.ok(
     await p.locator(".skip").evaluate((e) => e === document.activeElement),
   );
+  await click('[data-do="togglemap"]');
+  assert.equal(await p.locator("#map").count(), 0);
+  await click('[data-do="togglemap"]');
+  await go("?when=week&q=KDFC");
+  await p.locator('.school-pin[title*="San Francisco"]').waitFor();
+  assert.ok((await p.locator(".listing .Regional").count()) > 0);
+  await go("?when=now");
   await p.selectOption("[data-key=region]", "Great Lakes");
   await click("#local");
   assert.ok(

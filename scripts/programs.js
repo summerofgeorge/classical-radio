@@ -1,5 +1,6 @@
 // Editorial matches are scoped to the producing service. Generic host credits do not qualify.
 const origins = {
+  kcbx: /^KCBX in Concert$/i,
   khfm: /^Mornings with Tanya Cole$/,
   wclv: /^Classical Music with (Jacqueline Gerber|Mark Satola|John Mills|Bill O.Connell)$|^Dinner Classics with Bill|^Symphony at Seven with John|^WCLV Sunday Morning|^If It Ain.t Baroque|^Innovations with Mark|^Lunchtime with The Cleveland Orchestra|^The Cleveland Orchestra on the Radio/i,
   wosa: /^Classical Music with (Christopher Purdy|Jennifer Hambrick)$|^The American Sound$/i,
@@ -289,6 +290,18 @@ export function program(s, raw) {
       evidence = "https://www.discoverclassical.org/program.php?p=livelocal";
     }
     if (s.id === "wsmr") evidence = s.schedule;
+  }
+  if (s.id === "kcbx" && origin === "Local") {
+    evidence = "https://www.kcbx.org/show/kcbx-in-concert";
+    host = "Craig Russell and Lisa Nauful";
+  }
+  if (s.id === "kusc" && s.shows?.[raw]) {
+    origin = "Regional";
+    provider = "Classical California";
+    evidence = s.shows[raw];
+    confidence = "Published program schedule";
+    description =
+      "KUSC in Los Angeles and KDFC in San Francisco share this Classical California schedule. The guide lists it once.";
   }
   if (s.id === "ksjn" && /MN Orchestra/.test(title)) {
     origin = "Regional";

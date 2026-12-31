@@ -825,7 +825,7 @@ dialog::backdrop {
   min-height: 38px;
 }
 #map {
-  height: clamp(380px, 61vh, 680px);
+  height: clamp(385px, 52vh, 565px);
   background: #e7eae9;
   border: 1px solid #b9bfbb;
 }
@@ -1430,5 +1430,89 @@ dialog::backdrop {
 @media (min-width: 721px) {
   .times b + span {
     margin-left: 0;
+  }
+}
+
+#frontMap .mapBar {
+  margin: 8px 0 16px;
+  gap: 8px 12px;
+}
+#frontMap .mapBar .secondary {
+  padding: 7px 12px;
+  min-height: 38px;
+}
+#frontMap .key {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-left: auto;
+  color: var(--muted);
+}
+.key i {
+  display: inline-block;
+  height: 11px;
+  width: 11px;
+  background: var(--wine);
+}
+.key i + i {
+  margin-left: 7px;
+  background: var(--ink);
+}
+#frontMap .link {
+  font-size: 14px;
+}
+.byline:empty {
+  display: none;
+}
+.listing,
+.directory,
+.slot {
+  padding-inline: clamp(9px, 1.35vw, 18px);
+}
+.listing:nth-of-type(even),
+.directory:nth-of-type(even),
+.slot:nth-child(even),
+.lane:nth-child(even) .col {
+  background: #f1f4f2;
+}
+@media (max-width: 860px) {
+  #frontMap .key {
+    margin-left: 0;
+  }
+  #frontMap .link {
+    margin-left: auto;
+  }
+}
+@media (max-width: 720px) {
+  #map {
+    height: clamp(270px, 39svh, 365px);
+  }
+  #frontMap .mapBar {
+    gap: 3px 6px;
+    margin: 6px 0 10px;
+    justify-content: space-between;
+  }
+  #frontMap .mapBar .secondary {
+    flex: 1 1 auto;
+    font-size: 13px;
+    padding: 6px;
+  }
+  #frontMap .key,
+  #frontMap .link {
+    font-size: 12px;
+    min-height: 32px;
+  }
+  .listing {
+    padding-inline: 10px;
+  }
+}
+@media (max-width: 370px) {
+  #frontMap .mapBar .secondary {
+    font-size: 12px;
+    padding: 4px;
+  }
+  .actions label:has(#local) {
+    max-width: 50%;
+    line-height: 1.2;
   }
 }

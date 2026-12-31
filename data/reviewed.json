@@ -165,5 +165,94 @@
         "Chicago Symphony Orchestra with Lisa Simeone"
       ]
     ]
+  },
+  "kusc": {
+    "checked": "2026-12-31",
+    "rules": [
+      [
+        "12345",
+        "00:00",
+        "04:00",
+        "Classical California All-Night"
+      ],
+      [
+        "12345",
+        "04:00",
+        "09:00",
+        "Classical Music with Jennifer Miller Hammel"
+      ],
+      [
+        "12345",
+        "09:00",
+        "12:00",
+        "Classical Music with Maggie Clennon Reberg"
+      ],
+      [
+        "12345",
+        "12:00",
+        "15:00",
+        "Classical Music with Alan Chapman"
+      ],
+      [
+        "12345",
+        "15:00",
+        "17:00",
+        "Classical Music with Dianne Nicolini"
+      ],
+      [
+        "1245",
+        "17:00",
+        "20:00",
+        "Classical Music with Brian Lauritzen"
+      ],
+      [
+        "3",
+        "17:00",
+        "19:00",
+        "Classical Music with Brian Lauritzen"
+      ],
+      [
+        "12345",
+        "20:00",
+        "00:00",
+        "Evening Music with Lara Downes"
+      ],
+      [
+        "67",
+        "00:00",
+        "07:00",
+        "Classical California All-Night"
+      ],
+      [
+        "7",
+        "07:00",
+        "09:00",
+        "A Joyful Noise with Brian Lauritzen"
+      ],
+      [
+        "7",
+        "11:00",
+        "19:00",
+        "Classical Music with Solomon Reynolds"
+      ],
+      [
+        "7",
+        "19:00",
+        "21:00",
+        "NorCal Sunday Night"
+      ],
+      [
+        "7",
+        "21:00",
+        "22:00",
+        "California Sings"
+      ],
+      [
+        "7",
+        "22:00",
+        "00:00",
+        "Classical California All-Night"
+      ]
+    ]
   }
 }

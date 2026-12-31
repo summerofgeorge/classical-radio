@@ -215,3 +215,19 @@ test("production registry and public data agree", () => {
     assert.ok(b > a && j.programs[i].title);
   }
 });
+
+test("KUSC and KDFC share one regional schedule with two service cities", () => {
+  const j = JSON.parse(fs.readFileSync("dist/radio.json"));
+  const feed = j.stations.find((s) => s.id === "kusc");
+  assert.equal(feed.extraCity.code, "KDFC");
+  assert.equal(distance(feed, feed.extraCity), 0);
+  assert.ok(distance(feed, { lat: 34.06, lng: -118.24 }) < 1);
+  assert.ok(!j.stations.some((s) => s.id === "kdfc"));
+  const ca = j.programs.filter((p) => p.station === "kusc");
+  assert.ok(
+    ca.length > 1 &&
+      ca.every(
+        (p) => p.origin === "Regional" && p.evidence.includes("/shows/"),
+      ),
+  );
+});

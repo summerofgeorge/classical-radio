@@ -1,10 +1,16 @@
 import {selectMapLabels} from './map-labels.js';
 
-export async function addPoliticalBasemap(map){
+let geographyRequest;
+async function readGeography(){
   const response=await fetch('./political-geography.json');
   if(!response.ok)throw Error('Political map unavailable');
   const geography=await response.json();
   if(geography.type!=='Topology'||!window.topojson?.feature||!Array.isArray(geography.labels))throw Error('Invalid political map');
+  return geography;
+}
+export async function addPoliticalBasemap(map){
+  const geography=await (geographyRequest ??= readGeography().catch(err=>{geographyRequest=null;throw err;}));
+  if(!map.getContainer().isConnected)return;
   const shapes=map.createPane('political-shapes');shapes.style.zIndex=200;
   shapes.style.pointerEvents='none';shapes.setAttribute('aria-hidden','true');
   const labelsPane=map.createPane('political-labels');labelsPane.style.zIndex=450;

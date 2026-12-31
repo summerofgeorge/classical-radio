@@ -76,12 +76,12 @@ const labels = {
   zone: "Time zone",
 };
 const originLabels = {
-  Local: "Local",
+  Local: "Station-produced",
   Regional: "Regional",
   National: "National",
   International: "International",
   Mixed: "Mixed",
-  Unknown: "Origin unclear",
+  Unknown: "Unverified",
 };
 const zones = {
   "America/New_York": "Eastern",
@@ -161,8 +161,21 @@ const status = (s) =>
           ? "Partial"
           : "Checked";
 const current = (s) => rows.find((e) => e.s === s && on(e));
-const stationName = (s) => s.code + " · " + s.city + ", " + s.state;
-const locationLabel = (s) => s.city + ", " + s.state;
+const cities = (s) => (s.extraCity ? [s, s.extraCity] : [s]);
+const stationName = (s) =>
+  cities(s)
+    .map((c) => c.code + " · " + c.city)
+    .join(" / ") +
+  ", " +
+  s.state;
+const cityLookup = (id) =>
+  lookup[id] || stations.find((s) => s.extraCity?.id === id)?.extraCity;
+const locationLabel = (s) =>
+  cities(s)
+    .map((c) => c.city)
+    .join(" & ") +
+  ", " +
+  s.state;
 const pathFor = (route) => new URL(routes[route], location.href).pathname;
 function stateFromURL() {
   view =
@@ -269,7 +282,9 @@ const listen = (s) =>
       )
     : ext(s.url, "Station player", `data-site="${s.id}" class="listen web"`);
 const tag = (p) =>
-  `<span class="tag ${p.origin}">${p.confidence.startsWith("Likely") ? "Likely " : ""}${originLabels[p.origin]}</span>`;
+  p.origin === "Unknown"
+    ? ""
+    : `<span class="tag ${p.origin}">${p.confidence.startsWith("Likely") ? "Likely " : ""}${originLabels[p.origin]}</span>`;
 function select(key, values, placeholder, chosen = f[key]) {
   const choices = Array.isArray(values)
     ? values.map((x) => [x, x])
@@ -278,12 +293,11 @@ function select(key, values, placeholder, chosen = f[key]) {
 }
 const stationOptions = (city) =>
   Object.fromEntries(
-    stations
-      .slice()
+    (city ? stations.flatMap(cities) : stations.slice())
       .sort((a, b) =>
         (city ? a.city : a.code).localeCompare(city ? b.city : b.code),
       )
-      .map((s) => [s.id, city ? locationLabel(s) : stationName(s)]),
+      .map((s) => [s.id, city ? s.city + ", " + s.state : stationName(s)]),
   );
 const timezone = () =>
   select("zone", {
@@ -318,8 +332,8 @@ function controls() {
  ${select("station", stationOptions(false), "All stations")}${select("origin", originLabels, "All origins")}${select("host", unique(programs.map((p) => p.host)), "All hosts")}${select("network", unique(programs.map((p) => p.provider)), "All providers")}
  ${select("format", ["Live host", "Recorded", "Continuous", "Unspecified"], "All formats")}${select("country", { US: "United States" }, "All countries")}${select("state", unique(stations.map((s) => s.state)), "All states")}
  ${select("near", { ...stationOptions(true), ...(position ? { device: "My location" } : {}) }, "Any city")}${select("radius", Object.fromEntries([50, 100, 200, 500, 1000].map((n) => [n, n + " miles"])))}
- ${button("locate", icon("map") + "Use my location", "link")}<p class="muted">Distance is measured from city centers. Your location stays in this tab.</p></div>
- <div class="actions"><label class="check"><input id="local" type="checkbox" ${f.origin === "Local" ? "checked" : ""}>Local only</label><label class="check"><input type="checkbox" id="favonly" ${f.favorites || view === "mine" ? "checked" : ""} ${view === "mine" ? "disabled" : ""}>Favorites only</label>
+ ${button("locate", icon("map") + "Use my location", "link")}<p class="muted">Choose a city or share your location for this tab. Distance is measured to station cities.</p></div>
+ <div class="actions"><label class="check"><input id="local" type="checkbox" ${f.origin === "Local" ? "checked" : ""}>Produced by the station</label><label class="check"><input type="checkbox" id="favonly" ${f.favorites || view === "mine" ? "checked" : ""} ${view === "mine" ? "disabled" : ""}>Favorites only</label>
  ${view === "list" || view === "mine" ? `<label class="check"><input type="checkbox" id="group" ${f.group === "yes" ? "checked" : ""}>Group shared shows</label>` : ""}${button("reset", "Reset", "link")}${button("share", icon("share") + "Share view", "link share")}</div>
  <div id="chips"></div></section>`;
 }
@@ -340,7 +354,7 @@ function chips() {
           " · " +
           esc(
             key === "near"
-              ? (lookup[f.near]?.city || "My location") +
+              ? (cityLookup(f.near)?.city || "My location") +
                   " + " +
                   f.radius +
                   " mi"
@@ -357,7 +371,7 @@ function chips() {
 }
 function filters() {
   const b = bounds(f, now),
-    near = f.near === "device" ? position : lookup[f.near];
+    near = f.near === "device" ? position : cityLookup(f.near);
   const selected = rows.filter((e) =>
     match(e, view === "mine" ? { ...f, favorites: "1" } : f, favs, near),
   );
@@ -427,9 +441,11 @@ function views() {
 }
 const empty = () =>
   `<section class="empty"><h2>${view === "mine" && !favs.size ? "Your listening list is empty." : "No matching programs here."}</h2><p>${view === "mine" && !favs.size ? "Use a heart to save a station. Open a program to save the series or its host." : "Try a broader search or a different time. We show published classical slots only. Some stations have partial schedules."}</p>${button("reset", "Browse all programs", "secondary")}</section>`;
+let hideMap = false;
 function results() {
   map?.remove();
   map = null;
+  $("#frontMap")?.replaceChildren();
   chips();
   const holder = $("#results");
   let result;
@@ -462,19 +478,20 @@ function results() {
         : f.when === "custom"
           ? "Scheduled at " + fmt(b[0], "clock") + " on " + dayLabel(b[0]) + "."
           : f.when === "now"
-            ? "Local productions first."
+            ? "Station-produced shows first."
             : "In order of airtime.";
   if (b[0] < now - 2 * minute && f.when === "custom")
     note +=
       " Past listings are limited to retained schedules, not a broadcast archive.";
   if (!hits.length) {
+    if ($("#frontMap")) showMap([], near);
     holder.innerHTML = '<p class="note">' + esc(note) + "</p>" + empty();
     return;
   }
   holder.innerHTML = `<p class="note">${esc(note)} Scheduled times may change. <span class="tip">${view === "map" ? "Markers show service cities, not FM range." : "Open a program for sources and station links."}</span></p><div id="content"></div>`;
-  if (view === "map") showMap(hits, near);
-  else if (view === "grid") showGrid(result);
-  else $("#content").innerHTML = listHTML(hits, near);
+  if ($("#frontMap")) showMap(hits, near);
+  if (view === "grid") showGrid(result);
+  else if (view !== "map") $("#content").innerHTML = listHTML(hits, near);
 }
 
 function script(src) {
@@ -489,8 +506,26 @@ function script(src) {
 let libraries;
 async function showMap(hits, near) {
   const points = [...new Set(hits.map((e) => e.s))];
-  $("#content").innerHTML =
-    `<div class="mapBar">${button("focus", "Continental US", "secondary", 'data-id="us"')}${button("focus", "Great Lakes", "secondary", 'data-id="lakes"')}${button("focus", "Fit results", "secondary", 'data-id="fit"')}<span>Red · Local &nbsp; Black · Other &nbsp; ♥ Favorite</span></div><div id="map" aria-label="Station locations"></div><h2>Stations on this map</h2><div class="mapList">${points.map((s) => button("pin", esc(stationName(s)), "under", `data-id="${s.id}"`)).join("")}</div>`;
+  const places = points.flatMap(cities);
+  const panel = $("#frontMap");
+  if (view === "list" && hideMap) {
+    panel.innerHTML = button(
+      "togglemap",
+      icon("map") + "Show station map",
+      "link",
+      'aria-expanded="false"',
+    );
+    return;
+  }
+  panel.innerHTML = `<div id="map" aria-label="Station service cities"></div>
+  <div class="mapBar">${button("focus", "Mainland", "secondary", 'data-id="us"')}${button("focus", "Great Lakes", "secondary", 'data-id="lakes"')}${button("focus", "Hawaiʻi", "secondary", 'data-id="hawaii"')}${button("focus", "Fit results", "secondary", 'data-id="fit"')}
+  <div class="key"><i></i> Station-produced <i></i> Other shows</div>
+  ${view === "list" ? button("togglemap", "Hide map", "link", 'aria-expanded="true"') : ""}</div>`;
+  if (view === "map" && hits.length)
+    $("#content").innerHTML =
+      `<h2>Stations on this map</h2><div class="mapList">${points.map((s) => button("pin", esc(stationName(s)), "under", `data-id="${s.id}"`)).join("")}</div>`;
+  if (!places.length)
+    panel.querySelector(".key").textContent = "No stations match these filters";
   const pane = $("#map");
   try {
     libraries ??= script("./vendor/leaflet/leaflet.js").then(() =>
@@ -511,7 +546,7 @@ async function showMap(hits, near) {
     }));
 
     const layer = L.markerClusterGroup({
-      maxClusterRadius: 35,
+      maxClusterRadius: 48,
       showCoverageOnHover: false,
       iconCreateFunction: (c) =>
         L.divIcon({
@@ -521,29 +556,47 @@ async function showMap(hits, near) {
         }),
     });
     const markers = {};
-    for (const s of points) {
-      const at = hits.find((e) => e.s === s),
-        live = current(s),
-        local = at.p.origin === "Local";
-      const marker = (markers[s.id] = L.marker([s.lat, s.lng], {
-        title: stationName(s),
-        alt: s.code,
-        icon: L.divIcon({
-          html: `<span>${favs.has(s.id) ? "♥" : esc(s.code)}</span>`,
-          className: "school-pin " + (local ? "local" : ""),
-          iconSize: [42, 35],
-        }),
-      }));
-      marker.bindPopup(
-        () =>
-          `<div class="popup"><b>${station(s)} · ${esc(locationLabel(s))}</b><div>${dayLabel(at.a)} · ${time(at.a)} – ${time(at.b)}</div>${eventButton(at)} ${tag(at.p)}<p>Now · ${esc(live?.p.title || "No listed classical program")}</p>${listen(s)} ${favorite(s.id, s.code)}</div>`,
-      );
-      layer.addLayer(marker);
-    }
+    for (const s of points)
+      for (const city of cities(s)) {
+        const at = hits.find((e) => e.s === s),
+          live = current(s),
+          local = at.p.origin === "Local";
+        const marker = (markers[city.id] = L.marker([city.lat, city.lng], {
+          title:
+            city.code +
+            " · " +
+            city.city +
+            ", " +
+            city.state +
+            (local ? " · Station-produced" : ""),
+          alt: city.code,
+          icon: L.divIcon({
+            html: `<span>${favs.has(s.id) ? "♥" : esc(city.code)}</span>`,
+            className: "school-pin " + (local ? "local" : ""),
+            iconSize: [42, 35],
+          }),
+        }));
+        marker.bindPopup(
+          () =>
+            `<div class="popup"><b>${station(s)} · ${esc(locationLabel(s))}</b><div>${dayLabel(at.a)} · ${time(at.a)} – ${time(at.b)}</div>${eventButton(at)} ${tag(at.p)}<p>Now · ${esc(live?.p.title || "No listed classical program")}</p>${listen(s)} ${favorite(s.id, s.code)}</div>`,
+        );
+        layer.addLayer(marker);
+      }
+    m.radioFavorite = (id) => {
+      if (!lookup[id]) return;
+      for (const c of cities(lookup[id])) {
+        const marker = markers[c.id];
+        if (!marker) continue;
+        const icon = marker.options.icon;
+        icon.options.html =
+          "<span>" + (favs.has(id) ? "♥" : esc(c.code)) + "</span>";
+        marker.setIcon(icon);
+      }
+    };
     m.addLayer(layer);
     m.radioFocus = (k) =>
       m.fitBounds(
-        k === "us"
+        k === "us" || (k === "fit" && !places.length)
           ? [
               [24, -125],
               [50, -66],
@@ -553,7 +606,12 @@ async function showMap(hits, near) {
                 [38, -94],
                 [49, -74],
               ]
-            : points.map((s) => [s.lat, s.lng]),
+            : k === "hawaii"
+              ? [
+                  [18.8, -160.3],
+                  [22.3, -154.7],
+                ]
+              : places.map((s) => [s.lat, s.lng]),
         {
           paddingTopLeft: [57, 39],
           paddingBottomRight: [34, 39],
@@ -567,7 +625,8 @@ async function showMap(hits, near) {
       layer.zoomToShowLayer(marker, () => marker.openPopup());
     };
     m.radioFocus(
-      f.region || f.state || f.station || near || f.q || f.favorites
+      places.length &&
+        (f.region || f.state || f.station || near || f.q || f.favorites)
         ? "fit"
         : "us",
     );
@@ -604,9 +663,9 @@ function showGrid({ selected, hits, b }) {
              w = x(Math.min(e.b, end)) - left;
            return button(
              "event",
-             `<b>${esc(e.p.title)}</b><span>${originLabels[e.p.origin]} · ${time(e.a)}</span>`,
+             `<b>${esc(e.p.title)}</b><span>${e.p.origin === "Unknown" ? esc(e.p.tags[0]) : originLabels[e.p.origin]} · ${time(e.a)}</span>`,
              "block " + e.p.origin,
-             `data-id="${e.id}" style="left:${left}px;width:${w}px" title="${esc(e.p.title)} · ${time(e.a)} – ${time(e.b)} · ${originLabels[e.p.origin]}"`,
+             `data-id="${e.id}" style="left:${left}px;width:${w}px" title="${esc(e.p.title)} · ${time(e.a)} – ${time(e.b)} · ${e.p.origin === "Unknown" ? esc(e.p.tags[0]) : originLabels[e.p.origin]}"`,
            );
          })
          .join("")}</div></div>`,
@@ -679,7 +738,7 @@ function eventDetail(e) {
  <p>${esc(e.kind)} schedule · ${on(e) ? "Scheduled now, unconfirmed" : e.b <= now ? "Past scheduled slot" : "Upcoming"} · ${esc(p.tags.join(", "))}</p>
  <div class="line">${tag(p)} ${esc(p.provider)} ${p.format !== "Unspecified" ? esc(p.format) : ""}</div>
  <p>${esc(p.description)}</p>
- <p>${esc(p.confidence)} · ${p.confidence === "Unknown" ? "Production origin is unverified." : ext(p.evidence, "Source")} ${flags(s)}</p>
+ <p>${p.confidence === "Unknown" ? "Production source not yet verified." : esc(p.confidence) + " · " + ext(p.evidence, "Source")} ${flags(s)}</p>
  <div class="line">${on(e) ? listen(s) : e.a > now ? button("ics", "Add to calendar", "secondary", `data-id="${e.id}"`) : ""} ${favorite(p.key, p.title, " Save show")} ${favorite(s.id, s.code, " Save station")}</div>
  ${links(s)}<p>Schedule checked ${s.verified?.slice(0, 10)}. The station controls changes and substitutions.</p>
  ${more.length ? "<h3>Other scheduled airings</h3>" + agenda(more.slice(0, 25)) : ""}`,
@@ -693,7 +752,16 @@ function hostDetail(name) {
 }
 function directory() {
   let shown = stations.filter((s) =>
-    [s.city, s.code, s.name, s.name.replaceAll("ʻ",""), s.state, s.region, status(s)]
+    [
+      s.city,
+      s.code,
+      s.name,
+      stationName(s),
+      s.name.replaceAll("ʻ", ""),
+      s.state,
+      s.region,
+      status(s),
+    ]
       .join(" ")
       .toLowerCase()
       .includes(dirQuery.toLowerCase()),
@@ -766,6 +834,9 @@ function render() {
   let saved = `<div class="saved"><div class="line">${button("export", "Export favorites", "link")}<label class="link import">Import favorites<input id="import" type="file" accept="application/json"></label></div>${[...favs].map((id) => button("saved", esc(lookup[id]?.code || programs.find((p) => p.key === id)?.title || id), "chip", `data-id="${esc(id)}"`)).join("")}</div>`;
   main.innerHTML =
     heading(title) +
+    (["list", "map"].includes(view)
+      ? '<section id="frontMap" aria-label="Station map"></section>'
+      : "") +
     (view === "mine" ? saved : "") +
     (now - latest > day * 2
       ? '<p class="warning">Refresh overdue. Check official schedules before tuning in.</p>'
@@ -895,9 +966,10 @@ function favoriteChange(id) {
     });
   }
   save("saved", [...favs]);
+  map?.radioFavorite?.(id);
   for (let el of all("[data-do=fav]"))
     if (el.dataset.id === id) el.setAttribute("aria-pressed", favs.has(id));
-  if (!dialog.open && (view === "mine" || f.favorites || view === "map")) {
+  if (!dialog.open && (view === "mine" || f.favorites)) {
     if (view === "mine") render();
     else results();
   }
@@ -908,7 +980,7 @@ dialog.addEventListener("close", () => {
   if (dialog.dataset.changed) {
     delete dialog.dataset.changed;
     if (view === "mine") render();
-    else if ($("#results") && (f.favorites || view === "map")) results();
+    else if ($("#results") && f.favorites) results();
   }
 });
 document.addEventListener("click", async (ev) => {
@@ -1015,6 +1087,11 @@ document.addEventListener("click", async (ev) => {
       all(".listing .title")[n]?.focus({ preventScroll: true });
       break;
     }
+    case "togglemap":
+      hideMap = !hideMap;
+      results();
+      $("[data-do=togglemap]")?.focus({ preventScroll: true });
+      break;
     case "focus":
       map?.radioFocus?.(id);
       break;
@@ -1198,7 +1275,9 @@ async function init() {
         s.state,
         s.city,
         s.region,
-        s.frequency, s.name.replaceAll("ʻ",""),
+        s.frequency,
+        stationName(s),
+        s.name.replaceAll("ʻ", ""),
         ...p.tags,
       ]
         .join(" ")
@@ -1217,7 +1296,9 @@ async function init() {
     if (active) player();
     if (
       dialog.open ||
-      document.activeElement?.matches("input,select,button,a") ||
+      document.activeElement?.matches(
+        "input,select,#results button,#results a,#frontMap :focus",
+      ) ||
       $("details[open]")
     )
       return;
@@ -1238,4 +1319,3 @@ init().catch((err) => {
   main.innerHTML =
     '<h1>Schedules could not load</h1><p>Please reload the guide in a moment. <a href="./radio.json">Check the data file</a>.</p>';
 });
-

@@ -50,7 +50,8 @@ export const distance = (a, b) => {
     Math.cos(a.lat * r) *
       Math.cos(b.lat * r) *
       Math.sin(((a.lng - b.lng) * r) / 2) ** 2;
-  return 7918 * Math.asin(Math.min(1, Math.sqrt(h)));
+  const miles = 7918 * Math.asin(Math.min(1, Math.sqrt(h)));
+  return a.extraCity ? Math.min(miles, distance(a.extraCity, b)) : miles;
 };
 export function match(e, f, favs, near) {
   const { s, p } = e;
