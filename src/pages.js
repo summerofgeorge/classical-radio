@@ -9,6 +9,28 @@ export function article({
   unique,
   fmt,
 }) {
+  if (view === "support") {
+    const referral =
+      "?utm_source=classicalradio&amp;utm_medium=referral&amp;utm_campaign=community_support";
+    return `<article class="reading supportPage">
+      <p class="eyebrow">Support Classical Radio Watch</p>
+      <h1>Found a station you love?<br><em>Pass it along.</em></h1>
+      <p class="lead">One of my favorite things about traveling is turning on the local classical station. I built this guide so I could do that from my desk in Cleveland, too.</p>
+      <p>If a host just introduced you to a piece you can’t stop thinking about, send a friend the <a data-nav href="./">radio guide</a>. You can use <strong>Share view</strong> to point them straight to a station or show.</p>
+      <section class="supportIntro">
+        <p class="eyebrow">A favor you can do for me</p>
+        <h2>Know a team that spends a lot of time in Excel?</h2>
+        <p>I’m George Mount, the person behind the guide. I run Stringfest Analytics, where I teach teams how to clean up messy spreadsheets with Power Query, check Copilot’s work and use Python right in Excel.</p>
+        <p>Classical Radio Watch is free. If someone comes to mind who’d enjoy a hands-on workshop, I’d appreciate an introduction.</p>
+        <div class="line"><a class="trainingLink" href="https://stringfestanalytics.com/${referral}">Explore Stringfest Analytics</a><a href="https://stringfestanalytics.com/contact/${referral}">Ask about team training →</a></div>
+      </section>
+      <h2>A note you can share</h2>
+      <blockquote id="introNote">I came across George Mount through Classical Radio Watch, his free guide to classical stations across the U.S. He also teaches Excel, Power Query, Copilot and Python in Excel. Thought his workshops might be useful for your team. https://stringfestanalytics.com/</blockquote>
+      <button type="button" class="secondary" data-do="copyNote">Copy introduction</button>
+      <p>Thanks for listening,<br><em>George</em></p>
+      <a data-nav href="./">← Back to the radio guide</a>
+    </article>`;
+  }
   const count = stations.length,
     percent = (n) => Math.round((100 * n) / count) + "%",
     contact =
@@ -28,8 +50,13 @@ export function article({
   const stats = [
     [count, "US services"],
     [
-      unique(stations.filter((s) => !s.territory).map((s) => s.state)).length,
+      unique(
+        stations
+          .filter((s) => !s.territory && s.state !== "DC")
+          .map((s) => s.state),
+      ).length,
       "states · " +
+        (stations.some((s) => s.state === "DC") ? "DC · " : "") +
         unique(stations.filter((s) => s.territory).map((s) => s.state)).length +
         " territories",
     ],
@@ -43,8 +70,9 @@ export function article({
   const about = `<p class="eyebrow">About the guide</p><h1>Why I built Classical Radio Watch</h1>
 <p class="lead">I’m George Mount of <a href="https://stringfestanalytics.com/">Stringfest Analytics</a>. Here in Cleveland, I often have WCLV on while I work. When a national program starts, I get curious. What’s the local host playing in Buffalo or Dayton?</p>
 <p>I wanted to find out without opening a dozen station schedules. Some days I’m looking for a familiar voice. Other days it’s an orchestra I’ve never heard, a conversation with a musician or a Sunday morning of sacred music.</p>
-<p>That curiosity and a fondness for organizing scattered information led me to build this guide. Try <a data-nav href="./">Listen</a>, choose Great Lakes and check Produced by the station. You can also find concerts on my companion sites, <a href="https://classicalwatch.stringfestanalytics.com/">Classical Watch</a> and <a href="https://jazzwatch.stringfestanalytics.com/">Jazz Watch</a>.</p>
+<p>That curiosity and a fondness for organizing scattered information led me to build this guide. Try <a data-nav href="./">Listen</a>, choose Midwest and East North Central, then check Produced by the station. You can also find concerts on my companion sites, <a href="https://classicalwatch.stringfestanalytics.com/">Classical Watch</a> and <a href="https://jazzwatch.stringfestanalytics.com/">Jazz Watch</a>.</p>
 <h2>Help improve the listings</h2><p>${contact} to suggest a station or report an error. Please include the station, program, date, local time and a link. Here’s <a data-nav href="./methodology.html">how I choose and check listings</a>.</p>
+<p>Enjoying Classical Radio Watch? Here are <a data-nav href="./support.html">two ways to support the guide</a>.</p>
 <p>This is an independent project. Stations and producers own their names, recordings and programming. They operate the streams and welcome your support. Map data comes from <a href="https://www.naturalearthdata.com/">Natural Earth</a>, displayed with Leaflet, MarkerCluster and TopoJSON.</p>
 <h2 id="privacy">Privacy and preferences</h2><p>The guide uses your browser’s time zone automatically. You can change it using the clock above the listings. Your favorites, filters and any time zone you select are saved in this browser. Clearing site data removes them. Location is requested only if you choose it, stays in memory and is omitted from shared links. A shared link can include your search terms and chosen city. Favorites are never included.</p>
 <p>The hosting provider and stations you connect to receive routine connection data, including your IP address. Listening sends your browser directly to a broadcaster. No audio is stored or rebroadcast here.</p>
@@ -64,6 +92,7 @@ ${configured ? `<p>With your permission, Google Analytics uses cookies to measur
 <p>Open a listing to see how the label was assigned. Matching a known series title is an inference. A “likely” attribution is less certain. Shared shows are grouped only for the same recognized series, provider, credited host and start and end times. Different episodes may still air. Turn off grouping to compare every station separately.</p>
 <h2>Time, distance and listening</h2>
 <p>Each recurring slot uses the broadcaster’s time zone. The guide converts dates, including overnight shows and daylight saving changes, to the time zone above the listings. “Starting soon” means the next 30 minutes. “This week” covers today and six more days. Past slots are temporary, and downloaded calendar files don’t update.</p>
+<p>The location filters follow the <a href="https://www.census.gov/programs-surveys/geography/about/glossary.html">U.S. Census Bureau’s four regions and nine divisions</a>. For New York City, choose Northeast and Middle Atlantic or search for NYC. Alaska and Hawaiʻi are in the Pacific division of the West. To find Guam and Puerto Rico, leave the region and division open and choose a territory directly.</p>
 <p>Map pins mark service cities. Select a numbered circle to see the stations inside. Hearts mark stations you’ve saved. KUSC and KDFC share <a href="https://www.classicalcalifornia.org/articles/classical-californias-kdfc-is-the-1-music-station-in-san-francisco-in">one Classical California schedule</a> across Los Angeles and San Francisco. Distance is straight-line mileage, independent of FM reception or streaming rights. Playback connects to a station’s server only when you ask. Try the station player if the stream needs a supported browser or limits access in your area.</p>
 <h2>How fresh is the guide?</h2>
 <p>Automated checks are scheduled twice daily. A failed check retains the last usable schedule. Automated sources age out of the checked count after three days, and manually reviewed schedules after 45 days. Checked means a current, validated source with at least one listing, including partial schedules. It does not certify complete coverage.</p>

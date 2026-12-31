@@ -8,6 +8,8 @@ Use Node 24. Run `npm ci --ignore-scripts`, `npm run build`, `npm test` and `npm
 
 ## Maintaining the guide
 
+Use the state or territory abbreviation in the registry. The build derives regions and divisions from src/geography.js. Keep the market list in scripts/maintenance.js independent of the registry. Check coverage.missingMarkets, coverage.partialMarkets and coverage.missingStates in the public maintenance report. See [coverage notes](docs/coverage.md) for station-specific limits. Check all services in data/reviewed.json on a monthly rotation.
+
 For the Alaska and territory additions, check [coverage notes](docs/coverage.md) for station-specific exceptions. Review KLEF and WIPR monthly. The CoastAlaska collector reads half-hour grids with Sunday in the first program column. Use the territory flag so the coverage totals distinguish territories from states.
 
 - Start with data/stations.json. One independently programmed service gets one stable ID. Supply service city coordinates, IANA zone, schedule, official website, stream source, evidence and adapter. Validate the selected channel against the station's own player and schedule. For Cadence, use the channelId in that schedule's public iframe. For Composer, use the station identifier from its weekly widget. Never count translators twice.

@@ -1,3 +1,4 @@
+import { regions, parentRegion, normalizeLocation } from "./geography.js";
 import {
   bounds,
   match,
@@ -61,7 +62,8 @@ const periods = {
 };
 const labels = {
   q: "Search",
-  region: "Region",
+  region: "Census region",
+  division: "Census division",
   station: "Station",
   origin: "Production",
   genre: "Program type",
@@ -96,17 +98,9 @@ const zones = {
 };
 const destinations = {
   us: {
-    name: "Mainland",
     bounds: [
       [24, -125],
       [50, -66],
-    ],
-  },
-  lakes: {
-    name: "Great Lakes",
-    bounds: [
-      [38, -94],
-      [49, -74],
     ],
   },
   alaska: {
@@ -205,6 +199,13 @@ const areas = {
 const areaSearch = (s) =>
   [
     areas[s.state],
+    s.division,
+    ...(s.aliases || []),
+    s.id === "ksjn" ? "Minneapolis Twin Cities" : "",
+    s.city === "New York City" ? "NYC Manhattan" : "",
+    ["IL", "IN", "MI", "MN", "NY", "OH", "PA", "WI"].includes(s.state)
+      ? "Great Lakes"
+      : "",
     s.state === "HI" ? "Hawaii" : "",
     s.territory ? "US territories" : "",
     s.id === "kprg" ? "Northern Mariana Islands CNMI" : "",
@@ -231,6 +232,7 @@ const routes = {
   mine: "./my-radio.html",
   method: "./methodology.html",
   about: "./about.html",
+  support: "./support.html",
 };
 let now = Date.now(),
   stations,
@@ -320,6 +322,7 @@ function stateFromURL() {
       value.length < 180
     )
       f[key] = value;
+  normalizeLocation(f);
   if (!Object.hasOwn(periods, f.when)) f.when = "now";
 
   if (f.near === "device" && !position) delete f.near;
@@ -471,6 +474,26 @@ const timezone = () =>
 function heading(h) {
   return `<section class="intro"><div><p class="eyebrow" id="date">${fmt(now, "long")}</p><h1>${h}</h1></div><div class="clock"><strong id="clock">${fmt(now, "clock")}</strong>${timezone()}</div></section>`;
 }
+function geographyControls() {
+  const divisions = f.region
+    ? Object.keys(regions[f.region])
+    : [...parentRegion.keys()];
+  const choices = stations.filter(
+    (s) =>
+      (!f.region || s.region === f.region) &&
+      (!f.division || s.division === f.division),
+  );
+  const states = Object.fromEntries(
+    unique(choices.map((s) => s.state))
+      .map((code) => [code, areas[code] || code])
+      .sort((a, b) => a[1].localeCompare(b[1])),
+  );
+  return `<div class="geoBar" role="group" aria-label="Browse by location">
+  ${select("region", Object.keys(regions), "All regions")}
+  ${select("division", divisions, "All divisions")}
+  ${select("state", states, f.region ? "All states" : "All states & territories")}
+  </div>`;
+}
 function controls() {
   return `<section aria-label="Find programs" class="controls ${expanded ? "expanded" : ""}"><div class="compact">${button("backnow", "On now", "secondary", `aria-pressed="${f.when === "now"}"`)}${button("expand", icon("filter") + (expanded ? "Hide options" : (f.when === "now" ? "Time & filters" : periods[f.when]) + " ▾"), "secondary", `aria-expanded="${expanded}"`)}</div><div class="periods">${Object.entries(
     periods,
@@ -480,19 +503,11 @@ function controls() {
     )
     .join("")}</div>
  ${f.when === "custom" ? `<div class="line custom"><label>Local date and time<input id="custom" type="datetime-local" value="${esc(f.at)}"></label>${button("backnow", "Back to now", "link")}<label class="check"><input type="checkbox" id="late" ${f.fold === "later" ? "checked" : ""}>Use second occurrence if clocks repeat</label></div>` : ""}
- <div class="fields"><label class="search">Find a program<span>${icon("search")}<input type="search" id="q" placeholder="Station, host, program or city" value="${esc(f.q)}"></span></label>${select("region", unique(stations.map((s) => s.region)), "All regions")}${select("genre", ["General", "Orchestras", "Concerts", "Opera", "Chamber", "Early & Baroque", "Sacred", "Contemporary", "Interviews & commentary"], "All programs")}
+ <div class="fields"><label class="search">Find a program<span>${icon("search")}<input type="search" id="q" placeholder="Station, host, program or city" value="${esc(f.q)}"></span></label>${select("genre", ["General", "Orchestras", "Concerts", "Opera", "Chamber", "Early & Baroque", "Sacred", "Contemporary", "Interviews & commentary"], "All programs")}
  ${button("more", icon("filter") + (more ? "Fewer filters" : "More filters"), "secondary", `aria-expanded="${more}" aria-controls="extra"`)}</div>
  <div class="extra" id="extra" ${more ? "" : "hidden"}>
  ${select("station", stationOptions(false), "All stations")}${select("origin", originLabels, "All origins")}${select("host", unique(programs.map((p) => p.host)), "All hosts")}${select("network", unique(programs.map((p) => p.provider)), "All providers")}
- ${select("format", ["Live host", "Recorded", "Continuous", "Unspecified"], "All formats")}${select("country", { US: "United States" }, "All countries")}${select(
-   "state",
-   Object.fromEntries(
-     unique(stations.map((s) => s.state))
-       .map((code) => [code, areas[code] || code])
-       .sort((a, b) => a[1].localeCompare(b[1])),
-   ),
-   "All states & territories",
- )}
+ ${select("format", ["Live host", "Recorded", "Continuous", "Unspecified"], "All formats")}${select("country", { US: "United States" }, "All countries")}
  ${select("near", { ...stationOptions(true), ...(position ? { device: "My location" } : {}) }, "Any city")}${select("radius", Object.fromEntries([50, 100, 200, 500, 1000].map((n) => [n, n + " miles"])))}
  ${button("locate", icon("map") + "Use my location", "link")}<p class="muted">Choose a city or share your location for this tab. Distance is measured to station cities.</p></div>
  <div class="actions"><label class="check"><input id="local" type="checkbox" ${f.origin === "Local" ? "checked" : ""}>Produced by the station</label><label class="check"><input type="checkbox" id="favonly" ${f.favorites || view === "mine" ? "checked" : ""} ${view === "mine" ? "disabled" : ""}>Favorites only</label>
@@ -757,13 +772,7 @@ async function showMap(hits, near, selected) {
     return;
   }
   panel.innerHTML = `<div id="map" aria-label="Station service cities"></div>
-  <div class="mapBar"><div class="mapDestinations">${Object.entries(
-    destinations,
-  )
-    .map(([k, d]) => button("focus", d.name, "secondary", `data-id="${k}"`))
-    .join(
-      "",
-    )}${button("focus", "Fit results", "secondary", 'data-id="fit"')}</div>
+  <div class="mapBar">${button("focus", "Fit results", "secondary", 'data-id="fit"')}
   <div class="key">Numbers group nearby stations</div>
   ${view === "list" ? button("togglemap", "Hide map", "link", 'aria-expanded="true"') : ""}</div><div class="mapSchedule" role="status" hidden></div>`;
   if (view === "map" && hits.length)
@@ -785,7 +794,7 @@ async function showMap(hits, near, selected) {
       fadeAnimation: false,
       zoomAnimation: false,
       zoomSnap: 0.25,
-      maxZoom: 9,
+      maxZoom: 12,
       minZoom: 0,
       scrollWheelZoom: false,
     }));
@@ -893,7 +902,7 @@ async function showMap(hits, near, selected) {
       m.fitBounds(fit, {
         paddingTopLeft: [compact ? 29 : 52, 35],
         paddingBottomRight: [compact ? 29 : 34, 35],
-        maxZoom: dest?.zoom || 7,
+        maxZoom: dest?.zoom || (places.length > 1 ? 11 : 7),
         animate: false,
       });
     };
@@ -1036,20 +1045,22 @@ function hostDetail(name) {
 }
 function directory() {
   let shown = stations.filter((s) =>
-    [
-      s.city,
-      s.code,
-      s.name,
-      stationName(s),
-      s.name.replaceAll("ʻ", ""),
-      s.state,
-      areaSearch(s),
-      s.region,
-      status(s),
-    ]
-      .join(" ")
-      .toLowerCase()
-      .includes(dirQuery.toLowerCase()),
+    dirQuery.trim().toLowerCase() === "nyc"
+      ? s.city === "New York City"
+      : [
+          s.city,
+          s.code,
+          s.name,
+          stationName(s),
+          s.name.replaceAll("ʻ", ""),
+          s.state,
+          areaSearch(s),
+          s.region,
+          status(s),
+        ]
+          .join(" ")
+          .toLowerCase()
+          .includes(dirQuery.toLowerCase()),
   );
   $("#directory").innerHTML =
     `<p role="status">${shown.length} services · Dates in UTC. Audio headers are not playback tests.</p>` +
@@ -1073,6 +1084,7 @@ function render() {
     directory: "Station directory",
     method: "Coverage & methodology",
     about: "About Classical Radio Watch",
+    support: "Support the guide",
   }[view];
   document.title = title + " · Classical Radio Watch";
   $("link[rel=canonical]").href =
@@ -1094,7 +1106,7 @@ function render() {
         method: "methodology_visited",
       }[view],
     );
-  if (["method", "about"].includes(view)) {
+  if (["method", "about", "support"].includes(view)) {
     main.innerHTML = article({
       view,
       stations,
@@ -1112,7 +1124,7 @@ function render() {
   if (view === "directory") {
     main.innerHTML =
       heading(title) +
-      `<p>Open a station for its weekly schedule. “Partial” means we cover selected hours. Source gaps are intervals over two minutes between published slots, before filtering.</p><label>Search coverage<input id="directorySearch" type="search" placeholder="Station, region, state or schedule status" value="${esc(dirQuery)}"></label><div id="directory"></div>`;
+      `<p>Open a station for its weekly schedule. “Partial” means we cover selected hours. Source gaps are intervals over two minutes between published slots, before filtering.</p><label>Search coverage<input id="directorySearch" type="search" placeholder="Station, region, division, state or schedule status" value="${esc(dirQuery)}"></label><div id="directory"></div>`;
     directory();
     return;
   }
@@ -1126,6 +1138,7 @@ function render() {
     (now - latest > day * 2
       ? '<p class="warning">Refresh overdue. Check official schedules before tuning in.</p>'
       : "") +
+    geographyControls() +
     controls() +
     views();
   results();
@@ -1358,6 +1371,7 @@ document.addEventListener("click", async (ev) => {
       break;
     case "remove":
       delete f[id];
+      if (id === "region") delete f.division;
       changed(id, true);
       break;
     case "more":
@@ -1434,6 +1448,18 @@ document.addEventListener("click", async (ev) => {
         },
         { timeout: 8500 },
       );
+      break;
+    }
+    case "copyNote": {
+      const note = $("#introNote");
+      try {
+        await navigator.clipboard.writeText(note.textContent.trim());
+        notify("Introduction copied.");
+      } catch {
+        const selection = window.getSelection();
+        selection.selectAllChildren(note);
+        notify("The note is selected. Use Copy to save it.");
+      }
       break;
     }
     case "share": {
@@ -1514,7 +1540,18 @@ document.addEventListener("change", async (ev) => {
       f.zone = value || defaultZone;
       if (instant != null) applyInstant(instant);
     } else f[key] = value;
-    changed(key, ["origin", "zone"].includes(key));
+    if (key === "region") {
+      delete f.division;
+      delete f.state;
+    }
+    if (key === "division") {
+      delete f.state;
+      if (value) f.region = parentRegion.get(value);
+    }
+    changed(
+      key,
+      ["region", "division", "state", "origin", "zone"].includes(key),
+    );
     return;
   }
   if (id === "import") {

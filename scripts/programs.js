@@ -1,5 +1,43 @@
 // Editorial matches are scoped to the producing service. Generic host credits do not qualify.
 const stationCredits = {
+  wltr: {
+    "Sonatas and Soundscapes": [
+      "",
+      "https://www.southcarolinapublicradio.org/show/sonatas-and-soundscapes",
+      "South Carolina Public Radio explores classical music in the state and beyond.",
+    ],
+  },
+  wcpe: {
+    "Great Sacred Music": [
+      "James Steelmon",
+      "https://theclassicalstation.org/programs/great-sacred-music/",
+      "A Sunday morning of sacred music, including a Bach cantata.",
+    ],
+  },
+  wvpb: {
+    "Classical Music": [
+      "Matt Jackfert",
+      "https://wvpublic.org/classical/",
+      "West Virginia Public Broadcasting’s weekday classical program.",
+    ],
+  },
+  wqxr: {
+    "Middays with Elliott Forrest": [
+      "Elliott Forrest",
+      "https://www.wqxr.org/shows/middays-elliott-forrest",
+      "Elliott Forrest hosts WQXR’s midday classical program in New York.",
+    ],
+    "Afternoons and Evenings with Terrance McKnight": [
+      "Terrance McKnight",
+      "https://www.wqxr.org/shows/afternoons-and-evenings-terrance-mcknight",
+      "Terrance McKnight hosts WQXR’s afternoon and evening program.",
+    ],
+    "Mornings with Paul Cavalconte": [
+      "Paul Cavalconte",
+      "https://www.wqxr.org/shows/morning-paul",
+      "Paul Cavalconte hosts the morning program on WQXR.",
+    ],
+  },
   kuac: {
     "Afternoon Concert": [
       "",
@@ -68,6 +106,16 @@ const stationCredits = {
   },
 };
 const origins = {
+  weta: /^(WETA Classical with .+|Choral Showcase)$/,
+  king: /^(The Morning Show|Late Mornings|Mornings|Middays|Afternoons|Late Afternoons|Evenings|Northwest Focus Live|Second Inversion|Unmute The Voices) with /,
+  wrr: /^(Morning Classical|The Homestretch|At Work|The Dinner Concert|The Evening Concert|Saturday Classical|Sunday Classical|Saturday Evening Concert|Sunday Evening Concert) with |^WRR Concert Hall$/,
+  kmfa: /^(Breakfast Blend|Midday Oasis|Rideshare|Intermezzo|Night Music|Saturday Mornings|Saturday Matinee|KMFA By Request) with |^Classical Austin$/,
+  kvod: /^(The Morning Show with Kabin Thomas|CPR Classical with .+|Beethoven Bash with William Carman)$/,
+  wqed: /^WQED-FM Morning Show with Jim Cunningham$/,
+  kbyu: /^Classical 89 Top 100$/,
+  wcpe: /^(Preview!|Peaceful Reflections|Drop the Needle|Monday Night at the Symphony|Thursday Night Opera House)$/,
+  wqxr: /^(Classical Countdown with (Paul Cavalconte|Elliott Forrest|Terrance McKnight|Lauren Rico)|Weekend Mornings with Lauren Rico|Weekend Afternoons with Annie Bergen|Weekend Evenings with Brisa Siegel|New York At Night)$/i,
+  wkcr: /^(Cereal Music|Early Music|Afternoon Classical|Bach Hour|Saturday Night at the Opera|Bachfest(?:: .*)?|Bachfest \d{4}(?:: .*)?)$/i,
   krbd: /^(Early Classical|Sunday Classical|Classically Driven)$/,
   kcbx: /^KCBX in Concert$/i,
   khfm: /^(Mornings with Tanya Cole|Mid-Days with Amy O'Brien|Weeknights with David Sinkus|(Saturday Mornings|Sunday Afternoon) with Brent Stevens|The Sacred Hours with Kathlene Ritch|Alexis in the Afternoons with Alexis Corbin)$/,
@@ -292,6 +340,12 @@ const specialty =
 const exclusions =
   /jazz|^morning edition|folk|^news |politics|capitol pressroom|^what.s next|city club forum|^marketplace|^florida matters|^the 90-second naturalist|^all things considered|^bbc |^fresh air|^afterglow$|^heart[s]? of space|^high country celtic|^swing |^the retro cocktail hour|^radio deluxe|^the midnight special|^sing out|^world cafe|^the daily$/i;
 export function relevant(s, t) {
+  if (s.id === "weta" && /^PBS News ?Hour/i.test(t)) return false;
+  if (s.id === "wltr" && /^(On the Keys|Sonatas and Soundscapes)$/.test(t))
+    return true;
+  if (s.id === "wkcr") return origins.wkcr.test(t);
+  if (s.id === "wqxr" && /^(State of Affairs|Special Programming)/i.test(t))
+    return false;
   // These slots may carry a municipal meeting in place of music.
   if (s.id === "kuac" && /or FNSB Borough Assembly Meeting/i.test(t))
     return false;
@@ -461,6 +515,20 @@ export function program(s, raw) {
         : "the-new-york-philharmonic-this-week/");
     description =
       "The station names the orchestra. The network series is a likely match, but the broadcast and episode aren’t confirmed.";
+  }
+  if (s.id === "wdav" && s.shows?.[raw]) {
+    evidence = s.shows[raw];
+    origin = "Local";
+    provider = s.code;
+    confidence = "Station program page";
+  }
+  if (s.id === "kvod" && label.startsWith("Beethoven Bash")) evidence = s.grid;
+  if (
+    (s.id === "wabe" && label.includes("24-hour service")) ||
+    (s.id === "wlrn" && label === "WLRN Classical HD2")
+  ) {
+    description = s.note;
+    format = "Continuous";
   }
   if (s.id === "kcbx" && origin === "Local") {
     evidence = "https://www.kcbx.org/show/kcbx-in-concert";

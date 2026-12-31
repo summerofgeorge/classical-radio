@@ -359,5 +359,191 @@
         "Allegro Driving Time"
       ]
     ]
+  },
+  "wcpe": {
+    "checked": "2026-12-31",
+    "rules": [
+      [
+        "7",
+        "08:00",
+        "12:00",
+        "Great Sacred Music"
+      ],
+      [
+        "7",
+        "18:00",
+        "21:00",
+        "Preview!"
+      ],
+      [
+        "7",
+        "21:00",
+        "00:00",
+        "Peaceful Reflections"
+      ],
+      [
+        "1",
+        "19:00",
+        "20:00",
+        "Drop the Needle"
+      ],
+      [
+        "1",
+        "20:00",
+        "22:00",
+        "Monday Night at the Symphony"
+      ],
+      [
+        "4",
+        "19:00",
+        "22:00",
+        "Thursday Night Opera House"
+      ]
+    ]
+  },
+  "wqed": {
+    "checked": "2026-12-31",
+    "rules": [
+      [
+        "12345",
+        "06:00",
+        "10:00",
+        "WQED-FM Morning Show with Jim Cunningham"
+      ]
+    ]
+  },
+  "kvod": {
+    "checked": "2026-12-31",
+    "rules": [
+      [
+        "12345",
+        "03:00",
+        "06:00",
+        "Early Morning Music"
+      ],
+      [
+        "12345",
+        "06:00",
+        "11:00",
+        "The Morning Show with Kabin Thomas"
+      ],
+      [
+        "12345",
+        "11:00",
+        "15:00",
+        "CPR Classical with Monique Brooks Roberts"
+      ],
+      [
+        "12345",
+        "15:00",
+        "19:00",
+        "CPR Classical with Patty Painter-Wakefield"
+      ],
+      [
+        "12345",
+        "19:00",
+        "21:00",
+        "CPR Classical with William Carman"
+      ],
+      [
+        "7",
+        "17:00",
+        "21:00",
+        "CPR Classical with William Carman"
+      ]
+    ]
+  },
+  "wdav": {
+    "checked": "2026-12-31",
+    "rules": [
+      [
+        "12345",
+        "00:00",
+        "06:00",
+        "The Early Shift with Ted Weiner"
+      ],
+      [
+        "67",
+        "00:00",
+        "07:00",
+        "The Early Shift with Ted Weiner"
+      ],
+      [
+        "12345",
+        "06:00",
+        "10:00",
+        "Classical Music with Phil Vavra"
+      ],
+      [
+        "12345",
+        "10:00",
+        "12:00",
+        "Classical Music with Rachel Stewart"
+      ],
+      [
+        "12345",
+        "12:00",
+        "13:00",
+        "Mozart Café"
+      ],
+      [
+        "12345",
+        "13:00",
+        "16:00",
+        "Classical Music with Myelita Melton"
+      ],
+      [
+        "12345",
+        "20:00",
+        "00:00",
+        "Night Music with Keenan Harmon"
+      ],
+      [
+        "7",
+        "21:00",
+        "00:00",
+        "Sunday Night Music with Keenan Harmon"
+      ],
+      [
+        "7",
+        "12:00",
+        "13:00",
+        "WDAV by Request"
+      ],
+      [
+        "6",
+        "12:00",
+        "17:00",
+        "Classical Music with Lauren Rico"
+      ],
+      [
+        "7",
+        "13:00",
+        "16:00",
+        "Classical Music with Lauren Rico"
+      ]
+    ]
+  },
+  "kbyu": {
+    "checked": "2026-12-31",
+    "rules": [
+      [
+        "12345",
+        "21:00",
+        "22:00",
+        "Exploring Music"
+      ]
+    ]
+  },
+  "wabe": {
+    "checked": "2026-12-31",
+    "rules": [
+      [
+        "1234567",
+        "00:00",
+        "00:00",
+        "WABE Classical · 24-hour service"
+      ]
+    ]
   }
 }

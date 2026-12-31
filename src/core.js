@@ -60,6 +60,7 @@ export function match(e, f, favs, near) {
     (!f.genre || p.tags.includes(f.genre)) &&
     (!f.station || s.id === f.station) &&
     (!f.region || s.region === f.region) &&
+    (!f.division || s.division === f.division) &&
     (!f.country || s.country === f.country) &&
     (!f.state || s.state === f.state) &&
     (!f.host || p.host === f.host) &&
@@ -72,7 +73,9 @@ export function match(e, f, favs, near) {
         .toLowerCase()
         .trim()
         .split(/\s+/)
-        .every((x) => e.search.includes(x)))
+        .every((x) =>
+          x === "nyc" ? s.city === "New York City" : e.search.includes(x),
+        ))
   );
 }
 export function group(rows, enabled) {

@@ -12,9 +12,17 @@ import {
   dayton,
   toledo,
   mpr,
+  wqxr,
+  wkcr,
 } from "../scripts/adapters.js";
+import {
+  geography,
+  parentRegion,
+  regions,
+  normalizeLocation,
+} from "../src/geography.js";
 import { program, relevant } from "../scripts/programs.js";
-import { maintenance } from "../scripts/maintenance.js";
+import { maintenance, coverage } from "../scripts/maintenance.js";
 import {
   bounds,
   day,
@@ -27,6 +35,110 @@ import {
   toWall,
 } from "../src/core.js";
 const zone = "America/New_York";
+test("Coverage notices a missing market even after registry removal", () => {
+  const j = JSON.parse(fs.readFileSync("dist/radio.json"));
+  const active = new Set(j.stations.filter((s) => s.count).map((s) => s.id));
+  const report = coverage(j.stations, active);
+  assert.deepEqual(report.missingMarkets, []);
+  assert.ok(report.partialMarkets.includes("Pittsburgh"));
+  assert.ok(!report.missingStates.includes("WA"));
+  assert.deepEqual(
+    coverage(
+      j.stations.filter((s) => s.city !== "New York City"),
+      active,
+    ).missingMarkets,
+    ["New York City"],
+  );
+  active.delete("king");
+  assert.deepEqual(coverage(j.stations, active).missingMarkets, ["Seattle"]);
+});
+test("NYC is a city query and is not a substring of SymphonyCast", () => {
+  const f = { q: "NYC" };
+  assert.equal(
+    match({ s: { city: "Cleveland" }, search: "symphonycast" }, f),
+    false,
+  );
+  assert.equal(
+    match({ s: { city: "New York City" }, search: "wqxr" }, f),
+    true,
+  );
+});
+test("Only classical listings appear on the new mixed schedules", () => {
+  const j = JSON.parse(fs.readFileSync("dist/radio.json"));
+  const on = (id) => j.programs.filter((p) => p.station === id);
+  assert.ok(on("weta").some((p) => p.host && p.origin === "Local"));
+  assert.ok(!on("weta").some((p) => /news/i.test(p.title)));
+  assert.ok(
+    on("kuhf").some(
+      (p) => p.title === "Classical 24" && p.origin === "National",
+    ),
+  );
+  assert.ok(
+    on("wkcr").some((p) => /cereal music|bach|classical|opera/i.test(p.title)),
+  );
+  assert.ok(on("king").some((p) => p.host && p.origin === "Local"));
+});
+test("All states and DC have one Census division, territories remain separate", () => {
+  assert.equal(geography.size, 51);
+  assert.equal(Object.keys(regions).length, 4);
+  assert.equal(parentRegion.size, 9);
+  for (const state of ["AK", "HI", "WA", "CA", "OR"])
+    assert.deepEqual(geography.get(state), {
+      region: "West",
+      division: "Pacific",
+    });
+  assert.equal(geography.get("DC").division, "South Atlantic");
+  assert.equal(geography.get("NY").division, "Middle Atlantic");
+  assert.equal(geography.get("OH").division, "East North Central");
+  for (const state of ["PR", "GU"]) assert.ok(!geography.has(state));
+  const f = { division: "Middle Atlantic" };
+  normalizeLocation(f);
+  assert.equal(f.region, "Northeast");
+  assert.ok(match({ s: geography.get("NY") }, f));
+  assert.ok(!match({ s: geography.get("MA") }, f));
+  const old = { region: "Caribbean" };
+  normalizeLocation(old);
+  assert.deepEqual(old, { state: "PR" });
+});
+test("WQXR verifies the date and service and uses local midnight across DST", () => {
+  const raw =
+    '<title>WQXR 105.9 FM</title><link rel="canonical" href="https://www.wqxr.org/schedule/2027/mar/14/?scheduleStation=wqxr"><div class="schedule-table"><div class="event"><div class="head"><b class="time">12:00 AM</b><i class="program">New York At Night</i></div><div class="head"><b class="time">05:30 AM</b><i class="program">Mornings</i></div></div></div>';
+  const x = wqxr(raw, "2027-03-14", zone);
+  assert.equal(x[1][1] - x[0][0], 23 * hour);
+  assert.equal(x[0][1], x[1][0]);
+  assert.throws(() => wqxr(raw, "2027-03-15", zone), /mismatch/);
+  assert.throws(
+    () => wqxr(raw.replace("105.9 FM", "Operavore"), "2027-03-14", zone),
+    /mismatch/,
+  );
+});
+test("WKCR removes overlaps and respects preemptions on a mixed schedule", () => {
+  const item = (title, a, b, kind = "show") => ({
+    title,
+    url: "/WKCR/" + kind + "/1",
+    start: "2027-01-01T" + a + ":00:00-0500",
+    end: "2027-01-01T" + b + ":00:00-0500",
+  });
+  const slots = wkcr(
+    [
+      item("Afternoon Classical", 15, 18),
+      item("Bach Hour", 17, 18),
+      item("Jazz", 16, 17, "pl"),
+    ],
+    0,
+    Infinity,
+  );
+  validate(slots, [], 0);
+  assert.deepEqual(
+    slots.map((x) => x[2]),
+    ["Afternoon Classical", "Jazz", "Bach Hour"],
+  );
+  assert.ok(slots.every((x) => x[1] - x[0] === hour));
+  assert.deepEqual(
+    slots.filter((x) => relevant({ id: "wkcr" }, x[2])).map((x) => x[2]),
+    ["Afternoon Classical", "Bach Hour"],
+  );
+});
 test("A directly verified schedule must identify the expected station", () => {
   const episode = {
     programName: "Morning Classics",
@@ -279,7 +391,7 @@ const s = {
   id: "wclv",
   code: "WCLV",
   city: "Cleveland",
-  region: "Great Lakes",
+  region: "Midwest",
   state: "OH",
   lat: 41.5,
   lng: -81.69,
@@ -328,7 +440,7 @@ test("location, host, region, search and favorite intersection", () => {
   const f = {
     origin: "Local",
     host: p.host,
-    region: "Great Lakes",
+    region: "Midwest",
     q: "Gerber cleve",
     favorites: true,
     radius: "200",

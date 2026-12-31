@@ -1,5 +1,19 @@
 # Coverage notes
 
+## National coverage check
+
+The build assigns the [Census Bureau regions and divisions](https://www.census.gov/programs-surveys/geography/about/glossary.html) from each service’s state or DC. Guam and Puerto Rico remain outside the four regions. Search for Great Lakes to find the eight states bordering the lakes.
+
+The [maintenance report](https://classicalradio.stringfestanalytics.com/maintenance.json) checks 35 selected markets for listings in the next seven days. The list is maintained separately from the station registry so deleting a service cannot conceal the gap. A partial market only has partial schedules in this sample. These markets are a watchlist, not a ranking or a claim of national completeness. As of December 31, 2026 the guide lacks a service based in DE, MS, ND, NE, NH, RI and SD. A service can reach listeners across state lines.
+
+## Sources and limits
+
+- [WQXR](https://www.wqxr.org/schedule/) uses the dated schedule that New York Public Radio supplies for 105.9 FM. The collector validates each page’s date and station. [WKCR](https://spinitron.com/WKCR/calendar) publishes a mixed schedule with calendar overrides. Only selected classical shows and Bachfest appear. Nested hours take priority over the longer programming block.
+- [Classical KING](https://classicalking.org/schedule), [WRR](https://www.wrr101.org/on-air/) and [WETA](https://weta.org/fm) publish weekly grids. The WETA grid includes PBS News Hour, which the guide omits. [KMFA](https://www.kmfa.org/program-schedule/) and [Houston Public Media](https://www.houstonpublicmedia.org/classical/schedule/) publish dated hours. Houston links some generic music slots to Classical 24.
+- [South Carolina Public Radio](https://www.southcarolinapublicradio.org/news-music-stations-radio-schedule) and [WVPB](https://wvpublic.org/radio-radio-schedule/) mix classical and nonclassical programs. [WLRN](https://www.wlrn.org/wlrn-classical-hd2-radio-schedule) supplies one daily service block. [WABE](https://www.wabe.org/classical) describes a 24-hour classical service with [holiday exceptions](https://www.wabe.org/holidays/). Treat both as channel availability, without assuming a host.
+- Check [WDAV](https://wdav.org/listen/streaming-archive/) using each program link in the registry. [WCPE](https://theclassicalstation.org/programs/) lists Eastern specialty hours. [Pittsburgh Symphony](https://pittsburghsymphony.org/pso_home/biographies/guest-artists/jim-cunningham) confirms the WQED weekday morning show.
+- [CPR Classical](https://www.cpr.org/classical/schedule/) supplies weekday times and [the station](https://www.cpr.org/2026/12/29/stay-up-all-night-with-cpr-classicals-beethoven-bash/) confirms Sunday evening and the December 31 special. [Classical 89](https://www.classical89.org/) lists the year-end countdown and Exploring Music, a [one-hour series](https://radionetwork.wfmt.com/programs/exploring-music/). All reviewed rules require periodic verification even when the station accepts an automated link check.
+
 The directory at [Classical Radio Watch](https://classicalradio.stringfestanalytics.com/stations.html) is generated from the public registry. A service is a distinct programming feed. The city is a discovery point, not transmitter coordinates.
 
 [Classical California](https://www.classicalcalifornia.org/articles/classical-californias-kdfc-is-the-1-music-station-in-san-francisco-in) broadcasts a shared schedule on KUSC Los Angeles and KDFC San Francisco. The guide counts that service once. Both cities have pins and can be used in distance searches. Check individual show pages in the station registry for hours. Saturday opera overruns and other variable slots are omitted.

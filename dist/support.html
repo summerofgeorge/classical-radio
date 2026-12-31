@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Support the guide · Classical Radio Watch</title>
+    <meta
+      name="description"
+      content="Meet George Mount, share the free radio guide and introduce a colleague to Excel training from Stringfest Analytics."
+    />
+    <link rel="canonical" href="https://classicalradio.stringfestanalytics.com/support.html" />
+    <meta property="og:url" content="https://classicalradio.stringfestanalytics.com/support.html" />
+    <meta property="og:title" content="Support the guide · Classical Radio Watch" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Classical Radio Watch" />
+    <meta
+      property="og:description"
+      content="Meet George Mount, share the free radio guide and introduce a colleague to Excel training from Stringfest Analytics."
+    />
+    <meta
+      property="og:image"
+      content="https://classicalradio.stringfestanalytics.com/social.png"
+    />
+    <meta
+      property="og:image:alt"
+      content="Classical Radio Watch by Stringfest Analytics"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#1f2120" />
+    <meta name="referrer" content="strict-origin" />
+    <link rel="icon" href="./favicon-32.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="stylesheet" href="./styles.css?v=10" />
+    <link rel="stylesheet" href="./vendor/leaflet/leaflet.css" />
+    <link rel="stylesheet" href="./vendor/cluster/MarkerCluster.css" />
+    <script type="module" src="./app.js?v=10"></script>
+  </head>
+  <body>
+    <a href="#main" class="skip">Skip to content</a>
+    <header>
+      <div class="wrap mast">
+        <div>
+          <a class="wordmark" data-nav href="./"
+            ><img
+              src="./logo-seal.png"
+              width="34"
+              height="34"
+              alt=""
+            />Classical Radio <em>Watch</em></a
+          >
+          <div class="credit">
+            A listening guide by
+            <a href="https://stringfestanalytics.com/">Stringfest Analytics</a>
+          </div>
+        </div>
+        <nav aria-label="Main">
+          <a data-nav href="./">Listen</a
+          ><a data-nav href="./my-radio.html">My Radio</a
+          ><a data-nav href="./stations.html">Stations</a
+          ><a data-nav href="./methodology.html">Methodology</a
+          ><a data-nav href="./about.html">About</a
+          ><a data-nav href="./support.html">Support</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1" class="wrap">
+      <p role="status">Loading station schedules…</p>
+      <noscript
+        >This guide needs JavaScript to display local times.
+        <a href="./radio.json">Open schedule data</a>.</noscript
+      >
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <div>
+          Classical Radio Watch ·
+          <a href="https://stringfestanalytics.com/">Stringfest Analytics</a>
+        </div>
+        <nav aria-label="Footer">
+          <a data-nav href="./support.html">Support the guide</a>
+          <a data-nav href="./methodology.html">Coverage &amp; methodology</a
+          ><a data-nav href="./about.html#privacy">Privacy</a
+          ><a href="https://stringfestanalytics.com/contact/"
+            >Suggest a station or correction</a
+          >
+        </nav>
+      </div>
+    </footer>
+    <aside id="player" hidden aria-label="Listening now"></aside>
+    <audio preload="none" id="audio"></audio>
+    <dialog aria-labelledby="dialog-title" id="detail"></dialog>
+    <div role="status" class="toast" id="toast" hidden></div>
+  </body>
+</html>

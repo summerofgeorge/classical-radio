@@ -253,6 +253,245 @@ export function mpr(raw) {
     "Dated",
   ]);
 }
+function wqxrPath(d) {
+  const month = new Date(d + "T12:00Z")
+    .toLocaleString("en-US", { month: "short", timeZone: "UTC" })
+    .toLowerCase();
+  return (
+    "/schedule/" +
+    d.slice(0, 4) +
+    "/" +
+    month +
+    "/" +
+    d.slice(-2) +
+    "/?scheduleStation=wqxr"
+  );
+}
+export function wqxr(raw, d, zone) {
+  const $ = load(raw);
+  if (
+    !$("title").text().includes("WQXR 105.9 FM") ||
+    $('link[rel="canonical"]').attr("href") !==
+      "https://www.wqxr.org" + wqxrPath(d)
+  )
+    throw Error("WQXR date or channel mismatch for " + d);
+  const entries = $(".schedule-table .event .head")
+    .toArray()
+    .map((el) => [
+      at(d, clock(tidy($(el).find(".time").text())), zone),
+      tidy($(el).find(".program").text()),
+    ]);
+  if (entries[0]?.[0] !== at(d, "00:00", zone))
+    throw Error("Incomplete WQXR day " + d);
+  return entries.map(([start, title], i) => [
+    start,
+    entries[i + 1]?.[0] ?? at(date(d, 1), "00:00", zone),
+    title,
+    "Dated",
+  ]);
+}
+// A recorded playlist supersedes the recurring schedule. A shorter segment
+// such as Bach Hour can also be nested inside a longer afternoon show.
+export function wkcr(items, from, until) {
+  const slots = items
+    .map((x) => {
+      const a = Date.parse(x.start),
+        b = Date.parse(x.end);
+      if (!x.url?.startsWith("/WKCR/") || !(b > a) || !tidy(x.title))
+        throw Error("Invalid WKCR calendar");
+      return {
+        a,
+        b,
+        title: tidy(x.title),
+        priority: x.url.startsWith("/WKCR/pl/") ? 2 : x.oneOff ? 1 : 0,
+      };
+    })
+    .filter((x) => x.b > from && x.a < until)
+    .sort((x, y) => y.priority - x.priority || x.b - x.a - (y.b - y.a));
+  const cuts = [...new Set(slots.flatMap((x) => [x.a, x.b]))].sort(
+    (a, b) => a - b,
+  );
+  const rows = [];
+  for (let i = 1; i < cuts.length; i++) {
+    const a = cuts[i - 1],
+      b = cuts[i];
+    const show = slots.find((x) => x.a <= a && b <= x.b);
+    if (!show) continue;
+    const prev = rows.at(-1);
+    if (prev && prev[1] === a && prev[2] === show.title && prev[0] >= show.a)
+      prev[1] = b;
+    else rows.push([a, b, show.title, "Dated"]);
+  }
+  return rows;
+}
+const weekdays = [
+  "monday",
+  "tuesday",
+  "wednesday",
+  "thursday",
+  "friday",
+  "saturday",
+  "sunday",
+];
+function daySlots(entries, label) {
+  if (
+    entries[0]?.[0] !== "00:00" ||
+    entries.some(
+      ([t, name], i) => !t || !name || (i > 0 && t <= entries[i - 1][0]),
+    )
+  )
+    throw Error("Incomplete schedule for " + label);
+  return entries.map(([time, name], i) => [
+    time,
+    entries[i + 1]?.[0] || "00:00",
+    name,
+  ]);
+}
+export function broadcastWeek(raw, id) {
+  const $ = load(raw);
+  return weekdays.flatMap((day, i) => {
+    const slots =
+      id === "weta"
+        ? $("#" + day + " .schedule-item")
+            .toArray()
+            .map((el) => {
+              const link = $(el).find(".schedule-item__title");
+              return [
+                clock(tidy($(el).find(".schedule-item__time").text())),
+                (link.find('a[href^="/fm/hosts/"]').length
+                  ? "WETA Classical with "
+                  : "") + tidy(link.text()),
+              ];
+            })
+        : $("#panel_" + day + " .kxt-schedule-block")
+            .toArray()
+            .map((el) => [
+              clock(
+                tidy($(el).find(".timeslot").text())
+                  .replace(/^midnight$/i, "12am")
+                  .replace(/^noon$/i, "12pm"),
+              ),
+              tidy($(el).find(".show").text()),
+            ]);
+    return daySlots(slots, day).map((slot) => [String(i + 1), ...slot]);
+  });
+}
+export function king(raw) {
+  const $ = load(raw);
+  const blocks = JSON.parse(
+    $("#__NEXT_DATA__").text(),
+  ).props.data.airBlocks.nodes.map((n) => n.airBlock);
+  function time(n) {
+    if (n == null || n === 24) return "00:00";
+    return T.PlainTime.from("00:00")
+      .add({ minutes: Math.round(n * 60) })
+      .toString({ smallestUnit: "minute" });
+  }
+  return weekdays.flatMap((day, i) => {
+    // Embedded features are already part of the host's larger block.
+    const entries = blocks
+      .filter(
+        (b) =>
+          !b.parentShow && b.days.toLowerCase() === day && b.weeks === "Weekly",
+      )
+      .sort((a, b) => a.startTime - b.startTime);
+    const times = daySlots(
+      entries.map((b) => {
+        const host = b.linkedHost?.[0]?.hostFields.fullname;
+        const title = b.show[0].showFields.title;
+        return [time(b.startTime), title + (host ? " with " + host : "")];
+      }),
+      day,
+    );
+    return times.map((slot, j) => {
+      if (slot[1] !== time(entries[j].endTime))
+        throw Error("Unresolved KING slot on " + day);
+      return [String(i + 1), ...slot];
+    });
+  });
+}
+export function kmfa(raw, start, end, zone) {
+  const $ = load(raw);
+  // Short shows share the printed time scale. Match the top of each
+  // program to its labeled half-hour tick, and check any explicit times.
+  const ticks = new Map();
+  const top = (el) =>
+    $(el)
+      .attr("style")
+      ?.match(/top:\s*([\d.]+)px/)?.[1];
+  $(".days")
+    .prev()
+    .find(".program:not(.cornerSpacer)")
+    .each((_, el) => ticks.set(top(el), clock(tidy($(el).text()))));
+  if (ticks.size !== 48) throw Error("KMFA time scale changed");
+  const dates = new Map();
+  for (let d = start; d <= end; d = date(d, 1)) {
+    const label = new Date(d + "T12:00Z")
+      .toLocaleDateString("en-US", {
+        weekday: "short",
+        month: "short",
+        day: "numeric",
+        timeZone: "UTC",
+      })
+      .replaceAll(",", "")
+      .toUpperCase();
+    dates.set(label, d);
+  }
+  const rows = [];
+  $(".days .day").each((_, day) => {
+    const d = dates.get(tidy($(day).find(".dayLabel").text()).toUpperCase());
+    if (!d) return;
+    const cells = $(day).find(".program").toArray();
+    const entries = cells.map((el) => [
+      ticks.get(top(el)),
+      tidy($(el).find("a").text()).replace(" With ", " with "),
+    ]);
+    for (const [i, [a, b, name]] of daySlots(entries, d).entries()) {
+      const times = $(cells[i])
+        .find("span")
+        .toArray()
+        .map((el) => clock(tidy($(el).text())));
+      if (times.length && (a !== times[0] || b !== times[1]))
+        throw Error("KMFA clock mismatch");
+      rows.push([
+        at(d, a, zone),
+        at(b === "00:00" ? date(d, 1) : d, b, zone),
+        name,
+        "Dated",
+      ]);
+    }
+  });
+  if (!rows.length || rows.at(-1)[1] < at(date(start, 6), "00:00", zone))
+    throw Error("Short KMFA calendar");
+  return rows;
+}
+export function houston(raw, d, zone) {
+  const $ = load(raw);
+  const day = new Date(d + "T12:00Z").toLocaleDateString("en-US", {
+    weekday: "long",
+    month: "long",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+  if (!$("h3").text().includes(day))
+    throw Error("Houston schedule date changed");
+  const entries = $(".proglist > li > h2")
+    .toArray()
+    .map((el) => {
+      const label = tidy($(el).find("strong").text());
+      const title = $(el).find('a[href*="classical24.org"]').length
+        ? "Classical 24"
+        : tidy($(el).text().replace(label, ""));
+      return [clock(label.replace(/:$/, "")), title];
+    });
+  return daySlots(entries, d).map(([a, b, name]) => [
+    at(d, a, zone),
+    at(b === "00:00" ? date(d, 1) : d, b, zone),
+    name,
+    "Dated",
+  ]);
+}
 export async function collect(s, today) {
   const start = date(today, -1),
     end = date(today, 9),
@@ -262,6 +501,44 @@ export async function collect(s, today) {
   if (reviewed) {
     rules = reviewed.rules;
     verified = reviewed.checked;
+  } else if (s.adapter === "kuhf") {
+    rows = [];
+    for (let d = start; d <= end; d = date(d, 1))
+      rows.push(
+        ...houston(
+          await html(s.schedule + d.replaceAll("-", "/") + "/"),
+          d,
+          zone,
+        ),
+      );
+  } else if (s.adapter === "wqxr") {
+    rows = [];
+    for (let d = start; d <= end; d = date(d, 1)) {
+      const raw = await html(
+        "https://wqxr-legacy.prod.nypr.digital" + wqxrPath(d),
+      );
+      rows.push(...wqxr(raw, d, zone));
+    }
+  } else if (s.adapter === "wkcr") {
+    const until = date(end, 1);
+    const feed = await request(
+      s.schedule + "-feed?timeslot=30&start=" + start + "&end=" + until,
+    );
+    rows = wkcr(
+      await feed.json(),
+      at(start, "00:00", zone),
+      at(until, "00:00", zone),
+    );
+    if (
+      !rows.some(
+        ([a, , title]) =>
+          a >= at(today, "00:00", zone) &&
+          /classical|cereal music|bachfest|early music|at the opera/i.test(
+            title,
+          ),
+      )
+    )
+      throw Error("No upcoming WKCR classical schedule");
   } else if (s.adapter === "mpr") {
     rows = [];
     for (let d = start; d <= end; d = date(d, 1))
@@ -274,6 +551,16 @@ export async function collect(s, today) {
     if (!branded && s.channelId && !page.includes(s.channelId))
       throw Error("Channel changed on station page");
     switch (s.adapter) {
+      case "weta":
+      case "wrr":
+        rules = broadcastWeek(page, s.adapter);
+        break;
+      case "king":
+        rules = king(page);
+        break;
+      case "kmfa":
+        rows = kmfa(page, start, end, zone);
+        break;
       case "cadence": {
         const result = await request(
           "https://cadence.nprstations.org/api/cadence/widget/",
@@ -328,7 +615,10 @@ export async function collect(s, today) {
     }
   }
   if (rules) rows = weekly(rules, start, zone);
-  rows = exceptions(rows, read("exceptions")[s.id], zone);
+  const specials = read("exceptions")[s.id]?.filter(
+    ([d]) => d >= start && d <= date(start, rules ? 13 : 10),
+  );
+  rows = exceptions(rows, specials, zone);
   return { rows, verified: verified || new Date().toISOString() };
 }
 export function validate(rows, previous = [], now = Date.now()) {

@@ -384,5 +384,85 @@
     "checked": "2026-12-31T12:43:37.141Z",
     "reviewChecked": "2026-12-31T12:43:37.141Z",
     "issue": "Web player only"
+  },
+  "wqxr": {
+    "checked": "2026-12-31T13:04:57.726Z",
+    "mime": "audio/mpeg",
+    "audio": true
+  },
+  "wkcr": {
+    "checked": "2026-12-31T13:04:57.726Z",
+    "issue": "Web player only"
+  },
+  "wlrn": {
+    "checked": "2026-12-31T13:10:36.998Z",
+    "mime": "audio/aacp",
+    "audio": true
+  },
+  "wltr": {
+    "checked": "2026-12-31T13:10:36.999Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "wvpb": {
+    "checked": "2026-12-31T13:10:36.999Z",
+    "audio": false,
+    "issue": "HTTP 502"
+  },
+  "wcpe": {
+    "checked": "2026-12-31T13:10:36.999Z",
+    "reviewChecked": "2026-12-31T13:10:36.999Z",
+    "issue": "Web player only"
+  },
+  "king": {
+    "checked": "2026-12-31T13:12:04.784Z",
+    "issue": "Web player only"
+  },
+  "wrr": {
+    "checked": "2026-12-31T13:12:04.784Z",
+    "mime": "audio/mpeg",
+    "audio": true
+  },
+  "kmfa": {
+    "checked": "2026-12-31T13:12:04.784Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "weta": {
+    "checked": "2026-12-31T13:12:04.784Z",
+    "mime": "audio/aacp",
+    "audio": true
+  },
+  "kuhf": {
+    "checked": "2026-12-31T13:12:04.784Z",
+    "issue": "Web player only"
+  },
+  "wqed": {
+    "checked": "2026-12-31T13:14:04.658Z",
+    "reviewChecked": "2026-12-31T13:14:04.658Z",
+    "issue": "Web player only"
+  },
+  "kvod": {
+    "checked": "2026-12-31T13:14:04.660Z",
+    "reviewChecked": "2026-12-31T13:14:04.660Z",
+    "reviewLinkProblem": "HTTP 403",
+    "issue": "Web player only"
+  },
+  "wdav": {
+    "checked": "2026-12-31T13:14:04.660Z",
+    "reviewChecked": "2026-12-31T13:14:04.660Z",
+    "issue": "Web player only"
+  },
+  "kbyu": {
+    "checked": "2026-12-31T13:14:04.660Z",
+    "reviewChecked": "2026-12-31T13:14:04.660Z",
+    "reviewLinkProblem": "HTTP 403",
+    "issue": "Web player only"
+  },
+  "wabe": {
+    "checked": "2026-12-31T13:14:04.660Z",
+    "reviewChecked": "2026-12-31T13:14:04.660Z",
+    "reviewLinkProblem": "HTTP 403",
+    "issue": "Web player only"
   }
 }

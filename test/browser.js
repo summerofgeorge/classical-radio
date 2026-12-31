@@ -109,14 +109,41 @@ try {
   assert.equal(await p.locator("#map").count(), 0);
   await click('[data-do="togglemap"]');
   await go("?when=week");
-  for (const [key, state, code] of [
-    ["alaska", "AK", "KLEF"],
-    ["hawaii", "HI", "HPR2"],
-    ["guam", "GU", "KPRG"],
-    ["puertoRico", "PR", "WIPR"],
+  assert.deepEqual(
+    await p.locator("[data-key=region] option").allTextContents(),
+    ["All regions", "Northeast", "Midwest", "South", "West"],
+  );
+  assert.equal(await p.locator("[data-key=division] option").count(), 10);
+  assert.equal(await p.locator("[data-do=focus]").count(), 1);
+  await p.selectOption("[data-key=division]", "Pacific");
+  assert.equal(await p.locator("[data-key=region]").inputValue(), "West");
+  assert.equal(await p.locator("[data-key=state] option[value=GU]").count(), 0);
+  assert.equal(await p.locator("[data-key=state] option[value=HI]").count(), 1);
+  await p.selectOption("[data-key=region]", "Northeast");
+  assert.equal(await p.locator("[data-key=division]").inputValue(), "");
+  await p.selectOption("[data-key=division]", "Middle Atlantic");
+  await p.selectOption("[data-key=state]", "NY");
+  await p.fill("#q", "NYC");
+  await p.locator('.school-pin[title^="WQXR"]').waitFor();
+  await p.locator('.school-pin[title^="WKCR"]').waitFor();
+  assert.match(await p.locator("#count").innerText(), /2 stations/);
+  await p.reload();
+  await p.locator('.school-pin[title^="WKCR"]').waitFor();
+  assert.equal(
+    await p.locator("[data-key=division]").inputValue(),
+    "Middle Atlantic",
+  );
+  await click("[data-do=focus]");
+  await go("?when=week&region=Great+Lakes");
+  assert.equal(await p.locator("#q").inputValue(), "Great Lakes");
+  for (const [state, code] of [
+    ["AK", "KLEF"],
+    ["HI", "HPR2"],
+    ["GU", "KPRG"],
+    ["PR", "WIPR"],
   ]) {
-    await p.locator("#map.leaflet-container").waitFor();
-    await click('[data-do=focus][data-id="' + key + '"]');
+    await go("?when=now");
+    await p.selectOption("[data-key=state]", state);
     await p.locator('.mapSchedule [data-id="' + state + '"]').waitFor();
     await click("[data-do=areaWeek]");
     await p.locator(".listing").first().waitFor();
@@ -160,7 +187,8 @@ try {
   await p.locator('.school-pin[title*="San Francisco"]').waitFor();
   assert.ok((await p.locator(".listing .Regional").count()) > 0);
   await go("?when=now");
-  await p.selectOption("[data-key=region]", "Great Lakes");
+  await p.selectOption("[data-key=region]", "Midwest");
+  await p.selectOption("[data-key=division]", "East North Central");
   await click("#local");
   assert.ok(
     (await p.locator(".listing").count()) ===
@@ -256,8 +284,33 @@ try {
   await pacific.close();
   await p.selectOption("[data-key=zone]", "America/Phoenix");
   assert.match(p.url(), /Phoenix/);
+  await click('header a[href="./support.html"]');
+  assert.match(await p.locator("main h1").innerText(), /station you love/);
+  assert.equal(
+    await p
+      .locator(".supportPage a[href*='utm_source=classicalradio']")
+      .count(),
+    2,
+  );
+  await p.evaluate(() =>
+    Object.defineProperty(navigator, "clipboard", {
+      value: {
+        writeText: async (text) => {
+          window.copiedNote = text;
+        },
+      },
+    }),
+  );
+  await click("[data-do=copyNote]");
+  assert.equal(
+    await p.evaluate(() => window.copiedNote),
+    await p.locator("#introNote").textContent(),
+  );
+  await click(".supportPage a[data-nav]");
+  await p.locator("#count").waitFor();
   for (let path of [
     "about.html",
+    "support.html",
     "methodology.html",
     "stations.html",
     "my-radio.html",
@@ -273,6 +326,7 @@ try {
       "grid.html?when=now",
       "stations.html",
       "methodology.html",
+      "support.html",
       "map.html?when=now",
     ]) {
       await go(path);
@@ -288,7 +342,7 @@ try {
     }
   }
   console.log(
-    "30 layout checks, playback with silent fixture, URL, keyboard, calendar, filters, views and persistence passed",
+    "35 layout checks, playback with silent fixture, URL, keyboard, calendar, filters, views and persistence passed",
   );
   assert.deepEqual(errors, []);
   assert.deepEqual(issues, []);

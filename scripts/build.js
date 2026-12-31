@@ -3,6 +3,7 @@ import { build } from "esbuild";
 import { program, relevant } from "./programs.js";
 import { validate } from "./adapters.js";
 import { maintenance } from "./maintenance.js";
+import { geography } from "../src/geography.js";
 const load = (k) => JSON.parse(fs.readFileSync("data/" + k + ".json"));
 const stations = load("stations"),
   sources = load("sources"),
@@ -15,6 +16,12 @@ let latest = 0;
 if (stations.length !== new Set(stations.map((s) => s.id)).size)
   throw Error("Duplicate ID");
 for (const s of stations) {
+  if (s.territory && geography.has(s.state))
+    throw Error("Invalid territory " + s.code);
+  Object.assign(
+    s,
+    s.territory ? { region: null, division: null } : geography.get(s.state),
+  );
   for (let url of [
     s.url,
     s.player,
@@ -31,7 +38,7 @@ for (const s of stations) {
     !s.name ||
     !s.zone ||
     !s.city ||
-    !s.region ||
+    (!s.territory && (!s.region || !s.division)) ||
     !s.country ||
     !s.lat ||
     !s.lng
@@ -110,6 +117,11 @@ fs.writeFileSync(
   JSON.stringify(checks, null, 2) + "\n",
 );
 console.log("Schedule health", JSON.stringify(checks));
+if (checks.coverage.missingMarkets.length)
+  console.warn(
+    "::warning::No upcoming classical listings for " +
+      checks.coverage.missingMarkets.join(", "),
+  );
 if (checks.attention.length)
   console.warn(
     "::warning::Check station schedules for " +
@@ -136,6 +148,7 @@ const pages = {
   "index.html": "Classical Radio Watch · What’s on now",
   "methodology.html": "Coverage & methodology",
   "about.html": "About Classical Radio Watch",
+  "support.html": "Support the guide",
   "stations.html": "Station directory",
   "map.html": "Station map",
   "grid.html": "Program guide",
@@ -146,6 +159,14 @@ for (const [path, title] of Object.entries(pages))
     "dist/" + path,
     fs
       .readFileSync("src/index.html", "utf8")
+      .replace(
+        /(name="description"\s+content="|property="og:description"\s+content=")([^"]*)"/g,
+        (tag, prefix) =>
+          path === "support.html"
+            ? prefix +
+              'Meet George Mount, share the free radio guide and introduce a colleague to Excel training from Stringfest Analytics."'
+            : tag,
+      )
       .replaceAll(
         "@TITLE@",
         title + (path === "index.html" ? "" : " · Classical Radio Watch"),
