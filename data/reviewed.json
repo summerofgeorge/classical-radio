@@ -1,0 +1,15 @@
+{
+ "wpr":{"checked":"2026-12-31","sourcePage":8,"rules":[
+ ["12345","06:00","10:00","Morning Classics with Ezra Wall"],
+ ["12345","10:00","13:00","Midday Classics with Stephanie Elkins"],
+ ["12345","13:00","16:00","Afternoon Classics with Lori Skelton"],
+ ["12345","16:00","19:00","Drivetime Classics with Jason Heilman"],
+ ["6","06:00","09:00","Morning Classics"],
+ ["6","09:00","13:00","Classics By Request with Ruthanne Bessman","2027-07-01","2027-11-30"],
+ ["7","06:00","12:00","Morning Classics"],
+ ["7","12:00","14:00","Wisconsin Classical with Lori Skelton"],
+ ["7","14:00","16:00","Sunday Afternoon Classics & Specials"],
+ ["7","16:00","17:00","From the Top"]]},
+ "wfmt":{"checked":"2026-12-31","rules":[["12345","06:00","10:00","Mornings with Jan Weller"]]},
+ "wrcj":{"checked":"2026-12-31","rules":[["12345","05:00","10:00","The Morning Show with Dave Wagner"]]}
+}

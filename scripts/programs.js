@@ -1,0 +1,324 @@
+// Editorial matches are scoped to the producing service. Generic host credits do not qualify.
+const origins = {
+  wclv: /^Classical Music with (Jacqueline Gerber|Mark Satola|John Mills|Bill O.Connell)$|^Dinner Classics with Bill|^Symphony at Seven with John|^WCLV Sunday Morning|^If It Ain.t Baroque|^Innovations with Mark|^Lunchtime with The Cleveland Orchestra|^The Cleveland Orchestra on the Radio/i,
+  wosa: /^Classical Music with (Christopher Purdy|Jennifer Hambrick)$|^The American Sound$/i,
+  wysu: /^Classical Music with Jenny Tullis$/i,
+  wguc: /^(Mornings with Brian O.Donnell|Middays with Elaine Diehl|Evenings with Megan Lavilla|Cincinnati Spotlight)$/i,
+  wdpr: /^Classical Music with (Larry Coressel|David Crean|Adam Alonzo|Samee Griffith|Aaron Mood)$|^A Little Night Music with Samee|^Live & Local$|^The Intimate Guitar with Jim|^Opera House with Aaron/i,
+  wgte: /^(Morning Classics with Mickey Miller|Afternoon Classics with Brad Cresswell|WGTE in Concert)$/,
+  wqln: /^Classics with Brian Hannah$/i,
+  wned: /^(Mornings with Mark Swarts|Middays with Marty Wimmer|Afternoons with Stratton Rawson|Evenings with Genevieve Randall|Sacred Classics with Ed Simone|Sunday Morning with Ed Simone|Sunday Afternoon with Peter Hall|Saturday with Marty Wimmer|Late Night with Ed. Simone)$/i,
+  wxxi: /^Classical Music with (Mona Seghatoleslami|Brenda Tremblay)$/,
+  wiaa: /^(Morning Medley|Music at Midday|Afternoon Classical|Repose|Music by Request|The Interlochen Collection|New Year.s Eve Beethoven Marathon)$/i,
+  wblv: /^(AM Classical with Norm Kittleson|PM Classical Drive with Matt Sumner|Classical Music with Foley Schuler|Sundays on Blue Lake)$/i,
+  wkar: /^90.5 Classical with (Jody Knol|Jamie Paisley|Linda Kernohan)$/i,
+  wfmt: /^Mornings with Jan Weller$/,
+  wrcj: /^The Morning Show with Dave Wagner$/,
+  wpr: /^(Morning Classics with Ezra Wall|Midday Classics with Stephanie Elkins|Afternoon Classics with Lori Skelton|Drivetime Classics with Jason Heilman|Wisconsin Classical with Lori Skelton)$/,
+  wsmr: /^Classical Overnight$/,
+};
+const apm = "American Public Media",
+  wfmt = "WFMT Radio Network";
+const shows = [
+  [
+    /^Performance Today Weekend/i,
+    "Performance Today Weekend",
+    apm,
+    "Highlights from concerts and conversations with performers.",
+  ],
+  [
+    /^Performance Today\b/i,
+    "Performance Today",
+    apm,
+    "Performances from concert halls and stories behind the music.",
+  ],
+  [
+    /Classical ?24\b|Classical Twenty.?Four/i,
+    "Classical 24",
+    apm,
+    "A nationally distributed classical music service.",
+  ],
+  [
+    /Beethoven (Satellite )?Network/i,
+    "Beethoven Network",
+    wfmt,
+    "Orchestral and chamber repertoire from the WFMT Radio Network.",
+  ],
+  [
+    /^Exploring Music/i,
+    "Exploring Music",
+    wfmt,
+    "Bill McGlaughlin follows a musical theme across a week of programs.",
+  ],
+  [
+    /^Sunday Baroque/i,
+    "Sunday Baroque",
+    "WSHU / Sunday Baroque",
+    "Music of the Baroque and early music eras with Suzanne Bona.",
+  ],
+  [
+    /^((The )?Metropolitan Opera|The Met Opera|The Met Saturday Matinee)/i,
+    "Metropolitan Opera",
+    "Metropolitan Opera",
+    "Opera from the Metropolitan Opera radio network.",
+    "International",
+  ],
+  [/^Symphony ?Cast/i, "SymphonyCast", apm, "Concerts by leading orchestras."],
+  [
+    /^Pipedreams/i,
+    "Pipedreams",
+    apm,
+    "Pipe organs, their players and the buildings they fill.",
+  ],
+  [
+    /^With Heart (and|&) Voice/i,
+    "With Heart and Voice",
+    "WXXI",
+    "Sacred choral and organ music.",
+  ],
+  [
+    /^Harmonia\b/i,
+    "Harmonia",
+    "WFIU",
+    "Music from the Middle Ages through the Baroque.",
+  ],
+  [
+    /^Great Lakes Concerts$/i,
+    "Great Lakes Concerts",
+    "WKAR · Classical IPR · Blue Lake",
+    "Recordings of Michigan orchestras and chamber ensembles.",
+    "Regional",
+  ],
+  [
+    /^The Interlochen Collection$/i,
+    "The Interlochen Collection",
+    "Classical IPR",
+    "Performances from the Interlochen archives.",
+    "Regional",
+  ],
+  [
+    /^From the Top\b/i,
+    "From the Top",
+    "From the Top",
+    "Performances and interviews with young classical musicians.",
+  ],
+  [
+    /^Feminine Fusion/i,
+    "Feminine Fusion",
+    "WCNY",
+    "Women who shape classical music.",
+  ],
+  [
+    /^Concierto/i,
+    "Concierto",
+    "WDAV",
+    "Classical music with a focus on Latin American and Spanish traditions.",
+  ],
+  [
+    /^The Score\b/i,
+    "The Score",
+    "All Classical Radio",
+    "Music composed for film.",
+  ],
+  [
+    /^Early Music Now/i,
+    "Early Music Now",
+    "Early Music Now",
+    "Medieval, Renaissance and Baroque music.",
+  ],
+  [
+    /^Chamber Music Society of Lincoln Center/i,
+    "Chamber Music Society of Lincoln Center",
+    wfmt,
+    "Chamber music from Lincoln Center.",
+  ],
+  [
+    /^(Fiesta!|Fiesta:|Fiesta$)/i,
+    "Fiesta",
+    wfmt,
+    "Latin American concert music.",
+  ],
+  [/^Saturday Cinema/i, "Saturday Cinema", apm, "A tour through film scores."],
+  [
+    /^Composer.?s? Datebook/i,
+    "Composers Datebook",
+    apm,
+    "A short look at a date in music history.",
+  ],
+  [
+    /^The New York Philharmonic This Week|^New York Philharmonic This Week/i,
+    "New York Philharmonic This Week",
+    wfmt,
+    "Concert highlights from New York.",
+  ],
+  [
+    /^Collector.?s.?.? Corner/i,
+    "Collectors’ Corner",
+    wfmt,
+    "Recordings chosen by Henry Fogel.",
+  ],
+];
+const categories = [
+  [
+    "Orchestras",
+    /symphon(y|ies)|orchestra|philharmonic|Great Lakes Concerts|new year.*vienna|MSU in Concert/i,
+  ],
+  [
+    "Concerts",
+    /concert|orchestra|symphon(y|ies)|philharmonic|live & local|performance today|from the top|New Year.*Vienna|Live from|Chamber Music Society|Maine Stage|The Interlochen Collection/i,
+  ],
+  ["Opera", /opera\b|met saturday/i],
+  ["Chamber", /chamber|quartet|great lakes concerts/i],
+  [
+    "Early & Baroque",
+    /baroque|early music|harmonia|millennium of music|bach hour|bach at noon/i,
+  ],
+  [
+    "Sacred",
+    /sacred|with heart (and|&) voice|music of faith|messiah|sing for joy|tabernacle choir/i,
+  ],
+  [
+    "Contemporary",
+    /innovations|new music|living classical|modern classical|new classical tracks|club mod/i,
+  ],
+  [
+    "Interviews & commentary",
+    /exploring music|interview|from the top|a tempo|performance today|face the music|composer.?s? datebook|cincinnati spotlight/i,
+  ],
+];
+const specialty =
+  /classical|classics?|orchestra|symphon|phil[h]?armonic|opera|chamber|choral|baroque|classics|concert|performance today|early music|harmonia|beethoven|bach|with heart|feminine fusion|concierto|pipedreams|WFMT|exploring music|guitar alive|millennium of music|collector.?s|the fugue|music of faith|^from the top|fiesta|music from st|music through the night|the interlochen collection|morning music|afternoon music|new year.*vienna|the score|music and the spoken word|UT concert hall|music in the making/i;
+const exclusions =
+  /jazz|^morning edition|folk|^news |politics|capitol pressroom|^what.s next|city club forum|^marketplace|^florida matters|^the 90-second naturalist|^all things considered|^bbc |^fresh air|^afterglow$|^heart[s]? of space|^high country celtic|^swing |^the retro cocktail hour|^radio deluxe|^the midnight special|^sing out|^world cafe|^the daily$/i;
+export function relevant(s, t) {
+  return (
+    !exclusions.test(t) &&
+    (!s.mixed ||
+      specialty.test(t) ||
+      origins[s.id]?.test(t) ||
+      shows.some((x) => x[0].test(t)))
+  );
+}
+export function program(s, raw) {
+  let label = raw
+    .replace(/\s*\(HD[- ]?2\)/gi, "")
+    .replaceAll("’", "'")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (s.id === "wsmr") label = label.split(/[;,]| \(Met Opera Season/)[0];
+  let match = label.match(/^(.+?)\s+(?:with |w\/\s*)([\p{L} .,‘'’-]{3,54})$/iu);
+  let host = match?.[2] || "",
+    title = match?.[1] || label;
+  if (
+    /^(The Cleveland Orchestra|the Tabernacle Choir|the Rose Ensemble)$/i.test(
+      host,
+    )
+  ) {
+    title = label;
+    host = "";
+  }
+  if (
+    s.id === "wuol" &&
+    /^(Matt Rogers|Daniel Gilliam|Laura Atkinson|Kiana Del|Colleen Wheelahan|Peter van de Graaff)$/.test(
+      label,
+    )
+  ) {
+    host = label;
+    title = "Classical music";
+  }
+  if (
+    s.id === "kqac" &&
+    /^[A-Z]\w+ [A-Z]\w+$/.test(label) &&
+    !/Concert|Brunch|Opera|Score|Music|Oregon|Club/.test(label)
+  ) {
+    host = label;
+    title = "Classical music";
+  }
+  let origin = "Unknown",
+    provider = "",
+    confidence = "Unknown",
+    format = "Unspecified",
+    description = "",
+    evidence = s.schedule,
+    series = "";
+  const known = shows.find((x) => x[0].test(label));
+  if (known) {
+    const [, name, network, summary, kind] = known;
+    origin = kind || "National";
+    provider = network;
+    description = summary;
+    confidence = "Title match";
+    series = name;
+    if (name === "Great Lakes Concerts") {
+      format = "Recorded";
+      evidence = "https://www.wkar.org/show/great-lakes-concerts";
+    }
+    if (name === "Metropolitan Opera")
+      evidence =
+        "https://www.metopera.org/Support/Make-a-Gift/Support-the-Met-Broadcasts/";
+    if (
+      (name === "With Heart and Voice" && s.id === "wxxi") ||
+      (name === "Harmonia" && s.id === "wfiu") ||
+      (name === "Sunday Baroque" && s.id === "wshu") ||
+      (name === "The Score" && s.id === "kqac")
+    ) {
+      origin = "Local";
+      confidence = "Originating station";
+    }
+  } else if (/^(Classical Music with )?Peter van de Graaff$/i.test(label)) {
+    provider = wfmt;
+    origin = "National";
+    confidence = "Likely · network presenter";
+    description =
+      "Likely Beethoven Network. The station credits the presenter only.";
+    evidence = "https://radionetwork.wfmt.com/programs/beethoven-network/";
+  }
+  if (origins[s.id]?.test(label)) {
+    origin = "Local";
+    provider = s.code;
+    confidence = "Station evidence";
+    evidence = s.staff || s.schedule;
+    if (s.id === "wclv" && /Cleveland Orchestra on the Radio/i.test(label)) {
+      description = "Hear the Cleveland Orchestra in WCLV’s concert series.";
+      evidence = "https://www.ideastream.org/wclv/cleveland-orchestra";
+    }
+    if (s.id === "wdpr" && title === "Live & Local") {
+      format = "Recorded";
+      description = "Recorded performances by ensembles in the Dayton area.";
+      evidence = "https://www.discoverclassical.org/program.php?p=livelocal";
+    }
+    if (s.id === "wsmr") evidence = s.schedule;
+  }
+  if (s.id === "ksjn" && /MN Orchestra/.test(title)) {
+    origin = "Regional";
+    provider = "Minnesota Public Radio";
+    confidence = "Station schedule";
+  }
+  if (s.id === "wosa") {
+    if (title === "The American Sound")
+      evidence = "https://www.wosu.org/show/the-american-sound";
+  }
+  if (/Met Opera \//.test(label)) {
+    origin = "Mixed";
+    confidence = "Station schedule";
+  }
+  if (/^(automated|continuous music)$/i.test(label)) format = "Continuous";
+  if (/live hosted|hosted live/i.test(label)) format = "Live host";
+  if (/pre.?recorded/i.test(label)) format = "Recorded";
+  const tags = categories.filter((x) => x[1].test(label)).map((x) => x[0]);
+  if (!tags.length) tags.push("General");
+  const key = series ? series.toLowerCase() : s.id + "-" + label.toLowerCase();
+  return {
+    key,
+    title,
+    host,
+    origin,
+    provider,
+    confidence,
+    format,
+    description,
+    tags,
+    evidence,
+    series,
+  };
+}

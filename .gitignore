@@ -1,0 +1,15 @@
+node_modules/
+*.log
+*.tmp
+.env*
+/probe.js
+/registry.js
+/get-cad.js
+/look.js
+/cadtest.js
+/sift.js
+/test-results/
+/scratch*.js
+/preview/
+
+/scratch*.cjs

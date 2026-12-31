@@ -1,0 +1,232 @@
+{
+  "wclv": {
+    "checked": "2026-12-31T11:41:49.408Z",
+    "audio": false,
+    "issue": "HTTP 502"
+  },
+  "wosa": {
+    "checked": "2026-12-31T11:41:49.413Z",
+    "audio": false,
+    "issue": "HTTP 502"
+  },
+  "wysu": {
+    "checked": "2026-12-31T11:41:49.413Z",
+    "mime": "audio/mpeg",
+    "audio": true
+  },
+  "wguc": {
+    "checked": "2026-12-31T11:41:49.414Z",
+    "audio": false,
+    "issue": "HTTP 502"
+  },
+  "wdpr": {
+    "checked": "2026-12-31T11:41:49.414Z",
+    "mime": "audio/mpeg",
+    "audio": true
+  },
+  "wgte": {
+    "checked": "2026-12-31T11:41:50.559Z",
+    "issue": "Web player only"
+  },
+  "wqln": {
+    "checked": "2026-12-31T11:41:50.559Z",
+    "audio": false,
+    "issue": "HTTP 400"
+  },
+  "wvia": {
+    "checked": "2026-12-31T11:41:50.674Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "wpsu": {
+    "checked": "2026-12-31T11:41:50.730Z",
+    "mime": "audio/mpeg",
+    "audio": true
+  },
+  "wdiy": {
+    "checked": "2026-12-31T11:41:50.766Z",
+    "mime": "audio/mpeg",
+    "audio": true
+  },
+  "wrti": {
+    "checked": "2026-12-31T11:41:50.824Z",
+    "mime": "audio/mpeg",
+    "audio": true
+  },
+  "wiaa": {
+    "checked": "2026-12-31T11:41:51.899Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "wkar": {
+    "checked": "2026-12-31T11:41:52.052Z",
+    "mime": "audio/aac",
+    "audio": true
+  },
+  "wblv": {
+    "checked": "2026-12-31T11:41:52.262Z",
+    "mime": "audio/aac",
+    "audio": true
+  },
+  "wrcj": {
+    "checked": "2026-12-31T11:41:52.342Z",
+    "issue": "Web player only"
+  },
+  "wned": {
+    "checked": "2026-12-31T11:41:52.342Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "wxxi": {
+    "checked": "2026-12-31T11:41:52.850Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "wsqx": {
+    "checked": "2026-12-31T11:41:53.448Z",
+    "mime": "audio/aac",
+    "audio": true
+  },
+  "wbaa": {
+    "checked": "2026-12-31T11:41:53.505Z",
+    "mime": "audio/mpeg",
+    "audio": true
+  },
+  "wfiu": {
+    "checked": "2026-12-31T11:41:53.838Z",
+    "mime": "audio/mpeg",
+    "audio": true
+  },
+  "wnin": {
+    "checked": "2026-12-31T11:41:53.875Z",
+    "audio": false,
+    "issue": "HTTP 502"
+  },
+  "wvik": {
+    "checked": "2026-12-31T11:41:53.878Z",
+    "audio": false,
+    "issue": "HTTP 502"
+  },
+  "wsiu": {
+    "checked": "2026-12-31T11:41:54.836Z",
+    "audio": false,
+    "issue": "HTTP 405"
+  },
+  "wfmt": {
+    "checked": "2026-12-31T11:41:55.014Z",
+    "issue": "Web player only"
+  },
+  "wpr": {
+    "checked": "2026-12-31T11:41:55.014Z",
+    "mime": "audio/mpeg",
+    "audio": true
+  },
+  "ksjn": {
+    "checked": "2026-12-31T11:41:55.047Z",
+    "issue": "Web player only"
+  },
+  "ksui": {
+    "checked": "2026-12-31T11:41:55.047Z",
+    "mime": "audio/mpeg",
+    "audio": true
+  },
+  "wuol": {
+    "checked": "2026-12-31T11:41:55.074Z",
+    "mime": "audio/aac",
+    "audio": true
+  },
+  "wcrb": {
+    "checked": "2026-12-31T11:41:55.283Z",
+    "mime": "audio/aac",
+    "audio": true
+  },
+  "wwfm": {
+    "checked": "2026-12-31T11:41:55.999Z",
+    "mime": "audio/aacp",
+    "audio": true
+  },
+  "wshu": {
+    "checked": "2026-12-31T11:41:56.413Z",
+    "mime": "audio/aac",
+    "audio": true
+  },
+  "wbjc": {
+    "checked": "2026-12-31T11:41:56.457Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "vpr": {
+    "checked": "2026-12-31T11:41:56.539Z",
+    "audio": false,
+    "issue": "HTTP 502"
+  },
+  "mpc": {
+    "checked": "2026-12-31T11:41:56.742Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "wvtf": {
+    "checked": "2026-12-31T11:41:57.388Z",
+    "mime": "audio/mpeg",
+    "audio": true
+  },
+  "wuot": {
+    "checked": "2026-12-31T11:41:57.457Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "wkno": {
+    "checked": "2026-12-31T11:41:57.706Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "wuga": {
+    "checked": "2026-12-31T11:41:57.712Z",
+    "mime": "audio/mpeg",
+    "audio": true
+  },
+  "wsmr": {
+    "checked": "2026-12-31T11:41:57.854Z",
+    "mime": "audio/aac",
+    "audio": true
+  },
+  "wqcs": {
+    "checked": "2026-12-31T11:41:58.534Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "wuft": {
+    "checked": "2026-12-31T11:41:58.548Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "kc": {
+    "checked": "2026-12-31T11:41:58.582Z",
+    "mime": "audio/aac",
+    "audio": true
+  },
+  "kbaq": {
+    "checked": "2026-12-31T11:41:58.871Z",
+    "mime": "audio/aac",
+    "audio": true
+  },
+  "knau": {
+    "checked": "2026-12-31T11:41:59.437Z",
+    "mime": "audio/aac",
+    "audio": true
+  },
+  "jpr": {
+    "checked": "2026-12-31T11:41:59.657Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "kqac": {
+    "checked": "2026-12-31T11:41:59.875Z",
+    "issue": "Web player only"
+  },
+  "hpr2": {
+    "checked": "2026-12-31T11:41:59.875Z",
+    "mime": "audio/mpeg",
+    "audio": true
+  }
+}
