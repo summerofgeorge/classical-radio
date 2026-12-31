@@ -1,4 +1,51 @@
 // Editorial matches are scoped to the producing service. Generic host credits do not qualify.
+const stationCredits = {
+  kpac: {
+    "Classical Connections": [
+      "Barry Brake",
+      "https://www.tpr.org/show/classical-connections",
+      "Hear artists and directors in the studio alongside local performances from San Antonio.",
+    ],
+    "Classics à la Carte": [
+      "James Baker",
+      "https://www.tpr.org/show/classics-a-la-carte",
+      "Friday evening selections requested by Texas Public Radio listeners.",
+    ],
+  },
+  kwmu: {
+    "St. Louis Symphony Orchestra": [
+      "",
+      "https://info.stlpr.org/programs/symphony/",
+      "St. Louis Public Radio’s concert series with the St. Louis Symphony Orchestra.",
+    ],
+  },
+  kanu: {
+    "Classics Live": [
+      "Cordelia Brown",
+      "https://kansaspublicradio.org/show/genres-classics-live",
+      "Performances recorded in Kansas Public Radio’s studios and at venues across the region.",
+    ],
+    "Classics by Request": [
+      "Destiny Ann Mermagen",
+      "https://kansaspublicradio.org/show/classicsbyrequest",
+      "Music requested by the Kansas Public Radio community.",
+    ],
+  },
+  kbsu: {
+    "Boise Philharmonic Showcase": [
+      "Bradley Berg",
+      "https://www.boisestatepublicradio.org/people/bradley-berg",
+      "The Boise Philharmonic on Boise State Public Radio.",
+    ],
+  },
+  wual: {
+    "Classical Music": [
+      "David Duff",
+      "https://www.apr.org/show/classical-music-on-apr",
+      "Alabama Public Radio’s weekday classical program.",
+    ],
+  },
+};
 const origins = {
   kcbx: /^KCBX in Concert$/i,
   khfm: /^(Mornings with Tanya Cole|Mid-Days with Amy O'Brien|Weeknights with David Sinkus|(Saturday Mornings|Sunday Afternoon) with Brent Stevens|The Sacred Hours with Kathlene Ritch|Alexis in the Afternoons with Alexis Corbin)$/,
@@ -63,7 +110,7 @@ const shows = [
     "Performances from concert halls and stories behind the music.",
   ],
   [
-    /Classical ?24\b|Classical Twenty.?Four/i,
+    /Classical[ -]?24\b|Classical Twenty.?Four|^Classical: C24$/i,
     "Classical 24",
     apm,
     "A nationally distributed classical music service.",
@@ -306,6 +353,13 @@ export function program(s, raw) {
       "Likely Beethoven Network. The station credits the presenter only.";
     evidence = "https://radionetwork.wfmt.com/programs/beethoven-network/";
   }
+  const credit = stationCredits[s.id]?.[label];
+  if (Array.isArray(credit)) {
+    [host, evidence, description] = credit;
+    origin = "Local";
+    provider = s.code;
+    confidence = "Station program credit";
+  }
   if (origins[s.id]?.test(label)) {
     origin = "Local";
     provider = s.code;
@@ -410,6 +464,9 @@ export function program(s, raw) {
   if (/live hosted|hosted live/i.test(label)) format = "Live host";
   if (/pre.?recorded/i.test(label)) format = "Recorded";
   const tags = categories.filter((x) => x[1].test(label)).map((x) => x[0]);
+  if (label === "Classical Connections" && s.id === "kpac")
+    tags.push("Interviews & commentary");
+  if (label === "Classics Live" && s.id === "kanu") tags.push("Concerts");
   if (!tags.length) tags.push("General");
   const key = series ? series.toLowerCase() : s.id + "-" + label.toLowerCase();
   return {

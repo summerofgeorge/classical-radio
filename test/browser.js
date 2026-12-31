@@ -99,6 +99,7 @@ try {
     ),
   );
   assert.equal(await p.locator(".listing .Unknown").count(), 0);
+  assert.equal(await p.locator("[data-key=zone]").inputValue(), "");
   await axe("home");
   await p.keyboard.press("Tab");
   assert.ok(
@@ -107,6 +108,11 @@ try {
   await click('[data-do="togglemap"]');
   assert.equal(await p.locator("#map").count(), 0);
   await click('[data-do="togglemap"]');
+  await go("?when=week");
+  await p.locator("#browseSections .jump").last().click();
+  assert.ok(await p.locator(".sectionBanner").first().isVisible());
+  await click("[data-do=backlist]");
+  await click("#browseSections .jump");
   await go("?when=week&q=KDFC");
   await p.locator('.school-pin[title*="San Francisco"]').waitFor();
   assert.ok((await p.locator(".listing .Regional").count()) > 0);
@@ -119,6 +125,7 @@ try {
   );
   let shared = p.url();
   assert.ok(shared.includes("origin=Local"));
+  assert.ok(!new URL(shared).searchParams.has("zone"));
   await p.reload();
   await p.locator("#local").waitFor();
   assert.ok(await p.isChecked("#local"));
@@ -197,6 +204,13 @@ try {
       .then((x) => x.slice(0, 11) + "06:00"),
   );
   await p.locator("#custom").blur();
+  const customLink = p.url();
+  assert.ok(new URL(customLink).searchParams.has("instant"));
+  const pacific = await browser.newPage({ timezoneId: "America/Los_Angeles" });
+  await pacific.goto(customLink);
+  assert.match(await pacific.locator("#custom").inputValue(), /T03:00$/);
+  assert.equal(await pacific.locator("[data-key=zone]").inputValue(), "");
+  await pacific.close();
   await p.selectOption("[data-key=zone]", "America/Phoenix");
   assert.match(p.url(), /Phoenix/);
   for (let path of [

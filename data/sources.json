@@ -32472,5 +32472,10422 @@
       ]
     ],
     "verified": "2026-12-31"
+  },
+  "kpac": {
+    "rows": [
+      [
+        1798610400000,
+        1798657200000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798657200000,
+        1798664400000,
+        "Classical Connections",
+        "Dated"
+      ],
+      [
+        1798664400000,
+        1798696800000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798696800000,
+        1798743600000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798743600000,
+        1798750800000,
+        "Classical Connections",
+        "Dated"
+      ],
+      [
+        1798750800000,
+        1798783200000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798783200000,
+        1798819200000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798819200000,
+        1798826340000,
+        "New Year's Day from Vienna",
+        "Special"
+      ],
+      [
+        1798826340000,
+        1798830000000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798830000000,
+        1798837200000,
+        "Classical Connections",
+        "Dated"
+      ],
+      [
+        1798837200000,
+        1798851600000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798851600000,
+        1798858800000,
+        "Classics à la Carte",
+        "Dated"
+      ],
+      [
+        1798858800000,
+        1798869600000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798869600000,
+        1798902000000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798902000000,
+        1798905600000,
+        "From the Top",
+        "Dated"
+      ],
+      [
+        1798905600000,
+        1798938000000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798938000000,
+        1798945200000,
+        "Performance Saturday",
+        "Dated"
+      ],
+      [
+        1798945200000,
+        1798948800000,
+        "From the Top",
+        "Dated"
+      ],
+      [
+        1798948800000,
+        1798956000000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798956000000,
+        1798992000000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798992000000,
+        1798999200000,
+        "Sunday Baroque",
+        "Dated"
+      ],
+      [
+        1798999200000,
+        1799024400000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799024400000,
+        1799031600000,
+        "Concierto",
+        "Dated"
+      ],
+      [
+        1799031600000,
+        1799035200000,
+        "Classical Guitar Alive",
+        "Dated"
+      ],
+      [
+        1799035200000,
+        1799038800000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799038800000,
+        1799040600000,
+        "Fronteras",
+        "Dated"
+      ],
+      [
+        1799040600000,
+        1799042400000,
+        "Texas Matters",
+        "Dated"
+      ],
+      [
+        1799042400000,
+        1799089200000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799089200000,
+        1799096400000,
+        "Classical Connections",
+        "Dated"
+      ],
+      [
+        1799096400000,
+        1799128800000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799128800000,
+        1799175600000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799175600000,
+        1799182800000,
+        "Classical Connections",
+        "Dated"
+      ],
+      [
+        1799182800000,
+        1799215200000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799215200000,
+        1799262000000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799262000000,
+        1799269200000,
+        "Classical Connections",
+        "Dated"
+      ],
+      [
+        1799269200000,
+        1799301600000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799301600000,
+        1799348400000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799348400000,
+        1799355600000,
+        "Classical Connections",
+        "Dated"
+      ],
+      [
+        1799355600000,
+        1799388000000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799388000000,
+        1799434800000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799434800000,
+        1799442000000,
+        "Classical Connections",
+        "Dated"
+      ],
+      [
+        1799442000000,
+        1799456400000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799456400000,
+        1799463600000,
+        "Classics à la Carte",
+        "Dated"
+      ],
+      [
+        1799463600000,
+        1799474400000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799474400000,
+        1799506800000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799506800000,
+        1799510400000,
+        "From the Top",
+        "Dated"
+      ],
+      [
+        1799510400000,
+        1799542800000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799542800000,
+        1799550000000,
+        "Performance Saturday",
+        "Dated"
+      ],
+      [
+        1799550000000,
+        1799553600000,
+        "From the Top",
+        "Dated"
+      ],
+      [
+        1799553600000,
+        1799560800000,
+        "Classical Music",
+        "Dated"
+      ]
+    ],
+    "verified": "2026-12-31T12:20:13.503Z"
+  },
+  "kufm": {
+    "rows": [
+      [
+        1798614000000,
+        1798619400000,
+        "Tuesday Freeforms",
+        "Dated"
+      ],
+      [
+        1798619400000,
+        1798632000000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798632000000,
+        1798639200000,
+        "NPR Morning Edition",
+        "Special"
+      ],
+      [
+        1798639200000,
+        1798646400000,
+        "Morning Edition and Montana News",
+        "Dated"
+      ],
+      [
+        1798646400000,
+        1798653420000,
+        "Morning Classics",
+        "Special"
+      ],
+      [
+        1798653420000,
+        1798653480000,
+        "Performing Arts Calendar",
+        "Special"
+      ],
+      [
+        1798653480000,
+        1798653600000,
+        "Morning Classics",
+        "Special"
+      ],
+      [
+        1798653600000,
+        1798659000000,
+        "Wednesday Freeforms",
+        "Dated"
+      ],
+      [
+        1798659000000,
+        1798660620000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798660620000,
+        1798660800000,
+        "Chrysti the Wordsmith",
+        "Dated"
+      ],
+      [
+        1798660800000,
+        1798664400000,
+        "Here & Now",
+        "Dated"
+      ],
+      [
+        1798664400000,
+        1798671600000,
+        "Performance Today",
+        "Special"
+      ],
+      [
+        1798671600000,
+        1798675020000,
+        "Pea Green Boat",
+        "Dated"
+      ],
+      [
+        1798675020000,
+        1798675200000,
+        "Bird Note",
+        "Dated"
+      ],
+      [
+        1798675200000,
+        1798682400000,
+        "All Things Considered and Montana News",
+        "Special"
+      ],
+      [
+        1798682400000,
+        1798686000000,
+        "TED Radio Hour",
+        "Dated"
+      ],
+      [
+        1798686000000,
+        1798693200000,
+        "What I Like About Jazz",
+        "Special"
+      ],
+      [
+        1798693200000,
+        1798696800000,
+        "Jazz Night in America",
+        "Dated"
+      ],
+      [
+        1798696800000,
+        1798700400000,
+        "Afropop Worldwide",
+        "Dated"
+      ],
+      [
+        1798700400000,
+        1798705800000,
+        "Wednesday Freeforms",
+        "Dated"
+      ],
+      [
+        1798705800000,
+        1798718400000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798718400000,
+        1798725600000,
+        "NPR Morning Edition",
+        "Special"
+      ],
+      [
+        1798725600000,
+        1798732800000,
+        "Morning Edition and Montana News",
+        "Dated"
+      ],
+      [
+        1798732800000,
+        1798740000000,
+        "Morning Classics",
+        "Special"
+      ],
+      [
+        1798740000000,
+        1798745400000,
+        "Thursday Freeforms",
+        "Dated"
+      ],
+      [
+        1798745400000,
+        1798747020000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798747020000,
+        1798747200000,
+        "Chrysti the Wordsmith",
+        "Dated"
+      ],
+      [
+        1798747200000,
+        1798750800000,
+        "Here & Now",
+        "Dated"
+      ],
+      [
+        1798750800000,
+        1798758000000,
+        "Jazz Sessions",
+        "Dated"
+      ],
+      [
+        1798758000000,
+        1798761420000,
+        "Pea Green Boat",
+        "Dated"
+      ],
+      [
+        1798761420000,
+        1798761600000,
+        "Bird Note",
+        "Dated"
+      ],
+      [
+        1798761600000,
+        1798768800000,
+        "All Things Considered and Montana News",
+        "Special"
+      ],
+      [
+        1798768800000,
+        1798770600000,
+        "The Write Question",
+        "Dated"
+      ],
+      [
+        1798770600000,
+        1798772400000,
+        "A New Angle",
+        "Dated"
+      ],
+      [
+        1798772400000,
+        1798776000000,
+        "The Chamber Music Society of Lincoln Center",
+        "Special"
+      ],
+      [
+        1798776000000,
+        1798779600000,
+        "Blue Green Crossing",
+        "Dated"
+      ],
+      [
+        1798779600000,
+        1798786800000,
+        "Night Flight",
+        "Dated"
+      ],
+      [
+        1798786800000,
+        1798792200000,
+        "Thursday Freeforms",
+        "Dated"
+      ],
+      [
+        1798792200000,
+        1798804800000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798804800000,
+        1798812000000,
+        "NPR Morning Edition",
+        "Special"
+      ],
+      [
+        1798812000000,
+        1798819200000,
+        "Morning Edition and Montana News",
+        "Dated"
+      ],
+      [
+        1798819200000,
+        1798826400000,
+        "Morning Classics",
+        "Special"
+      ],
+      [
+        1798826400000,
+        1798831800000,
+        "Friday Freeforms",
+        "Dated"
+      ],
+      [
+        1798831800000,
+        1798833420000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798833420000,
+        1798833600000,
+        "Chrysti the Wordsmith",
+        "Dated"
+      ],
+      [
+        1798833600000,
+        1798837200000,
+        "Here & Now",
+        "Dated"
+      ],
+      [
+        1798837200000,
+        1798844400000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798844400000,
+        1798847820000,
+        "Pea Green Boat",
+        "Dated"
+      ],
+      [
+        1798847820000,
+        1798848000000,
+        "Bird Note",
+        "Dated"
+      ],
+      [
+        1798848000000,
+        1798855200000,
+        "All Things Considered and Montana News",
+        "Special"
+      ],
+      [
+        1798855200000,
+        1798858800000,
+        "Friday Music Specials",
+        "Dated"
+      ],
+      [
+        1798858800000,
+        1798866000000,
+        "Pazz and Jop",
+        "Special"
+      ],
+      [
+        1798866000000,
+        1798873200000,
+        "Muse's Jukebox",
+        "Dated"
+      ],
+      [
+        1798873200000,
+        1798878600000,
+        "Friday Freeforms",
+        "Dated"
+      ],
+      [
+        1798878600000,
+        1798891200000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798891200000,
+        1798894800000,
+        "Documentary Special",
+        "Special"
+      ],
+      [
+        1798894800000,
+        1798902000000,
+        "Weekend Edition Saturday",
+        "Special"
+      ],
+      [
+        1798902000000,
+        1798907400000,
+        "Children's Corner",
+        "Special"
+      ],
+      [
+        1798907400000,
+        1798908300000,
+        "Climate news",
+        "Special"
+      ],
+      [
+        1798908300000,
+        1798909200000,
+        "Campaign Beat",
+        "Dated"
+      ],
+      [
+        1798909200000,
+        1798912800000,
+        "Weekend Edition Saturday",
+        "Dated"
+      ],
+      [
+        1798912800000,
+        1798916400000,
+        "Wait Wait... Don't Tell Me!",
+        "Special"
+      ],
+      [
+        1798916400000,
+        1798920000000,
+        "This American Life",
+        "Special"
+      ],
+      [
+        1798920000000,
+        1798923600000,
+        "On the Media",
+        "Dated"
+      ],
+      [
+        1798923600000,
+        1798927200000,
+        "Classical Guitar Alive",
+        "Dated"
+      ],
+      [
+        1798927200000,
+        1798930800000,
+        "Chamber Music Festivals",
+        "Dated"
+      ],
+      [
+        1798930800000,
+        1798932600000,
+        "Living on Earth",
+        "Special"
+      ],
+      [
+        1798932600000,
+        1798934400000,
+        "The Climate Question",
+        "Special"
+      ],
+      [
+        1798934400000,
+        1798937940000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798938000000,
+        1798941600000,
+        "In Motion",
+        "Special"
+      ],
+      [
+        1798941600000,
+        1798948800000,
+        "Night In Night Out",
+        "Dated"
+      ],
+      [
+        1798948800000,
+        1798952400000,
+        "INDIGEFI",
+        "Dated"
+      ],
+      [
+        1798952400000,
+        1798959600000,
+        "City Lights",
+        "Dated"
+      ],
+      [
+        1798959600000,
+        1798966800000,
+        "Pazz and Jop",
+        "Dated"
+      ],
+      [
+        1798966800000,
+        1798977600000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798977600000,
+        1798979400000,
+        "A New Angle",
+        "Dated"
+      ],
+      [
+        1798979400000,
+        1798981200000,
+        "The Write Question",
+        "Dated"
+      ],
+      [
+        1798981200000,
+        1798988400000,
+        "Weekend Edition Sunday",
+        "Dated"
+      ],
+      [
+        1798988400000,
+        1798995600000,
+        "Sunday Baroque",
+        "Special"
+      ],
+      [
+        1798995600000,
+        1798999200000,
+        "Weekend Edition Sunday",
+        "Dated"
+      ],
+      [
+        1798999200000,
+        1799002800000,
+        "Hidden Brain",
+        "Dated"
+      ],
+      [
+        1799002800000,
+        1799006400000,
+        "The Splendid Table",
+        "Special"
+      ],
+      [
+        1799006400000,
+        1799010000000,
+        "Climate One",
+        "Special"
+      ],
+      [
+        1799010000000,
+        1799017200000,
+        "Dimensions in Jazz",
+        "Dated"
+      ],
+      [
+        1799017200000,
+        1799020800000,
+        "Documentary Special",
+        "Special"
+      ],
+      [
+        1799020800000,
+        1799024340000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799024400000,
+        1799031600000,
+        "Sunday Symphony",
+        "Special"
+      ],
+      [
+        1799031600000,
+        1799038800000,
+        "Blues on the Move",
+        "Special"
+      ],
+      [
+        1799038800000,
+        1799042400000,
+        "Radios Appear",
+        "Special"
+      ],
+      [
+        1799042400000,
+        1799046000000,
+        "Into the Groove",
+        "Special"
+      ],
+      [
+        1799046000000,
+        1799053200000,
+        "The Midnight Special",
+        "Special"
+      ],
+      [
+        1799053200000,
+        1799064000000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799064000000,
+        1799071200000,
+        "NPR Morning Edition",
+        "Special"
+      ],
+      [
+        1799071200000,
+        1799078400000,
+        "Morning Edition and Montana News",
+        "Dated"
+      ],
+      [
+        1799078400000,
+        1799085600000,
+        "Morning Classics",
+        "Special"
+      ],
+      [
+        1799085600000,
+        1799091000000,
+        "Monday Freeforms",
+        "Dated"
+      ],
+      [
+        1799091000000,
+        1799092620000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799092620000,
+        1799092800000,
+        "Chrysti the Wordsmith",
+        "Dated"
+      ],
+      [
+        1799092800000,
+        1799096400000,
+        "Here & Now",
+        "Dated"
+      ],
+      [
+        1799096400000,
+        1799103600000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799103600000,
+        1799107020000,
+        "Pea Green Boat",
+        "Dated"
+      ],
+      [
+        1799107020000,
+        1799107200000,
+        "Bird Note",
+        "Dated"
+      ],
+      [
+        1799107200000,
+        1799114400000,
+        "All Things Considered and Montana News",
+        "Special"
+      ],
+      [
+        1799114400000,
+        1799117940000,
+        "The Moth Radio Hour",
+        "Dated"
+      ],
+      [
+        1799118000000,
+        1799121600000,
+        "World Bridges",
+        "Special"
+      ],
+      [
+        1799121600000,
+        1799125200000,
+        "Music Special - Women hosts",
+        "Dated"
+      ],
+      [
+        1799125200000,
+        1799132400000,
+        "American Routes",
+        "Special"
+      ],
+      [
+        1799132400000,
+        1799137800000,
+        "Monday Freeforms",
+        "Dated"
+      ],
+      [
+        1799137800000,
+        1799150400000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799150400000,
+        1799157600000,
+        "NPR Morning Edition",
+        "Special"
+      ],
+      [
+        1799157600000,
+        1799164800000,
+        "Morning Edition and Montana News",
+        "Dated"
+      ],
+      [
+        1799164800000,
+        1799172000000,
+        "Morning Classics",
+        "Special"
+      ],
+      [
+        1799172000000,
+        1799177400000,
+        "Tuesday Freeforms",
+        "Dated"
+      ],
+      [
+        1799177400000,
+        1799179020000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799179020000,
+        1799179200000,
+        "Chrysti the Wordsmith",
+        "Dated"
+      ],
+      [
+        1799179200000,
+        1799182800000,
+        "Here & Now",
+        "Dated"
+      ],
+      [
+        1799182800000,
+        1799190000000,
+        "The Folk Show",
+        "Dated"
+      ],
+      [
+        1799190000000,
+        1799193420000,
+        "Pea Green Boat",
+        "Dated"
+      ],
+      [
+        1799193420000,
+        1799193600000,
+        "Bird Note",
+        "Dated"
+      ],
+      [
+        1799193600000,
+        1799200800000,
+        "All Things Considered and Montana News",
+        "Special"
+      ],
+      [
+        1799200800000,
+        1799204400000,
+        "Musicians' Spotlight",
+        "Dated"
+      ],
+      [
+        1799204400000,
+        1799211600000,
+        "Get to That",
+        "Special"
+      ],
+      [
+        1799211600000,
+        1799218800000,
+        "Night Train",
+        "Dated"
+      ],
+      [
+        1799218800000,
+        1799224200000,
+        "Tuesday Freeforms",
+        "Dated"
+      ],
+      [
+        1799224200000,
+        1799236800000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799236800000,
+        1799244000000,
+        "NPR Morning Edition",
+        "Special"
+      ],
+      [
+        1799244000000,
+        1799251200000,
+        "Morning Edition and Montana News",
+        "Dated"
+      ],
+      [
+        1799251200000,
+        1799258220000,
+        "Morning Classics",
+        "Special"
+      ],
+      [
+        1799258220000,
+        1799258280000,
+        "Performing Arts Calendar",
+        "Special"
+      ],
+      [
+        1799258280000,
+        1799258400000,
+        "Morning Classics",
+        "Special"
+      ],
+      [
+        1799258400000,
+        1799263800000,
+        "Wednesday Freeforms",
+        "Dated"
+      ],
+      [
+        1799263800000,
+        1799265420000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799265420000,
+        1799265600000,
+        "Chrysti the Wordsmith",
+        "Dated"
+      ],
+      [
+        1799265600000,
+        1799269200000,
+        "Here & Now",
+        "Dated"
+      ],
+      [
+        1799269200000,
+        1799276400000,
+        "Performance Today",
+        "Special"
+      ],
+      [
+        1799276400000,
+        1799279820000,
+        "Pea Green Boat",
+        "Dated"
+      ],
+      [
+        1799279820000,
+        1799280000000,
+        "Bird Note",
+        "Dated"
+      ],
+      [
+        1799280000000,
+        1799287200000,
+        "All Things Considered and Montana News",
+        "Special"
+      ],
+      [
+        1799287200000,
+        1799290800000,
+        "TED Radio Hour",
+        "Dated"
+      ],
+      [
+        1799290800000,
+        1799298000000,
+        "What I Like About Jazz",
+        "Special"
+      ],
+      [
+        1799298000000,
+        1799301600000,
+        "Jazz Night in America",
+        "Dated"
+      ],
+      [
+        1799301600000,
+        1799305200000,
+        "Afropop Worldwide",
+        "Dated"
+      ],
+      [
+        1799305200000,
+        1799310600000,
+        "Wednesday Freeforms",
+        "Dated"
+      ],
+      [
+        1799310600000,
+        1799323200000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799323200000,
+        1799330400000,
+        "NPR Morning Edition",
+        "Special"
+      ],
+      [
+        1799330400000,
+        1799337600000,
+        "Morning Edition and Montana News",
+        "Dated"
+      ],
+      [
+        1799337600000,
+        1799344800000,
+        "Morning Classics",
+        "Special"
+      ],
+      [
+        1799344800000,
+        1799350200000,
+        "Thursday Freeforms",
+        "Dated"
+      ],
+      [
+        1799350200000,
+        1799351820000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799351820000,
+        1799352000000,
+        "Chrysti the Wordsmith",
+        "Dated"
+      ],
+      [
+        1799352000000,
+        1799355600000,
+        "Here & Now",
+        "Dated"
+      ],
+      [
+        1799355600000,
+        1799362800000,
+        "Jazz Sessions",
+        "Dated"
+      ],
+      [
+        1799362800000,
+        1799366220000,
+        "Pea Green Boat",
+        "Dated"
+      ],
+      [
+        1799366220000,
+        1799366400000,
+        "Bird Note",
+        "Dated"
+      ],
+      [
+        1799366400000,
+        1799373600000,
+        "All Things Considered and Montana News",
+        "Special"
+      ],
+      [
+        1799373600000,
+        1799375400000,
+        "The Write Question",
+        "Dated"
+      ],
+      [
+        1799375400000,
+        1799377200000,
+        "A New Angle",
+        "Dated"
+      ],
+      [
+        1799377200000,
+        1799380800000,
+        "The Chamber Music Society of Lincoln Center",
+        "Special"
+      ],
+      [
+        1799380800000,
+        1799384400000,
+        "Blue Green Crossing",
+        "Dated"
+      ],
+      [
+        1799384400000,
+        1799391600000,
+        "Night Flight",
+        "Dated"
+      ],
+      [
+        1799391600000,
+        1799397000000,
+        "Thursday Freeforms",
+        "Dated"
+      ],
+      [
+        1799397000000,
+        1799409600000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799409600000,
+        1799416800000,
+        "NPR Morning Edition",
+        "Special"
+      ],
+      [
+        1799416800000,
+        1799424000000,
+        "Morning Edition and Montana News",
+        "Dated"
+      ],
+      [
+        1799424000000,
+        1799431200000,
+        "Morning Classics",
+        "Special"
+      ],
+      [
+        1799431200000,
+        1799436600000,
+        "Friday Freeforms",
+        "Dated"
+      ],
+      [
+        1799436600000,
+        1799438220000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799438220000,
+        1799438400000,
+        "Chrysti the Wordsmith",
+        "Dated"
+      ],
+      [
+        1799438400000,
+        1799442000000,
+        "Here & Now",
+        "Dated"
+      ],
+      [
+        1799442000000,
+        1799449200000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799449200000,
+        1799452620000,
+        "Pea Green Boat",
+        "Dated"
+      ],
+      [
+        1799452620000,
+        1799452800000,
+        "Bird Note",
+        "Dated"
+      ],
+      [
+        1799452800000,
+        1799460000000,
+        "All Things Considered and Montana News",
+        "Special"
+      ],
+      [
+        1799460000000,
+        1799463600000,
+        "Friday Music Specials",
+        "Dated"
+      ],
+      [
+        1799463600000,
+        1799470800000,
+        "Pazz and Jop",
+        "Special"
+      ],
+      [
+        1799470800000,
+        1799478000000,
+        "Muse's Jukebox",
+        "Dated"
+      ],
+      [
+        1799478000000,
+        1799483400000,
+        "Friday Freeforms",
+        "Dated"
+      ],
+      [
+        1799483400000,
+        1799496000000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799496000000,
+        1799499600000,
+        "Documentary Special",
+        "Special"
+      ],
+      [
+        1799499600000,
+        1799506800000,
+        "Weekend Edition Saturday",
+        "Special"
+      ],
+      [
+        1799506800000,
+        1799512200000,
+        "Children's Corner",
+        "Special"
+      ],
+      [
+        1799512200000,
+        1799513100000,
+        "Climate news",
+        "Special"
+      ],
+      [
+        1799513100000,
+        1799514000000,
+        "Campaign Beat",
+        "Dated"
+      ],
+      [
+        1799514000000,
+        1799517600000,
+        "Weekend Edition Saturday",
+        "Dated"
+      ],
+      [
+        1799517600000,
+        1799521200000,
+        "Wait Wait... Don't Tell Me!",
+        "Special"
+      ],
+      [
+        1799521200000,
+        1799524800000,
+        "This American Life",
+        "Special"
+      ],
+      [
+        1799524800000,
+        1799528400000,
+        "On the Media",
+        "Dated"
+      ],
+      [
+        1799528400000,
+        1799532000000,
+        "Classical Guitar Alive",
+        "Dated"
+      ],
+      [
+        1799532000000,
+        1799535600000,
+        "Chamber Music Festivals",
+        "Dated"
+      ],
+      [
+        1799535600000,
+        1799537400000,
+        "Living on Earth",
+        "Special"
+      ],
+      [
+        1799537400000,
+        1799539200000,
+        "The Climate Question",
+        "Special"
+      ],
+      [
+        1799539200000,
+        1799542740000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799542800000,
+        1799546400000,
+        "In Motion",
+        "Special"
+      ],
+      [
+        1799546400000,
+        1799553600000,
+        "Night In Night Out",
+        "Dated"
+      ],
+      [
+        1799553600000,
+        1799557200000,
+        "INDIGEFI",
+        "Dated"
+      ],
+      [
+        1799557200000,
+        1799564400000,
+        "City Lights",
+        "Dated"
+      ]
+    ],
+    "verified": "2026-12-31T12:20:14.841Z"
+  },
+  "kwmu": {
+    "rows": [
+      [
+        1798610400000,
+        1798628400000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798628400000,
+        1798642800000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798642800000,
+        1798650000000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1798650000000,
+        1798653600000,
+        "Here & Now",
+        "Dated"
+      ],
+      [
+        1798653600000,
+        1798657200000,
+        "Here & Now",
+        "Dated"
+      ],
+      [
+        1798657200000,
+        1798660800000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798660800000,
+        1798664400000,
+        "The World",
+        "Dated"
+      ],
+      [
+        1798664400000,
+        1798675200000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798675200000,
+        1798677000000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1798677000000,
+        1798678800000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1798678800000,
+        1798682400000,
+        "As it Happens",
+        "Dated"
+      ],
+      [
+        1798682400000,
+        1798686000000,
+        "Snap Judgment",
+        "Dated"
+      ],
+      [
+        1798686000000,
+        1798689600000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798689600000,
+        1798696800000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798696800000,
+        1798714800000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798714800000,
+        1798729200000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798729200000,
+        1798736400000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1798736400000,
+        1798740000000,
+        "Here & Now",
+        "Dated"
+      ],
+      [
+        1798740000000,
+        1798743600000,
+        "Here & Now",
+        "Dated"
+      ],
+      [
+        1798743600000,
+        1798747200000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798747200000,
+        1798750800000,
+        "The World",
+        "Dated"
+      ],
+      [
+        1798750800000,
+        1798761600000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798761600000,
+        1798763400000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1798763400000,
+        1798765200000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1798765200000,
+        1798772400000,
+        "St. Louis Symphony Orchestra: New Year's Eve Celebration",
+        "Special"
+      ],
+      [
+        1798772400000,
+        1798783200000,
+        "Toast of the Nation 2026/2027",
+        "Special"
+      ],
+      [
+        1798783200000,
+        1798801200000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798801200000,
+        1798815600000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798815600000,
+        1798819200000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1798819200000,
+        1798826400000,
+        "New Year’s Day From Vienna 2027",
+        "Special"
+      ],
+      [
+        1798826400000,
+        1798830000000,
+        "Here & Now",
+        "Dated"
+      ],
+      [
+        1798830000000,
+        1798837200000,
+        "Science Friday",
+        "Dated"
+      ],
+      [
+        1798837200000,
+        1798848000000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798848000000,
+        1798849800000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1798849800000,
+        1798851600000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1798851600000,
+        1798855200000,
+        "BBC Correspondents Look Ahead to 2027",
+        "Dated"
+      ],
+      [
+        1798855200000,
+        1798869600000,
+        "JazzWorks",
+        "Dated"
+      ],
+      [
+        1798869600000,
+        1798891200000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798891200000,
+        1798894800000,
+        "The New Yorker Radio Hour",
+        "Dated"
+      ],
+      [
+        1798894800000,
+        1798905600000,
+        "Weekend Edition Saturday",
+        "Dated"
+      ],
+      [
+        1798905600000,
+        1798909200000,
+        "Wait Wait... Don't Tell Me!",
+        "Dated"
+      ],
+      [
+        1798912800000,
+        1798916400000,
+        "Snap Judgment",
+        "Dated"
+      ],
+      [
+        1798916400000,
+        1798920000000,
+        "The Moth Radio Hour",
+        "Dated"
+      ],
+      [
+        1798920000000,
+        1798923600000,
+        "It's Been a Minute",
+        "Dated"
+      ],
+      [
+        1798923600000,
+        1798927200000,
+        "On the Media",
+        "Dated"
+      ],
+      [
+        1798927200000,
+        1798930800000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798930800000,
+        1798934400000,
+        "Code Switch & Life Kit",
+        "Dated"
+      ],
+      [
+        1798934400000,
+        1798938000000,
+        "Tiny Desk Radio",
+        "Dated"
+      ],
+      [
+        1798938000000,
+        1798939800000,
+        "All Songs Considered",
+        "Dated"
+      ],
+      [
+        1798939800000,
+        1798947000000,
+        "St. Louis Symphony Orchestra",
+        "Special"
+      ],
+      [
+        1798947000000,
+        1798956000000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798956000000,
+        1798977600000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798977600000,
+        1798981200000,
+        "Not by the Playbook",
+        "Dated"
+      ],
+      [
+        1798981200000,
+        1798992000000,
+        "Weekend Edition Sunday",
+        "Dated"
+      ],
+      [
+        1798992000000,
+        1798995600000,
+        "Wait Wait... Don't Tell Me!",
+        "Dated"
+      ],
+      [
+        1798995600000,
+        1798999200000,
+        "Go Fact Yourself",
+        "Dated"
+      ],
+      [
+        1798999200000,
+        1799002800000,
+        "This American Life",
+        "Dated"
+      ],
+      [
+        1799002800000,
+        1799004600000,
+        "Planet Money",
+        "Dated"
+      ],
+      [
+        1799004600000,
+        1799006400000,
+        "How I Built This",
+        "Dated"
+      ],
+      [
+        1799006400000,
+        1799010000000,
+        "Radiolab",
+        "Dated"
+      ],
+      [
+        1799010000000,
+        1799013600000,
+        "The Middle with Jeremy Hobson",
+        "Dated"
+      ],
+      [
+        1799013600000,
+        1799017200000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799017200000,
+        1799020800000,
+        "The Splendid Table",
+        "Dated"
+      ],
+      [
+        1799020800000,
+        1799024400000,
+        "TED Radio Hour",
+        "Dated"
+      ],
+      [
+        1799024400000,
+        1799028000000,
+        "Tiny Desk Radio",
+        "Dated"
+      ],
+      [
+        1799028000000,
+        1799042400000,
+        "JazzWorks",
+        "Dated"
+      ],
+      [
+        1799042400000,
+        1799060400000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799060400000,
+        1799074800000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799074800000,
+        1799082000000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1799082000000,
+        1799085600000,
+        "Here & Now",
+        "Dated"
+      ],
+      [
+        1799085600000,
+        1799089200000,
+        "St. Louis on the Air",
+        "Dated"
+      ],
+      [
+        1799089200000,
+        1799092800000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799092800000,
+        1799096400000,
+        "The World",
+        "Dated"
+      ],
+      [
+        1799096400000,
+        1799107200000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799107200000,
+        1799109000000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799109000000,
+        1799110800000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799110800000,
+        1799114400000,
+        "St. Louis on the Air",
+        "Dated"
+      ],
+      [
+        1799114400000,
+        1799118000000,
+        "Reveal",
+        "Dated"
+      ],
+      [
+        1799118000000,
+        1799121600000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799121600000,
+        1799128800000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799128800000,
+        1799146800000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799146800000,
+        1799161200000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799161200000,
+        1799168400000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1799168400000,
+        1799172000000,
+        "Here & Now",
+        "Dated"
+      ],
+      [
+        1799172000000,
+        1799175600000,
+        "St. Louis on the Air",
+        "Dated"
+      ],
+      [
+        1799175600000,
+        1799179200000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799179200000,
+        1799182800000,
+        "The World",
+        "Dated"
+      ],
+      [
+        1799182800000,
+        1799193600000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799193600000,
+        1799195400000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799195400000,
+        1799197200000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799197200000,
+        1799200800000,
+        "St. Louis on the Air",
+        "Dated"
+      ],
+      [
+        1799200800000,
+        1799204400000,
+        "This American Life",
+        "Dated"
+      ],
+      [
+        1799204400000,
+        1799208000000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799208000000,
+        1799215200000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799215200000,
+        1799233200000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799233200000,
+        1799247600000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799247600000,
+        1799254800000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1799254800000,
+        1799258400000,
+        "Here & Now",
+        "Dated"
+      ],
+      [
+        1799258400000,
+        1799262000000,
+        "St. Louis on the Air",
+        "Dated"
+      ],
+      [
+        1799262000000,
+        1799265600000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799265600000,
+        1799269200000,
+        "The World",
+        "Dated"
+      ],
+      [
+        1799269200000,
+        1799280000000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799280000000,
+        1799281800000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799281800000,
+        1799283600000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799283600000,
+        1799287200000,
+        "As it Happens",
+        "Special"
+      ],
+      [
+        1799287200000,
+        1799290800000,
+        "Snap Judgment",
+        "Dated"
+      ],
+      [
+        1799290800000,
+        1799294400000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799294400000,
+        1799301600000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799301600000,
+        1799319600000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799319600000,
+        1799334000000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799334000000,
+        1799341200000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1799341200000,
+        1799344800000,
+        "Here & Now",
+        "Dated"
+      ],
+      [
+        1799344800000,
+        1799348400000,
+        "St. Louis on the Air",
+        "Dated"
+      ],
+      [
+        1799348400000,
+        1799352000000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799352000000,
+        1799355600000,
+        "The World",
+        "Dated"
+      ],
+      [
+        1799355600000,
+        1799366400000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799366400000,
+        1799368200000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799368200000,
+        1799370000000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799370000000,
+        1799373600000,
+        "St. Louis on the Air",
+        "Dated"
+      ],
+      [
+        1799373600000,
+        1799377200000,
+        "The Middle with Jeremy Hobson",
+        "Dated"
+      ],
+      [
+        1799377200000,
+        1799380800000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799380800000,
+        1799388000000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799388000000,
+        1799406000000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799406000000,
+        1799420400000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799420400000,
+        1799427600000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1799427600000,
+        1799431200000,
+        "Here & Now",
+        "Dated"
+      ],
+      [
+        1799431200000,
+        1799434800000,
+        "St. Louis on the Air",
+        "Dated"
+      ],
+      [
+        1799434800000,
+        1799442000000,
+        "Science Friday",
+        "Dated"
+      ],
+      [
+        1799442000000,
+        1799452800000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799452800000,
+        1799454600000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799454600000,
+        1799456400000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799456400000,
+        1799460000000,
+        "St. Louis on the Air",
+        "Dated"
+      ],
+      [
+        1799460000000,
+        1799474400000,
+        "JazzWorks",
+        "Dated"
+      ],
+      [
+        1799474400000,
+        1799496000000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799496000000,
+        1799499600000,
+        "The New Yorker Radio Hour",
+        "Dated"
+      ],
+      [
+        1799499600000,
+        1799510400000,
+        "Weekend Edition Saturday",
+        "Dated"
+      ],
+      [
+        1799510400000,
+        1799514000000,
+        "Wait Wait... Don't Tell Me!",
+        "Dated"
+      ],
+      [
+        1799514000000,
+        1799517600000,
+        "Machine Gods",
+        "Special"
+      ],
+      [
+        1799517600000,
+        1799521200000,
+        "Snap Judgment",
+        "Dated"
+      ],
+      [
+        1799521200000,
+        1799524800000,
+        "The Moth Radio Hour",
+        "Dated"
+      ],
+      [
+        1799524800000,
+        1799528400000,
+        "It's Been a Minute",
+        "Dated"
+      ],
+      [
+        1799528400000,
+        1799532000000,
+        "On the Media",
+        "Dated"
+      ],
+      [
+        1799532000000,
+        1799535600000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799535600000,
+        1799539200000,
+        "Code Switch & Life Kit",
+        "Dated"
+      ],
+      [
+        1799539200000,
+        1799542800000,
+        "Tiny Desk Radio",
+        "Dated"
+      ],
+      [
+        1799542800000,
+        1799544600000,
+        "All Songs Considered",
+        "Dated"
+      ],
+      [
+        1799544600000,
+        1799551800000,
+        "St. Louis Symphony Orchestra",
+        "Special"
+      ],
+      [
+        1799551800000,
+        1799560800000,
+        "Classical 24",
+        "Dated"
+      ]
+    ],
+    "verified": "2026-12-31T12:20:16.181Z"
+  },
+  "kbsu": {
+    "rows": [
+      [
+        1798614000000,
+        1798650000000,
+        "Classical: C24",
+        "Dated"
+      ],
+      [
+        1798650000000,
+        1798657200000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798657200000,
+        1798664400000,
+        "Classical: C24",
+        "Dated"
+      ],
+      [
+        1798664400000,
+        1798668000000,
+        "Boise Philharmonic Showcase",
+        "Dated"
+      ],
+      [
+        1798668000000,
+        1798678800000,
+        "Classical: C24",
+        "Dated"
+      ],
+      [
+        1798678800000,
+        1798686000000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1798686000000,
+        1798693200000,
+        "Echoes",
+        "Dated"
+      ],
+      [
+        1798693200000,
+        1798696800000,
+        "e-Town",
+        "Dated"
+      ],
+      [
+        1798696800000,
+        1798700400000,
+        "Beale Street Caravan",
+        "Dated"
+      ],
+      [
+        1798700400000,
+        1798736400000,
+        "Classical: C24",
+        "Dated"
+      ],
+      [
+        1798736400000,
+        1798743600000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798743600000,
+        1798765200000,
+        "Classical: C24",
+        "Dated"
+      ],
+      [
+        1798765200000,
+        1798768800000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1798768800000,
+        1798772400000,
+        "Idaho Music",
+        "Dated"
+      ],
+      [
+        1798772400000,
+        1798779600000,
+        "Echoes",
+        "Dated"
+      ],
+      [
+        1798779600000,
+        1798786800000,
+        "Fluid Drive",
+        "Dated"
+      ],
+      [
+        1798786800000,
+        1798822800000,
+        "Classical: C24",
+        "Dated"
+      ],
+      [
+        1798822800000,
+        1798830000000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798830000000,
+        1798848000000,
+        "Classical: C24",
+        "Dated"
+      ],
+      [
+        1798848000000,
+        1798851600000,
+        "Tiny Desk Radio",
+        "Special"
+      ],
+      [
+        1798851600000,
+        1798858800000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1798858800000,
+        1798866000000,
+        "Echoes",
+        "Dated"
+      ],
+      [
+        1798866000000,
+        1798869600000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1798869600000,
+        1798873200000,
+        "Official Tapes (Dead Air)",
+        "Dated"
+      ],
+      [
+        1798873200000,
+        1798894800000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1798894800000,
+        1798909200000,
+        "Open Range Radio",
+        "Dated"
+      ],
+      [
+        1798909200000,
+        1798923600000,
+        "Private Idaho",
+        "Dated"
+      ],
+      [
+        1798923600000,
+        1798930800000,
+        "Mountain Stage",
+        "Dated"
+      ],
+      [
+        1798930800000,
+        1798938000000,
+        "American Routes",
+        "Dated"
+      ],
+      [
+        1798938000000,
+        1798941600000,
+        "Afropop Worldwide",
+        "Dated"
+      ],
+      [
+        1798941600000,
+        1798945200000,
+        "Jazz Night in America",
+        "Dated"
+      ],
+      [
+        1798945200000,
+        1798952400000,
+        "The Jazz Mission with Sandon Mayhew",
+        "Dated"
+      ],
+      [
+        1798952400000,
+        1798956000000,
+        "Jazz and the American Spirit",
+        "Dated"
+      ],
+      [
+        1798956000000,
+        1798974000000,
+        "Blues Before Sunrise",
+        "Dated"
+      ],
+      [
+        1798974000000,
+        1798984800000,
+        "Classical: C24",
+        "Dated"
+      ],
+      [
+        1798984800000,
+        1798999200000,
+        "Sunday Baroque",
+        "Dated"
+      ],
+      [
+        1798999200000,
+        1799002800000,
+        "Classical: C24",
+        "Dated"
+      ],
+      [
+        1799002800000,
+        1799006400000,
+        "Boise Philharmonic Showcase",
+        "Dated"
+      ],
+      [
+        1799006400000,
+        1799010000000,
+        "From The Top",
+        "Dated"
+      ],
+      [
+        1799010000000,
+        1799024400000,
+        "Sunday Concert Hall",
+        "Dated"
+      ],
+      [
+        1799024400000,
+        1799028000000,
+        "Classical Guitar Alive",
+        "Dated"
+      ],
+      [
+        1799028000000,
+        1799035200000,
+        "Performance Today Weekend",
+        "Dated"
+      ],
+      [
+        1799035200000,
+        1799042400000,
+        "Pipedreams",
+        "Dated"
+      ],
+      [
+        1799042400000,
+        1799045940000,
+        "Classical: C24",
+        "Dated"
+      ],
+      [
+        1799046000000,
+        1799078400000,
+        "Classical: C24",
+        "Dated"
+      ],
+      [
+        1799078400000,
+        1799082000000,
+        "Boise Philharmonic Showcase",
+        "Dated"
+      ],
+      [
+        1799082000000,
+        1799089200000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799089200000,
+        1799110800000,
+        "Classical: C24",
+        "Dated"
+      ],
+      [
+        1799110800000,
+        1799118000000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1799118000000,
+        1799125200000,
+        "Echoes",
+        "Dated"
+      ],
+      [
+        1799125200000,
+        1799128800000,
+        "The Neon Brown Radio Hour",
+        "Dated"
+      ],
+      [
+        1799128800000,
+        1799132400000,
+        "The Many Moods of Ben Vaughn",
+        "Dated"
+      ],
+      [
+        1799132400000,
+        1799168400000,
+        "Classical: C24",
+        "Dated"
+      ],
+      [
+        1799168400000,
+        1799175600000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799175600000,
+        1799197200000,
+        "Classical: C24",
+        "Dated"
+      ],
+      [
+        1799197200000,
+        1799204400000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1799204400000,
+        1799211600000,
+        "Echoes",
+        "Dated"
+      ],
+      [
+        1799211600000,
+        1799218800000,
+        "Hearts of Space",
+        "Dated"
+      ],
+      [
+        1799218800000,
+        1799254800000,
+        "Classical: C24",
+        "Dated"
+      ],
+      [
+        1799254800000,
+        1799262000000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799262000000,
+        1799269200000,
+        "Classical: C24",
+        "Dated"
+      ],
+      [
+        1799269200000,
+        1799272800000,
+        "Boise Philharmonic Showcase",
+        "Dated"
+      ],
+      [
+        1799272800000,
+        1799283600000,
+        "Classical: C24",
+        "Dated"
+      ],
+      [
+        1799283600000,
+        1799290800000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1799290800000,
+        1799298000000,
+        "Echoes",
+        "Dated"
+      ],
+      [
+        1799298000000,
+        1799301600000,
+        "e-Town",
+        "Dated"
+      ],
+      [
+        1799301600000,
+        1799305200000,
+        "Beale Street Caravan",
+        "Dated"
+      ],
+      [
+        1799305200000,
+        1799341200000,
+        "Classical: C24",
+        "Dated"
+      ],
+      [
+        1799341200000,
+        1799348400000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799348400000,
+        1799370000000,
+        "Classical: C24",
+        "Dated"
+      ],
+      [
+        1799370000000,
+        1799373600000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1799373600000,
+        1799377200000,
+        "Idaho Music",
+        "Dated"
+      ],
+      [
+        1799377200000,
+        1799384400000,
+        "Echoes",
+        "Dated"
+      ],
+      [
+        1799384400000,
+        1799391600000,
+        "Fluid Drive",
+        "Dated"
+      ],
+      [
+        1799391600000,
+        1799427600000,
+        "Classical: C24",
+        "Dated"
+      ],
+      [
+        1799427600000,
+        1799434800000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799434800000,
+        1799452800000,
+        "Classical: C24",
+        "Dated"
+      ],
+      [
+        1799452800000,
+        1799456400000,
+        "Tiny Desk Radio",
+        "Special"
+      ],
+      [
+        1799456400000,
+        1799463600000,
+        "World Cafe",
+        "Dated"
+      ],
+      [
+        1799463600000,
+        1799470800000,
+        "Echoes",
+        "Dated"
+      ],
+      [
+        1799470800000,
+        1799474400000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1799474400000,
+        1799478000000,
+        "Official Tapes (Dead Air)",
+        "Dated"
+      ],
+      [
+        1799478000000,
+        1799499600000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1799499600000,
+        1799514000000,
+        "Open Range Radio",
+        "Dated"
+      ],
+      [
+        1799514000000,
+        1799528400000,
+        "Private Idaho",
+        "Dated"
+      ],
+      [
+        1799528400000,
+        1799535600000,
+        "Mountain Stage",
+        "Dated"
+      ],
+      [
+        1799535600000,
+        1799542800000,
+        "American Routes",
+        "Dated"
+      ],
+      [
+        1799542800000,
+        1799546400000,
+        "Afropop Worldwide",
+        "Dated"
+      ],
+      [
+        1799546400000,
+        1799550000000,
+        "Jazz Night in America",
+        "Dated"
+      ],
+      [
+        1799550000000,
+        1799557200000,
+        "The Jazz Mission with Sandon Mayhew",
+        "Dated"
+      ],
+      [
+        1799557200000,
+        1799560800000,
+        "Jazz and the American Spirit",
+        "Dated"
+      ],
+      [
+        1799560800000,
+        1799578800000,
+        "Blues Before Sunrise",
+        "Dated"
+      ]
+    ],
+    "verified": "2026-12-31T12:20:17.482Z"
+  },
+  "kuwy": {
+    "rows": [
+      [
+        1798614000000,
+        1798700340000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798700400000,
+        1798786740000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798786800000,
+        1798873140000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798873200000,
+        1798959540000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798959600000,
+        1798992000000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798992000000,
+        1798995600000,
+        "Open Spaces",
+        "Dated"
+      ],
+      [
+        1798995600000,
+        1799045940000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799046000000,
+        1799132340000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799132400000,
+        1799218740000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799218800000,
+        1799305140000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799305200000,
+        1799391540000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799391600000,
+        1799477940000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799478000000,
+        1799564340000,
+        "Classical 24",
+        "Dated"
+      ]
+    ],
+    "verified": "2026-12-31T12:20:18.795Z"
+  },
+  "kcnv": {
+    "rows": [
+      [
+        1798617600000,
+        1798686000000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798686000000,
+        1798693200000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798693200000,
+        1798700400000,
+        "SymphonyCast",
+        "Dated"
+      ],
+      [
+        1798700400000,
+        1798703940000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798704000000,
+        1798772400000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798772400000,
+        1798779600000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798779600000,
+        1798786800000,
+        "Chicago Symphony Orchestra",
+        "Dated"
+      ],
+      [
+        1798786800000,
+        1798790340000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798790400000,
+        1798858800000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798858800000,
+        1798866000000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798866000000,
+        1798873200000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798873200000,
+        1798876740000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798876800000,
+        1798934400000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798934400000,
+        1798938000000,
+        "From the Top",
+        "Dated"
+      ],
+      [
+        1798938000000,
+        1798945200000,
+        "SymphonyCast",
+        "Dated"
+      ],
+      [
+        1798945200000,
+        1798952400000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798952400000,
+        1798959600000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798959600000,
+        1798963140000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798963200000,
+        1798981200000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798981200000,
+        1799006400000,
+        "Sunday Baroque",
+        "Dated"
+      ],
+      [
+        1799006400000,
+        1799010000000,
+        "From the Top",
+        "Dated"
+      ],
+      [
+        1799010000000,
+        1799020800000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799020800000,
+        1799028000000,
+        "Concierto",
+        "Dated"
+      ],
+      [
+        1799028000000,
+        1799035200000,
+        "Music from the Hearts of Space",
+        "Dated"
+      ],
+      [
+        1799035200000,
+        1799042400000,
+        "Pipedreams",
+        "Dated"
+      ],
+      [
+        1799042400000,
+        1799046000000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799046000000,
+        1799049540000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799049600000,
+        1799118000000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799118000000,
+        1799125200000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799125200000,
+        1799132400000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799132400000,
+        1799135940000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799136000000,
+        1799204400000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799204400000,
+        1799211600000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799211600000,
+        1799218800000,
+        "New York Philharmonic",
+        "Dated"
+      ],
+      [
+        1799218800000,
+        1799222340000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799222400000,
+        1799290800000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799290800000,
+        1799298000000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799298000000,
+        1799305200000,
+        "SymphonyCast",
+        "Dated"
+      ],
+      [
+        1799305200000,
+        1799308740000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799308800000,
+        1799377200000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799377200000,
+        1799384400000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799384400000,
+        1799391600000,
+        "Chicago Symphony Orchestra",
+        "Dated"
+      ],
+      [
+        1799391600000,
+        1799395140000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799395200000,
+        1799463600000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799463600000,
+        1799470800000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799470800000,
+        1799478000000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799478000000,
+        1799481540000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799481600000,
+        1799539200000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799539200000,
+        1799542800000,
+        "From the Top",
+        "Dated"
+      ],
+      [
+        1799542800000,
+        1799550000000,
+        "SymphonyCast",
+        "Dated"
+      ],
+      [
+        1799550000000,
+        1799557200000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799557200000,
+        1799564400000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799564400000,
+        1799567940000,
+        "Classical Music",
+        "Dated"
+      ]
+    ],
+    "verified": "2026-12-31T12:20:20.082Z"
+  },
+  "wual": {
+    "rows": [
+      [
+        1798610400000,
+        1798628400000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798628400000,
+        1798641000000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798641000000,
+        1798642800000,
+        "Simplified",
+        "Special"
+      ],
+      [
+        1798642800000,
+        1798653600000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798653600000,
+        1798657200000,
+        "Something Old Something New",
+        "Dated"
+      ],
+      [
+        1798657200000,
+        1798664400000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798664400000,
+        1798675200000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798675200000,
+        1798677000000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1798677000000,
+        1798678800000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1798678800000,
+        1798682400000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798682400000,
+        1798689600000,
+        "Orchestra Series",
+        "Special"
+      ],
+      [
+        1798689600000,
+        1798696800000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798696800000,
+        1798714800000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798714800000,
+        1798729200000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798729200000,
+        1798740000000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798740000000,
+        1798743600000,
+        "Something Old Something New",
+        "Dated"
+      ],
+      [
+        1798743600000,
+        1798750800000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798750800000,
+        1798761600000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798761600000,
+        1798763400000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1798763400000,
+        1798765200000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1798765200000,
+        1798768800000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798768800000,
+        1798772400000,
+        "Wind & Rhythm",
+        "Dated"
+      ],
+      [
+        1798772400000,
+        1798776000000,
+        "Classical Guitar Alive",
+        "Dated"
+      ],
+      [
+        1798776000000,
+        1798783200000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798783200000,
+        1798801200000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798801200000,
+        1798815600000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798815600000,
+        1798826400000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798826400000,
+        1798830000000,
+        "Something Old Something New",
+        "Dated"
+      ],
+      [
+        1798830000000,
+        1798837200000,
+        "Performance Today",
+        "Special"
+      ],
+      [
+        1798837200000,
+        1798848000000,
+        "All Things Considered",
+        "Special"
+      ],
+      [
+        1798848000000,
+        1798849800000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1798849800000,
+        1798851600000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1798851600000,
+        1798855200000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798855200000,
+        1798862400000,
+        "All Things Acoustic",
+        "Dated"
+      ],
+      [
+        1798862400000,
+        1798869600000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798869600000,
+        1798891200000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798891200000,
+        1798894800000,
+        "On The Media",
+        "Dated"
+      ],
+      [
+        1798894800000,
+        1798905600000,
+        "Weekend Edition Saturday",
+        "Dated"
+      ],
+      [
+        1798905600000,
+        1798907400000,
+        "It's Been a Minute",
+        "Dated"
+      ],
+      [
+        1798907400000,
+        1798909200000,
+        "Wildcard",
+        "Dated"
+      ],
+      [
+        1798909200000,
+        1798912800000,
+        "Wait, Wait, Don't Tell Me",
+        "Dated"
+      ],
+      [
+        1798912800000,
+        1798916400000,
+        "The Splendid Table",
+        "Dated"
+      ],
+      [
+        1798916400000,
+        1798920000000,
+        "Milk Street Radio",
+        "Dated"
+      ],
+      [
+        1798920000000,
+        1798923600000,
+        "This American Life",
+        "Dated"
+      ],
+      [
+        1798923600000,
+        1798927200000,
+        "RadioLab",
+        "Dated"
+      ],
+      [
+        1798927200000,
+        1798930800000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798930800000,
+        1798938000000,
+        "Mountain Stage",
+        "Dated"
+      ],
+      [
+        1798938000000,
+        1798945200000,
+        "Bama Bluegrass",
+        "Dated"
+      ],
+      [
+        1798945200000,
+        1798948800000,
+        "Thacker Mountain Radio Hour",
+        "Dated"
+      ],
+      [
+        1798948800000,
+        1798974000000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1798974000000,
+        1798977600000,
+        "Inside Europe",
+        "Dated"
+      ],
+      [
+        1798977600000,
+        1798981200000,
+        "It's Been a Minute",
+        "Dated"
+      ],
+      [
+        1798981200000,
+        1798992000000,
+        "Weekend Edition Sunday",
+        "Dated"
+      ],
+      [
+        1798992000000,
+        1798995600000,
+        "Coffee & History",
+        "Special"
+      ],
+      [
+        1798995600000,
+        1798999200000,
+        "The Moth Radio Hour",
+        "Dated"
+      ],
+      [
+        1798999200000,
+        1799006400000,
+        "Mountain Stage",
+        "Dated"
+      ],
+      [
+        1799006400000,
+        1799010000000,
+        "Reveal",
+        "Dated"
+      ],
+      [
+        1799010000000,
+        1799013600000,
+        "On The Media",
+        "Dated"
+      ],
+      [
+        1799013600000,
+        1799017200000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799017200000,
+        1799020800000,
+        "Big Band Show from Tuxedo Junction",
+        "Dated"
+      ],
+      [
+        1799020800000,
+        1799028000000,
+        "The Crooners",
+        "Dated"
+      ],
+      [
+        1799028000000,
+        1799035200000,
+        "Block Party Radio",
+        "Dated"
+      ],
+      [
+        1799035200000,
+        1799042400000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799042400000,
+        1799060400000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799060400000,
+        1799074800000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799074800000,
+        1799085600000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799085600000,
+        1799089200000,
+        "Something Old Something New",
+        "Dated"
+      ],
+      [
+        1799089200000,
+        1799096400000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799096400000,
+        1799107200000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799107200000,
+        1799109000000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799109000000,
+        1799110800000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799110800000,
+        1799114400000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799114400000,
+        1799121600000,
+        "New York Philharmonic",
+        "Dated"
+      ],
+      [
+        1799121600000,
+        1799128800000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799128800000,
+        1799146800000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799146800000,
+        1799161200000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799161200000,
+        1799172000000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799172000000,
+        1799175600000,
+        "Something Old Something New",
+        "Dated"
+      ],
+      [
+        1799175600000,
+        1799182800000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799182800000,
+        1799193600000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799193600000,
+        1799195400000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799195400000,
+        1799197200000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799197200000,
+        1799200800000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799200800000,
+        1799208000000,
+        "Chicago Symphony Orchestra",
+        "Dated"
+      ],
+      [
+        1799208000000,
+        1799215200000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799215200000,
+        1799233200000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799233200000,
+        1799245800000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799245800000,
+        1799247600000,
+        "APR Notebook",
+        "Special"
+      ],
+      [
+        1799247600000,
+        1799258400000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799258400000,
+        1799262000000,
+        "Something Old Something New",
+        "Dated"
+      ],
+      [
+        1799262000000,
+        1799269200000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799269200000,
+        1799280000000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799280000000,
+        1799281800000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799281800000,
+        1799283600000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799283600000,
+        1799287200000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799287200000,
+        1799294400000,
+        "Orchestra Series",
+        "Special"
+      ],
+      [
+        1799294400000,
+        1799301600000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799301600000,
+        1799319600000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799319600000,
+        1799334000000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799334000000,
+        1799344800000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799344800000,
+        1799348400000,
+        "Something Old Something New",
+        "Dated"
+      ],
+      [
+        1799348400000,
+        1799355600000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799355600000,
+        1799366400000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799366400000,
+        1799368200000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799368200000,
+        1799370000000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799370000000,
+        1799373600000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799373600000,
+        1799377200000,
+        "Wind & Rhythm",
+        "Dated"
+      ],
+      [
+        1799377200000,
+        1799380800000,
+        "Classical Guitar Alive",
+        "Dated"
+      ],
+      [
+        1799380800000,
+        1799388000000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799388000000,
+        1799406000000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799406000000,
+        1799420400000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799420400000,
+        1799431200000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799431200000,
+        1799434800000,
+        "Something Old Something New",
+        "Dated"
+      ],
+      [
+        1799434800000,
+        1799442000000,
+        "Performance Today",
+        "Special"
+      ],
+      [
+        1799442000000,
+        1799443800000,
+        "BrightPath",
+        "Special"
+      ],
+      [
+        1799443800000,
+        1799452800000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799452800000,
+        1799454600000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799454600000,
+        1799456400000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799456400000,
+        1799460000000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799460000000,
+        1799467200000,
+        "All Things Acoustic",
+        "Dated"
+      ],
+      [
+        1799467200000,
+        1799474400000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799474400000,
+        1799496000000,
+        "BBC World Service",
+        "Dated"
+      ],
+      [
+        1799496000000,
+        1799499600000,
+        "On The Media",
+        "Dated"
+      ],
+      [
+        1799499600000,
+        1799510400000,
+        "Weekend Edition Saturday",
+        "Dated"
+      ],
+      [
+        1799510400000,
+        1799512200000,
+        "It's Been a Minute",
+        "Dated"
+      ],
+      [
+        1799512200000,
+        1799514000000,
+        "Wildcard",
+        "Dated"
+      ],
+      [
+        1799514000000,
+        1799517600000,
+        "Wait, Wait, Don't Tell Me",
+        "Dated"
+      ],
+      [
+        1799517600000,
+        1799521200000,
+        "The Splendid Table",
+        "Dated"
+      ],
+      [
+        1799521200000,
+        1799524800000,
+        "Milk Street Radio",
+        "Dated"
+      ],
+      [
+        1799524800000,
+        1799528400000,
+        "This American Life",
+        "Dated"
+      ],
+      [
+        1799528400000,
+        1799532000000,
+        "RadioLab",
+        "Dated"
+      ],
+      [
+        1799532000000,
+        1799535600000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799535600000,
+        1799542800000,
+        "Mountain Stage",
+        "Dated"
+      ],
+      [
+        1799542800000,
+        1799550000000,
+        "Bama Bluegrass",
+        "Dated"
+      ],
+      [
+        1799550000000,
+        1799553600000,
+        "Thacker Mountain Radio Hour",
+        "Dated"
+      ],
+      [
+        1799553600000,
+        1799578800000,
+        "BBC World Service",
+        "Dated"
+      ]
+    ],
+    "verified": "2026-12-31T12:20:21.816Z"
+  },
+  "kanu": {
+    "rows": [
+      [
+        1798610400000,
+        1798628400000,
+        "KPR Jazz",
+        "Dated"
+      ],
+      [
+        1798628400000,
+        1798642800000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798642800000,
+        1798664400000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798664400000,
+        1798678800000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798678800000,
+        1798686000000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798686000000,
+        1798693200000,
+        "Jazz in the Night",
+        "Dated"
+      ],
+      [
+        1798693200000,
+        1798696800000,
+        "KPR Jazz",
+        "Dated"
+      ],
+      [
+        1798696800000,
+        1798714800000,
+        "KPR Jazz",
+        "Dated"
+      ],
+      [
+        1798714800000,
+        1798729200000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798729200000,
+        1798750800000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798750800000,
+        1798765200000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798765200000,
+        1798768800000,
+        "Classics Live",
+        "Dated"
+      ],
+      [
+        1798768800000,
+        1798772400000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798772400000,
+        1798779600000,
+        "Jazz in the Night",
+        "Dated"
+      ],
+      [
+        1798779600000,
+        1798783200000,
+        "KPR Jazz",
+        "Dated"
+      ],
+      [
+        1798783200000,
+        1798801200000,
+        "KPR Jazz",
+        "Dated"
+      ],
+      [
+        1798801200000,
+        1798815600000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798815600000,
+        1798826400000,
+        "Classics by Request",
+        "Special"
+      ],
+      [
+        1798826400000,
+        1798837200000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798837200000,
+        1798851600000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798851600000,
+        1798858800000,
+        "Film Music Fridays",
+        "Dated"
+      ],
+      [
+        1798858800000,
+        1798866000000,
+        "Jazz in the Night",
+        "Dated"
+      ],
+      [
+        1798866000000,
+        1798869600000,
+        "KPR Jazz",
+        "Dated"
+      ],
+      [
+        1798869600000,
+        1798891200000,
+        "KPR Jazz",
+        "Dated"
+      ],
+      [
+        1798891200000,
+        1798894800000,
+        "Prairie Journal",
+        "Dated"
+      ],
+      [
+        1798894800000,
+        1798905600000,
+        "Weekend Edition Saturday",
+        "Dated"
+      ],
+      [
+        1798905600000,
+        1798909200000,
+        "Wait Wait... Don't Tell Me!",
+        "Dated"
+      ],
+      [
+        1798909200000,
+        1798912800000,
+        "The Moth Radio Hour",
+        "Dated"
+      ],
+      [
+        1798912800000,
+        1798916400000,
+        "This American Life",
+        "Dated"
+      ],
+      [
+        1798916400000,
+        1798927200000,
+        "Classics by Request",
+        "Dated"
+      ],
+      [
+        1798927200000,
+        1798930800000,
+        "Weekend All Things Considered",
+        "Dated"
+      ],
+      [
+        1798930800000,
+        1798934400000,
+        "105 Live",
+        "Dated"
+      ],
+      [
+        1798934400000,
+        1798938000000,
+        "Live at Green Lady Lounge",
+        "Dated"
+      ],
+      [
+        1798938060000,
+        1798945200000,
+        "Retro Cocktail Hour",
+        "Dated"
+      ],
+      [
+        1798945200000,
+        1798956000000,
+        "KPR Jazz",
+        "Dated"
+      ],
+      [
+        1798956000000,
+        1798977600000,
+        "KPR Jazz",
+        "Dated"
+      ],
+      [
+        1798977600000,
+        1798981200000,
+        "The Moth Radio Hour",
+        "Special"
+      ],
+      [
+        1798981200000,
+        1798992000000,
+        "Weekend Edition Sunday",
+        "Dated"
+      ],
+      [
+        1798992000000,
+        1798995600000,
+        "This Old House Radio Hour",
+        "Dated"
+      ],
+      [
+        1798995600000,
+        1798999200000,
+        "Prairie Journal",
+        "Dated"
+      ],
+      [
+        1798999200000,
+        1799002800000,
+        "105 Live",
+        "Dated"
+      ],
+      [
+        1799002800000,
+        1799013600000,
+        "Trail Mix",
+        "Dated"
+      ],
+      [
+        1799013600000,
+        1799017200000,
+        "Weekend All Things Considered",
+        "Dated"
+      ],
+      [
+        1799017200000,
+        1799020800000,
+        "This American Life",
+        "Dated"
+      ],
+      [
+        1799020800000,
+        1799024400000,
+        "The Middle",
+        "Dated"
+      ],
+      [
+        1799024400000,
+        1799031600000,
+        "Retro Cocktail Hour",
+        "Dated"
+      ],
+      [
+        1799031600000,
+        1799035200000,
+        "Live at Green Lady Lounge",
+        "Dated"
+      ],
+      [
+        1799035200000,
+        1799042400000,
+        "KPR Jazz",
+        "Dated"
+      ],
+      [
+        1799042400000,
+        1799060400000,
+        "KPR Jazz",
+        "Dated"
+      ],
+      [
+        1799060400000,
+        1799074800000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799074800000,
+        1799096400000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799096400000,
+        1799110800000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799110800000,
+        1799114400000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799114400000,
+        1799118000000,
+        "Classics Live",
+        "Dated"
+      ],
+      [
+        1799118000000,
+        1799125200000,
+        "Jazz in the Night",
+        "Dated"
+      ],
+      [
+        1799125200000,
+        1799128800000,
+        "KPR Jazz",
+        "Dated"
+      ],
+      [
+        1799128800000,
+        1799146800000,
+        "KPR Jazz",
+        "Dated"
+      ],
+      [
+        1799146800000,
+        1799161200000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799161200000,
+        1799182800000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799182800000,
+        1799197200000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799197200000,
+        1799204400000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799204400000,
+        1799211600000,
+        "Jazz in the Night",
+        "Dated"
+      ],
+      [
+        1799211600000,
+        1799215200000,
+        "KPR Jazz",
+        "Dated"
+      ],
+      [
+        1799215200000,
+        1799233200000,
+        "KPR Jazz",
+        "Dated"
+      ],
+      [
+        1799233200000,
+        1799247600000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799247600000,
+        1799269200000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799269200000,
+        1799283600000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799283600000,
+        1799290800000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799290800000,
+        1799298000000,
+        "Jazz in the Night",
+        "Dated"
+      ],
+      [
+        1799298000000,
+        1799301600000,
+        "KPR Jazz",
+        "Dated"
+      ],
+      [
+        1799301600000,
+        1799319600000,
+        "KPR Jazz",
+        "Dated"
+      ],
+      [
+        1799319600000,
+        1799334000000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799334000000,
+        1799355600000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799355600000,
+        1799370000000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799370000000,
+        1799373600000,
+        "Classics Live",
+        "Dated"
+      ],
+      [
+        1799373600000,
+        1799377200000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799377200000,
+        1799384400000,
+        "Jazz in the Night",
+        "Dated"
+      ],
+      [
+        1799384400000,
+        1799388000000,
+        "KPR Jazz",
+        "Dated"
+      ],
+      [
+        1799388000000,
+        1799406000000,
+        "KPR Jazz",
+        "Dated"
+      ],
+      [
+        1799406000000,
+        1799420400000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799420400000,
+        1799431200000,
+        "Classics by Request",
+        "Special"
+      ],
+      [
+        1799431200000,
+        1799442000000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799442000000,
+        1799456400000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799456400000,
+        1799463600000,
+        "Film Music Fridays",
+        "Dated"
+      ],
+      [
+        1799463600000,
+        1799470800000,
+        "Jazz in the Night",
+        "Dated"
+      ],
+      [
+        1799470800000,
+        1799474400000,
+        "KPR Jazz",
+        "Dated"
+      ],
+      [
+        1799474400000,
+        1799496000000,
+        "KPR Jazz",
+        "Dated"
+      ],
+      [
+        1799496000000,
+        1799499600000,
+        "Prairie Journal",
+        "Dated"
+      ],
+      [
+        1799499600000,
+        1799510400000,
+        "Weekend Edition Saturday",
+        "Dated"
+      ],
+      [
+        1799510400000,
+        1799514000000,
+        "Wait Wait... Don't Tell Me!",
+        "Dated"
+      ],
+      [
+        1799514000000,
+        1799517600000,
+        "The Moth Radio Hour",
+        "Dated"
+      ],
+      [
+        1799517600000,
+        1799521200000,
+        "This American Life",
+        "Dated"
+      ],
+      [
+        1799521200000,
+        1799532000000,
+        "Classics by Request",
+        "Dated"
+      ],
+      [
+        1799532000000,
+        1799535600000,
+        "Weekend All Things Considered",
+        "Dated"
+      ],
+      [
+        1799535600000,
+        1799539200000,
+        "105 Live",
+        "Dated"
+      ],
+      [
+        1799539200000,
+        1799542800000,
+        "Live at Green Lady Lounge",
+        "Dated"
+      ],
+      [
+        1799542860000,
+        1799550000000,
+        "Retro Cocktail Hour",
+        "Dated"
+      ],
+      [
+        1799550000000,
+        1799560800000,
+        "KPR Jazz",
+        "Dated"
+      ]
+    ],
+    "verified": "2026-12-31T12:20:23.121Z"
+  },
+  "kvpr": {
+    "rows": [
+      [
+        1798617600000,
+        1798704000000,
+        "KVPR Classical",
+        "Dated"
+      ],
+      [
+        1798704000000,
+        1798790400000,
+        "KVPR Classical",
+        "Dated"
+      ],
+      [
+        1798790400000,
+        1798876800000,
+        "KVPR Classical",
+        "Dated"
+      ],
+      [
+        1798876800000,
+        1798963200000,
+        "KVPR Classical",
+        "Dated"
+      ],
+      [
+        1798963200000,
+        1798995600000,
+        "KVPR Classical",
+        "Dated"
+      ],
+      [
+        1798995600000,
+        1799006400000,
+        "Sunday Baroque",
+        "Special"
+      ],
+      [
+        1799006400000,
+        1799049600000,
+        "KVPR Classical",
+        "Dated"
+      ],
+      [
+        1799049600000,
+        1799136000000,
+        "KVPR Classical",
+        "Dated"
+      ],
+      [
+        1799136000000,
+        1799222400000,
+        "KVPR Classical",
+        "Dated"
+      ],
+      [
+        1799222400000,
+        1799308800000,
+        "KVPR Classical",
+        "Dated"
+      ],
+      [
+        1799308800000,
+        1799395200000,
+        "KVPR Classical",
+        "Dated"
+      ],
+      [
+        1799395200000,
+        1799481600000,
+        "KVPR Classical",
+        "Dated"
+      ],
+      [
+        1799481600000,
+        1799568000000,
+        "KVPR Classical",
+        "Dated"
+      ]
+    ],
+    "verified": "2026-12-31T12:20:24.435Z"
+  },
+  "wkms": {
+    "rows": [
+      [
+        1798610400000,
+        1798642800000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1798642800000,
+        1798649940000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798650000000,
+        1798668000000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1798668000000,
+        1798671600000,
+        "Fiesta!",
+        "Dated"
+      ],
+      [
+        1798671600000,
+        1798675200000,
+        "The Chamber Music Society Of Lincoln Center",
+        "Dated"
+      ],
+      [
+        1798675200000,
+        1798678800000,
+        "Exploring Music With Bill McGlaughlin",
+        "Dated"
+      ],
+      [
+        1798678800000,
+        1798686000000,
+        "The New York Philharmonic This Week",
+        "Dated"
+      ],
+      [
+        1798686000000,
+        1798693140000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798693200000,
+        1798696800000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1798696800000,
+        1798722000000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1798722000000,
+        1798729140000,
+        "Classical Pathways",
+        "Dated"
+      ],
+      [
+        1798729200000,
+        1798736340000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798736400000,
+        1798754400000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1798754400000,
+        1798761540000,
+        "Classical Encore",
+        "Dated"
+      ],
+      [
+        1798761600000,
+        1798765200000,
+        "Exploring Music With Bill McGlaughlin",
+        "Dated"
+      ],
+      [
+        1798765200000,
+        1798772400000,
+        "Pittsburgh Symphony Orchestra",
+        "Dated"
+      ],
+      [
+        1798772400000,
+        1798779540000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798779600000,
+        1798783200000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1798783200000,
+        1798815600000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1798815600000,
+        1798822740000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798822800000,
+        1798840800000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1798840800000,
+        1798844400000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1798844400000,
+        1798848000000,
+        "Classical Guitar Alive!",
+        "Special"
+      ],
+      [
+        1798848000000,
+        1798851600000,
+        "Exploring Music With Bill McGlaughlin",
+        "Dated"
+      ],
+      [
+        1798851600000,
+        1798858800000,
+        "Collector's Corner With Henry Fogel",
+        "Dated"
+      ],
+      [
+        1798858800000,
+        1798865940000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798866000000,
+        1798869600000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1798869660000,
+        1798955940000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1798956000000,
+        1798981200000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1798981200000,
+        1798988400000,
+        "Sunday Baroque",
+        "Dated"
+      ],
+      [
+        1798988400000,
+        1798995540000,
+        "Classical Pathways",
+        "Dated"
+      ],
+      [
+        1798995600000,
+        1799002740000,
+        "Classical Encore",
+        "Dated"
+      ],
+      [
+        1799002800000,
+        1799006400000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1799006400000,
+        1799013540000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799013600000,
+        1799042340000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1799042400000,
+        1799067600000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1799067600000,
+        1799074740000,
+        "Classical Encore",
+        "Dated"
+      ],
+      [
+        1799074800000,
+        1799081940000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799082000000,
+        1799100000000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1799100000000,
+        1799107140000,
+        "Classical Pathways",
+        "Dated"
+      ],
+      [
+        1799107200000,
+        1799110800000,
+        "Exploring Music With Bill McGlaughlin",
+        "Dated"
+      ],
+      [
+        1799110800000,
+        1799117940000,
+        "Chicago Symphony Orchestra Radio Broadcasts",
+        "Dated"
+      ],
+      [
+        1799118000000,
+        1799125140000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799125200000,
+        1799128800000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1799128800000,
+        1799161200000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1799161200000,
+        1799168340000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799168400000,
+        1799186400000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1799186400000,
+        1799190000000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1799190000000,
+        1799193540000,
+        "From the Top",
+        "Dated"
+      ],
+      [
+        1799193600000,
+        1799197200000,
+        "Exploring Music With Bill McGlaughlin",
+        "Dated"
+      ],
+      [
+        1799197200000,
+        1799204400000,
+        "Milwaukee Symphony Orchestra - On Stage",
+        "Dated"
+      ],
+      [
+        1799204400000,
+        1799211540000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799211600000,
+        1799215200000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1799215200000,
+        1799247600000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1799247600000,
+        1799254740000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799254800000,
+        1799272800000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1799272800000,
+        1799276400000,
+        "Fiesta!",
+        "Dated"
+      ],
+      [
+        1799276400000,
+        1799280000000,
+        "The Chamber Music Society Of Lincoln Center",
+        "Dated"
+      ],
+      [
+        1799280000000,
+        1799283600000,
+        "Exploring Music With Bill McGlaughlin",
+        "Dated"
+      ],
+      [
+        1799283600000,
+        1799290800000,
+        "The New York Philharmonic This Week",
+        "Dated"
+      ],
+      [
+        1799290800000,
+        1799297940000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799298000000,
+        1799301600000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1799301600000,
+        1799326800000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1799326800000,
+        1799333940000,
+        "Classical Pathways",
+        "Dated"
+      ],
+      [
+        1799334000000,
+        1799341140000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799341200000,
+        1799359200000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1799359200000,
+        1799366340000,
+        "Classical Encore",
+        "Dated"
+      ],
+      [
+        1799366400000,
+        1799370000000,
+        "Exploring Music With Bill McGlaughlin",
+        "Dated"
+      ],
+      [
+        1799370000000,
+        1799377200000,
+        "Pittsburgh Symphony Orchestra",
+        "Dated"
+      ],
+      [
+        1799377200000,
+        1799384340000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799384400000,
+        1799388000000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1799388000000,
+        1799420400000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1799420400000,
+        1799427540000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799427600000,
+        1799445600000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1799445600000,
+        1799449200000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1799449200000,
+        1799452800000,
+        "Classical Guitar Alive!",
+        "Special"
+      ],
+      [
+        1799452800000,
+        1799456400000,
+        "Exploring Music With Bill McGlaughlin",
+        "Dated"
+      ],
+      [
+        1799456400000,
+        1799463600000,
+        "Collector's Corner With Henry Fogel",
+        "Dated"
+      ],
+      [
+        1799463600000,
+        1799470740000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799470800000,
+        1799474400000,
+        "Classical-24",
+        "Dated"
+      ],
+      [
+        1799474460000,
+        1799560740000,
+        "Classical-24",
+        "Dated"
+      ]
+    ],
+    "verified": "2026-12-31T12:20:25.759Z"
+  },
+  "kttzhd2": {
+    "rows": [
+      [
+        1798610400000,
+        1798642800000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798642800000,
+        1798650000000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1798650000000,
+        1798653600000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798653600000,
+        1798664400000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1798664400000,
+        1798696800000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798696800000,
+        1798729200000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798729200000,
+        1798736400000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1798736400000,
+        1798740000000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798740000000,
+        1798750800000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1798750800000,
+        1798783200000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798783200000,
+        1798815600000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798815600000,
+        1798822800000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1798822800000,
+        1798826400000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798826400000,
+        1798837200000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1798837200000,
+        1798869600000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798869600000,
+        1798909200000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798909200000,
+        1798912800000,
+        "TED Radio Hour",
+        "Dated"
+      ],
+      [
+        1798912800000,
+        1798916400000,
+        "RadioLab",
+        "Dated"
+      ],
+      [
+        1798916400000,
+        1798920000000,
+        "Planet Money",
+        "Dated"
+      ],
+      [
+        1798920000000,
+        1798923600000,
+        "Travel with Rick Steves",
+        "Dated"
+      ],
+      [
+        1798923600000,
+        1798927200000,
+        "The Splendid Table",
+        "Dated"
+      ],
+      [
+        1798927200000,
+        1798956000000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798956000000,
+        1798981200000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798981200000,
+        1798988400000,
+        "Sunday Baroque",
+        "Dated"
+      ],
+      [
+        1798988400000,
+        1798992000000,
+        "Planet Money",
+        "Dated"
+      ],
+      [
+        1798992000000,
+        1798995600000,
+        "The Splendid Table",
+        "Dated"
+      ],
+      [
+        1798995600000,
+        1798999200000,
+        "Travel with Rick Steves",
+        "Dated"
+      ],
+      [
+        1798999200000,
+        1799006400000,
+        "Mountain Stage",
+        "Dated"
+      ],
+      [
+        1799006400000,
+        1799010000000,
+        "TED Radio Hour",
+        "Dated"
+      ],
+      [
+        1799010000000,
+        1799013600000,
+        "RadioLab",
+        "Dated"
+      ],
+      [
+        1799013600000,
+        1799017200000,
+        "On the Media",
+        "Dated"
+      ],
+      [
+        1799017200000,
+        1799020800000,
+        "With Good Reason",
+        "Dated"
+      ],
+      [
+        1799020800000,
+        1799042400000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799042400000,
+        1799074800000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799074800000,
+        1799082000000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1799082000000,
+        1799085600000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799085600000,
+        1799096400000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1799096400000,
+        1799114400000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799114400000,
+        1799118000000,
+        "This American Life",
+        "Dated"
+      ],
+      [
+        1799118000000,
+        1799121600000,
+        "Living on Earth",
+        "Dated"
+      ],
+      [
+        1799121600000,
+        1799125200000,
+        "Jazz Night in America",
+        "Dated"
+      ],
+      [
+        1799125200000,
+        1799128800000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799128800000,
+        1799161200000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799161200000,
+        1799168400000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1799168400000,
+        1799172000000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799172000000,
+        1799182800000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1799182800000,
+        1799215200000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799215200000,
+        1799247600000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799247600000,
+        1799254800000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1799254800000,
+        1799258400000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799258400000,
+        1799269200000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1799269200000,
+        1799301600000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799301600000,
+        1799334000000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799334000000,
+        1799341200000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1799341200000,
+        1799344800000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799344800000,
+        1799355600000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1799355600000,
+        1799388000000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799388000000,
+        1799420400000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799420400000,
+        1799427600000,
+        "1A",
+        "Dated"
+      ],
+      [
+        1799427600000,
+        1799431200000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799431200000,
+        1799442000000,
+        "Here and Now",
+        "Dated"
+      ],
+      [
+        1799442000000,
+        1799474400000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799474400000,
+        1799514000000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799514000000,
+        1799517600000,
+        "TED Radio Hour",
+        "Dated"
+      ],
+      [
+        1799517600000,
+        1799521200000,
+        "RadioLab",
+        "Dated"
+      ],
+      [
+        1799521200000,
+        1799524800000,
+        "Planet Money",
+        "Dated"
+      ],
+      [
+        1799524800000,
+        1799528400000,
+        "Travel with Rick Steves",
+        "Dated"
+      ],
+      [
+        1799528400000,
+        1799532000000,
+        "The Splendid Table",
+        "Dated"
+      ],
+      [
+        1799532000000,
+        1799560800000,
+        "Classical 24",
+        "Dated"
+      ]
+    ],
+    "verified": "2026-12-31T12:20:27.085Z"
+  },
+  "kacu": {
+    "rows": [
+      [
+        1798610400000,
+        1798614000000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1798614000000,
+        1798621200000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798621200000,
+        1798624800000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798624800000,
+        1798642800000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798642800000,
+        1798646400000,
+        "No Small Endeavor",
+        "Special"
+      ],
+      [
+        1798646400000,
+        1798650000000,
+        "Texas Standard",
+        "Dated"
+      ],
+      [
+        1798650000000,
+        1798653600000,
+        "On Point",
+        "Dated"
+      ],
+      [
+        1798653600000,
+        1798657200000,
+        "West Texas Dispatch",
+        "Dated"
+      ],
+      [
+        1798657200000,
+        1798660800000,
+        "A Way With Words",
+        "Dated"
+      ],
+      [
+        1798660800000,
+        1798664400000,
+        "Think",
+        "Dated"
+      ],
+      [
+        1798664400000,
+        1798673400000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798673400000,
+        1798675200000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1798675200000,
+        1798678800000,
+        "West Texas Dispatch",
+        "Dated"
+      ],
+      [
+        1798678800000,
+        1798682400000,
+        "Fresh Air",
+        "Special"
+      ],
+      [
+        1798682400000,
+        1798689600000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798689600000,
+        1798696740000,
+        "The New York Philharmonic This Week",
+        "Dated"
+      ],
+      [
+        1798696800000,
+        1798700400000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1798700400000,
+        1798707600000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798707600000,
+        1798711200000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798711200000,
+        1798729200000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798729200000,
+        1798732800000,
+        "TED Radio Hour",
+        "Dated"
+      ],
+      [
+        1798732800000,
+        1798736400000,
+        "Texas Standard",
+        "Dated"
+      ],
+      [
+        1798736400000,
+        1798740000000,
+        "On Point",
+        "Dated"
+      ],
+      [
+        1798740000000,
+        1798743600000,
+        "Tiny Desk Radio",
+        "Special"
+      ],
+      [
+        1798743600000,
+        1798747200000,
+        "Bullseye with Jesse Thorn",
+        "Dated"
+      ],
+      [
+        1798747200000,
+        1798750800000,
+        "Think",
+        "Dated"
+      ],
+      [
+        1798750800000,
+        1798759800000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798759800000,
+        1798761600000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1798761600000,
+        1798765200000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798765200000,
+        1798768800000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1798768800000,
+        1798776000000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798776000000,
+        1798783200000,
+        "Concierto",
+        "Dated"
+      ],
+      [
+        1798783200000,
+        1798786800000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1798786800000,
+        1798794000000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798794000000,
+        1798797600000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798797600000,
+        1798815600000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798815600000,
+        1798819200000,
+        "Left, Right & Center",
+        "Dated"
+      ],
+      [
+        1798819200000,
+        1798822800000,
+        "Texas Standard",
+        "Dated"
+      ],
+      [
+        1798822800000,
+        1798826400000,
+        "On Point",
+        "Dated"
+      ],
+      [
+        1798826400000,
+        1798830000000,
+        "Travel with Rick Steves",
+        "Dated"
+      ],
+      [
+        1798830000000,
+        1798837200000,
+        "Science Friday",
+        "Special"
+      ],
+      [
+        1798837200000,
+        1798846200000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798846200000,
+        1798848000000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1798848000000,
+        1798851600000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1798851600000,
+        1798855200000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1798855200000,
+        1798862400000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798862400000,
+        1798866000000,
+        "Fiesta!",
+        "Dated"
+      ],
+      [
+        1798866000000,
+        1798869600000,
+        "Classical Guitar Alive",
+        "Dated"
+      ],
+      [
+        1798869600000,
+        1798873200000,
+        "Putumayo World Music Hour",
+        "Dated"
+      ],
+      [
+        1798873200000,
+        1798876800000,
+        "Folk Alley",
+        "Dated"
+      ],
+      [
+        1798876800000,
+        1798880400000,
+        "Hearts of Space",
+        "Dated"
+      ],
+      [
+        1798880400000,
+        1798884000000,
+        "Global Village",
+        "Dated"
+      ],
+      [
+        1798884000000,
+        1798887600000,
+        "eTown",
+        "Dated"
+      ],
+      [
+        1798887600000,
+        1798889400000,
+        "Alt. Latino",
+        "Dated"
+      ],
+      [
+        1798889400000,
+        1798891200000,
+        "All Songs Considered",
+        "Dated"
+      ],
+      [
+        1798891200000,
+        1798894800000,
+        "People's Pharmacy",
+        "Dated"
+      ],
+      [
+        1798894800000,
+        1798905600000,
+        "Weekend Edition Saturday",
+        "Dated"
+      ],
+      [
+        1798905600000,
+        1798909200000,
+        "Wait Wait, Don't Tell Me!",
+        "Dated"
+      ],
+      [
+        1798909200000,
+        1798912800000,
+        "TED Radio Hour",
+        "Dated"
+      ],
+      [
+        1798912800000,
+        1798916400000,
+        "This Old House Radio",
+        "Special"
+      ],
+      [
+        1798916400000,
+        1798920000000,
+        "A Way With Words",
+        "Dated"
+      ],
+      [
+        1798920000000,
+        1798923600000,
+        "Milk Street",
+        "Dated"
+      ],
+      [
+        1798923600000,
+        1798927200000,
+        "Travel with Rick Steves",
+        "Dated"
+      ],
+      [
+        1798927200000,
+        1798930800000,
+        "Weekend All Things Considered",
+        "Dated"
+      ],
+      [
+        1798930800000,
+        1798934400000,
+        "The Moth",
+        "Dated"
+      ],
+      [
+        1798934400000,
+        1798938000000,
+        "eTown",
+        "Dated"
+      ],
+      [
+        1798938000000,
+        1798941600000,
+        "Beale Street Caravan",
+        "Special"
+      ],
+      [
+        1798941600000,
+        1798945200000,
+        "Sound Opinions",
+        "Dated"
+      ],
+      [
+        1798945200000,
+        1798947000000,
+        "Alt. Latino",
+        "Dated"
+      ],
+      [
+        1798947000000,
+        1798948800000,
+        "All Songs Considered",
+        "Dated"
+      ],
+      [
+        1798948800000,
+        1798956000000,
+        "Folk Alley",
+        "Dated"
+      ],
+      [
+        1798956000000,
+        1798959600000,
+        "Beale Street Caravan",
+        "Dated"
+      ],
+      [
+        1798959600000,
+        1798977600000,
+        "Blues Before Sunrise",
+        "Dated"
+      ],
+      [
+        1798977600000,
+        1798981200000,
+        "Tech Nation",
+        "Dated"
+      ],
+      [
+        1798981200000,
+        1798988400000,
+        "Weekend Edition Sunday",
+        "Dated"
+      ],
+      [
+        1798988400000,
+        1799002800000,
+        "Sunday Baroque",
+        "Dated"
+      ],
+      [
+        1799002800000,
+        1799006400000,
+        "From the Top",
+        "Dated"
+      ],
+      [
+        1799006400000,
+        1799013600000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799013600000,
+        1799017200000,
+        "Weekend All Things Considered",
+        "Dated"
+      ],
+      [
+        1799017200000,
+        1799020800000,
+        "Fresh Air Weekend",
+        "Dated"
+      ],
+      [
+        1799020800000,
+        1799024400000,
+        "Putumayo World Music Hour",
+        "Dated"
+      ],
+      [
+        1799024400000,
+        1799031600000,
+        "Return to the Source",
+        "Dated"
+      ],
+      [
+        1799031600000,
+        1799035200000,
+        "All That Jazz",
+        "Dated"
+      ],
+      [
+        1799035200000,
+        1799038800000,
+        "Hearts of Space",
+        "Dated"
+      ],
+      [
+        1799038800000,
+        1799042400000,
+        "Global Village",
+        "Dated"
+      ],
+      [
+        1799042400000,
+        1799046000000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1799046000000,
+        1799053200000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799053200000,
+        1799056800000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799056800000,
+        1799074800000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799074800000,
+        1799078400000,
+        "The Ezra Klein Show",
+        "Dated"
+      ],
+      [
+        1799078400000,
+        1799082000000,
+        "Texas Standard",
+        "Dated"
+      ],
+      [
+        1799082000000,
+        1799085600000,
+        "On Point",
+        "Dated"
+      ],
+      [
+        1799085600000,
+        1799089200000,
+        "Planet Money & How I Built This",
+        "Dated"
+      ],
+      [
+        1799089200000,
+        1799092800000,
+        "Freakonomics Radio",
+        "Dated"
+      ],
+      [
+        1799092800000,
+        1799096400000,
+        "Think",
+        "Dated"
+      ],
+      [
+        1799096400000,
+        1799105400000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799105400000,
+        1799107200000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799107200000,
+        1799110800000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799110800000,
+        1799114400000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1799114400000,
+        1799121600000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799121600000,
+        1799128740000,
+        "Chicago Symphony",
+        "Dated"
+      ],
+      [
+        1799128800000,
+        1799132400000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1799132400000,
+        1799139600000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799139600000,
+        1799143200000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799143200000,
+        1799161200000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799161200000,
+        1799164800000,
+        "Hidden Brain",
+        "Dated"
+      ],
+      [
+        1799164800000,
+        1799168400000,
+        "Texas Standard",
+        "Dated"
+      ],
+      [
+        1799168400000,
+        1799172000000,
+        "On Point",
+        "Dated"
+      ],
+      [
+        1799172000000,
+        1799175600000,
+        "Throughline",
+        "Dated"
+      ],
+      [
+        1799175600000,
+        1799179200000,
+        "RadioLab",
+        "Dated"
+      ],
+      [
+        1799179200000,
+        1799182800000,
+        "Think",
+        "Dated"
+      ],
+      [
+        1799182800000,
+        1799191800000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799191800000,
+        1799193600000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799193600000,
+        1799197200000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799197200000,
+        1799200800000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1799200800000,
+        1799208000000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799208000000,
+        1799215200000,
+        "SymphonyCast",
+        "Dated"
+      ],
+      [
+        1799215200000,
+        1799218800000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1799218800000,
+        1799226000000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799226000000,
+        1799229600000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799229600000,
+        1799247600000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799247600000,
+        1799251200000,
+        "No Small Endeavor",
+        "Special"
+      ],
+      [
+        1799251200000,
+        1799254800000,
+        "Texas Standard",
+        "Dated"
+      ],
+      [
+        1799254800000,
+        1799258400000,
+        "On Point",
+        "Dated"
+      ],
+      [
+        1799258400000,
+        1799262000000,
+        "West Texas Dispatch",
+        "Dated"
+      ],
+      [
+        1799262000000,
+        1799265600000,
+        "A Way With Words",
+        "Dated"
+      ],
+      [
+        1799265600000,
+        1799269200000,
+        "Think",
+        "Dated"
+      ],
+      [
+        1799269200000,
+        1799278200000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799278200000,
+        1799280000000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799280000000,
+        1799283600000,
+        "West Texas Dispatch",
+        "Dated"
+      ],
+      [
+        1799283600000,
+        1799287200000,
+        "Fresh Air",
+        "Special"
+      ],
+      [
+        1799287200000,
+        1799294400000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799294400000,
+        1799301540000,
+        "The New York Philharmonic This Week",
+        "Dated"
+      ],
+      [
+        1799301600000,
+        1799305200000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1799305200000,
+        1799312400000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799312400000,
+        1799316000000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799316000000,
+        1799334000000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799334000000,
+        1799337600000,
+        "TED Radio Hour",
+        "Dated"
+      ],
+      [
+        1799337600000,
+        1799341200000,
+        "Texas Standard",
+        "Dated"
+      ],
+      [
+        1799341200000,
+        1799344800000,
+        "On Point",
+        "Dated"
+      ],
+      [
+        1799344800000,
+        1799348400000,
+        "Tiny Desk Radio",
+        "Special"
+      ],
+      [
+        1799348400000,
+        1799352000000,
+        "Bullseye with Jesse Thorn",
+        "Dated"
+      ],
+      [
+        1799352000000,
+        1799355600000,
+        "Think",
+        "Dated"
+      ],
+      [
+        1799355600000,
+        1799364600000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799364600000,
+        1799366400000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799366400000,
+        1799370000000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799370000000,
+        1799373600000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1799373600000,
+        1799380800000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799380800000,
+        1799388000000,
+        "Concierto",
+        "Dated"
+      ],
+      [
+        1799388000000,
+        1799391600000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1799391600000,
+        1799398800000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799398800000,
+        1799402400000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799402400000,
+        1799420400000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799420400000,
+        1799424000000,
+        "Left, Right & Center",
+        "Dated"
+      ],
+      [
+        1799424000000,
+        1799427600000,
+        "Texas Standard",
+        "Dated"
+      ],
+      [
+        1799427600000,
+        1799431200000,
+        "On Point",
+        "Dated"
+      ],
+      [
+        1799431200000,
+        1799434800000,
+        "Travel with Rick Steves",
+        "Dated"
+      ],
+      [
+        1799434800000,
+        1799442000000,
+        "Science Friday",
+        "Special"
+      ],
+      [
+        1799442000000,
+        1799451000000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799451000000,
+        1799452800000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799452800000,
+        1799456400000,
+        "Fresh Air",
+        "Dated"
+      ],
+      [
+        1799456400000,
+        1799460000000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1799460000000,
+        1799467200000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799467200000,
+        1799470800000,
+        "Fiesta!",
+        "Dated"
+      ],
+      [
+        1799470800000,
+        1799474400000,
+        "Classical Guitar Alive",
+        "Dated"
+      ],
+      [
+        1799474400000,
+        1799478000000,
+        "Putumayo World Music Hour",
+        "Dated"
+      ],
+      [
+        1799478000000,
+        1799481600000,
+        "Folk Alley",
+        "Dated"
+      ],
+      [
+        1799481600000,
+        1799485200000,
+        "Hearts of Space",
+        "Dated"
+      ],
+      [
+        1799485200000,
+        1799488800000,
+        "Global Village",
+        "Dated"
+      ],
+      [
+        1799488800000,
+        1799492400000,
+        "eTown",
+        "Dated"
+      ],
+      [
+        1799492400000,
+        1799494200000,
+        "Alt. Latino",
+        "Dated"
+      ],
+      [
+        1799494200000,
+        1799496000000,
+        "All Songs Considered",
+        "Dated"
+      ],
+      [
+        1799496000000,
+        1799499600000,
+        "People's Pharmacy",
+        "Dated"
+      ],
+      [
+        1799499600000,
+        1799510400000,
+        "Weekend Edition Saturday",
+        "Dated"
+      ],
+      [
+        1799510400000,
+        1799514000000,
+        "Wait Wait, Don't Tell Me!",
+        "Dated"
+      ],
+      [
+        1799514000000,
+        1799517600000,
+        "TED Radio Hour",
+        "Dated"
+      ],
+      [
+        1799517600000,
+        1799521200000,
+        "This Old House Radio",
+        "Special"
+      ],
+      [
+        1799521200000,
+        1799524800000,
+        "A Way With Words",
+        "Dated"
+      ],
+      [
+        1799524800000,
+        1799528400000,
+        "Milk Street",
+        "Dated"
+      ],
+      [
+        1799528400000,
+        1799532000000,
+        "Travel with Rick Steves",
+        "Dated"
+      ],
+      [
+        1799532000000,
+        1799535600000,
+        "Weekend All Things Considered",
+        "Dated"
+      ],
+      [
+        1799535600000,
+        1799539200000,
+        "The Moth",
+        "Dated"
+      ],
+      [
+        1799539200000,
+        1799542800000,
+        "eTown",
+        "Dated"
+      ],
+      [
+        1799542800000,
+        1799546400000,
+        "Beale Street Caravan",
+        "Special"
+      ],
+      [
+        1799546400000,
+        1799550000000,
+        "Sound Opinions",
+        "Dated"
+      ],
+      [
+        1799550000000,
+        1799551800000,
+        "Alt. Latino",
+        "Dated"
+      ],
+      [
+        1799551800000,
+        1799553600000,
+        "All Songs Considered",
+        "Dated"
+      ],
+      [
+        1799553600000,
+        1799560800000,
+        "Folk Alley",
+        "Dated"
+      ]
+    ],
+    "verified": "2026-12-31T12:20:28.396Z"
+  },
+  "kccu": {
+    "rows": [
+      [
+        1798610400000,
+        1798628400000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798628400000,
+        1798642800000,
+        "Morning Edition (News from NPR)",
+        "Dated"
+      ],
+      [
+        1798642800000,
+        1798650000000,
+        "Performance Today (Classical Music)",
+        "Dated"
+      ],
+      [
+        1798650000000,
+        1798664400000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798664400000,
+        1798675260000,
+        "All Things Considered (NPR News)",
+        "Dated"
+      ],
+      [
+        1798675260000,
+        1798675560000,
+        "National Native News",
+        "Dated"
+      ],
+      [
+        1798675560000,
+        1798678800000,
+        "All Things Considered (NPR News)",
+        "Dated"
+      ],
+      [
+        1798678800000,
+        1798686000000,
+        "Performance Today (Classical Music)",
+        "Dated"
+      ],
+      [
+        1798686000000,
+        1798696800000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798696800000,
+        1798714800000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798714800000,
+        1798729200000,
+        "Morning Edition (News from NPR)",
+        "Dated"
+      ],
+      [
+        1798729200000,
+        1798736400000,
+        "Performance Today (Classical Music)",
+        "Dated"
+      ],
+      [
+        1798736400000,
+        1798750800000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798750800000,
+        1798761660000,
+        "All Things Considered (NPR News)",
+        "Dated"
+      ],
+      [
+        1798761660000,
+        1798761960000,
+        "National Native News",
+        "Dated"
+      ],
+      [
+        1798761960000,
+        1798765200000,
+        "All Things Considered (NPR News)",
+        "Dated"
+      ],
+      [
+        1798765200000,
+        1798772400000,
+        "Performance Today (Classical Music)",
+        "Dated"
+      ],
+      [
+        1798772400000,
+        1798783200000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798783200000,
+        1798801200000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1798801200000,
+        1798804800000,
+        "Morning Edition (News from NPR)",
+        "Dated"
+      ],
+      [
+        1798804800000,
+        1798807500000,
+        "Morning Edition (News from NPR)",
+        "Dated"
+      ],
+      [
+        1798807500000,
+        1798807800000,
+        "StateImpact Oklahoma on KCCU",
+        "Special"
+      ],
+      [
+        1798807800000,
+        1798811100000,
+        "Morning Edition (News from NPR)",
+        "Dated"
+      ],
+      [
+        1798811100000,
+        1798811400000,
+        "StateImpact Oklahoma on KCCU",
+        "Special"
+      ],
+      [
+        1798811400000,
+        1798814700000,
+        "Morning Edition (News from NPR)",
+        "Dated"
+      ],
+      [
+        1798814700000,
+        1798815000000,
+        "StateImpact Oklahoma on KCCU",
+        "Special"
+      ],
+      [
+        1798815000000,
+        1798815600000,
+        "KCCU Community Focus",
+        "Special"
+      ],
+      [
+        1798815600000,
+        1798822800000,
+        "Performance Today (Classical Music)",
+        "Dated"
+      ],
+      [
+        1798822800000,
+        1798826400000,
+        "Reel Music",
+        "Dated"
+      ],
+      [
+        1798826400000,
+        1798830000000,
+        "Classical Guitar Alive",
+        "Dated"
+      ],
+      [
+        1798830000000,
+        1798837200000,
+        "Science Friday",
+        "Dated"
+      ],
+      [
+        1798837200000,
+        1798848060000,
+        "All Things Considered (NPR News)",
+        "Dated"
+      ],
+      [
+        1798848060000,
+        1798848360000,
+        "National Native News",
+        "Dated"
+      ],
+      [
+        1798848360000,
+        1798851600000,
+        "All Things Considered (NPR News)",
+        "Dated"
+      ],
+      [
+        1798851600000,
+        1798858800000,
+        "Performance Today (Classical Music)",
+        "Dated"
+      ],
+      [
+        1798858800000,
+        1798862400000,
+        "Retro Cocktail Hour",
+        "Dated"
+      ],
+      [
+        1798862400000,
+        1798869600000,
+        "KCCU JAZZ FM",
+        "Dated"
+      ],
+      [
+        1798869600000,
+        1798894800000,
+        "KCCU JAZZ FM",
+        "Dated"
+      ],
+      [
+        1798894800000,
+        1798902000000,
+        "Weekend Edition - Saturday (NPR News)",
+        "Dated"
+      ],
+      [
+        1798902000000,
+        1798905600000,
+        "The Splendid Table",
+        "Dated"
+      ],
+      [
+        1798905600000,
+        1798909200000,
+        "Wait, Wait, Don't Tell Me",
+        "Dated"
+      ],
+      [
+        1798909200000,
+        1798927200000,
+        "KCCU JAZZ FM",
+        "Dated"
+      ],
+      [
+        1798927200000,
+        1798934400000,
+        "All Things Considered (NPR News)",
+        "Dated"
+      ],
+      [
+        1798934400000,
+        1798941600000,
+        "KCCU JAZZ FM",
+        "Dated"
+      ],
+      [
+        1798941600000,
+        1798945200000,
+        "Live at the Bop Stop (Live Jazz)",
+        "Dated"
+      ],
+      [
+        1798945200000,
+        1798948800000,
+        "Night Lights Classic Jazz",
+        "Dated"
+      ],
+      [
+        1798948800000,
+        1798956000000,
+        "KCCU JAZZ FM",
+        "Dated"
+      ],
+      [
+        1798956000000,
+        1798981200000,
+        "KCCU JAZZ FM",
+        "Dated"
+      ],
+      [
+        1798981200000,
+        1798988400000,
+        "Weekend Edition - Sunday (NPR News)",
+        "Dated"
+      ],
+      [
+        1798988400000,
+        1799010000000,
+        "KCCU JAZZ FM",
+        "Dated"
+      ],
+      [
+        1799010000000,
+        1799013600000,
+        "Wait, Wait, Don't Tell Me",
+        "Dated"
+      ],
+      [
+        1799013600000,
+        1799020800000,
+        "All Things Considered (NPR News)",
+        "Dated"
+      ],
+      [
+        1799020800000,
+        1799035200000,
+        "KCCU JAZZ FM",
+        "Dated"
+      ],
+      [
+        1799035200000,
+        1799042400000,
+        "KCCU JAZZ FM",
+        "Dated"
+      ],
+      [
+        1799042400000,
+        1799060400000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799060400000,
+        1799074800000,
+        "Morning Edition (News from NPR)",
+        "Dated"
+      ],
+      [
+        1799074800000,
+        1799082000000,
+        "Performance Today (Classical Music)",
+        "Dated"
+      ],
+      [
+        1799082000000,
+        1799089200000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799089200000,
+        1799092800000,
+        "Browsing through the Shelves with KCCU Todd Giles",
+        "Special"
+      ],
+      [
+        1799092800000,
+        1799096400000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799096400000,
+        1799107260000,
+        "All Things Considered (NPR News)",
+        "Dated"
+      ],
+      [
+        1799107260000,
+        1799107560000,
+        "National Native News",
+        "Dated"
+      ],
+      [
+        1799107560000,
+        1799109000000,
+        "All Things Considered (NPR News)",
+        "Dated"
+      ],
+      [
+        1799109000000,
+        1799110800000,
+        "Texas Matters",
+        "Dated"
+      ],
+      [
+        1799110800000,
+        1799118000000,
+        "Performance Today (Classical Music)",
+        "Dated"
+      ],
+      [
+        1799118000000,
+        1799128800000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799128800000,
+        1799146800000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799146800000,
+        1799161200000,
+        "Morning Edition (News from NPR)",
+        "Dated"
+      ],
+      [
+        1799161200000,
+        1799168400000,
+        "Performance Today (Classical Music)",
+        "Dated"
+      ],
+      [
+        1799168400000,
+        1799182800000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799182800000,
+        1799193660000,
+        "All Things Considered (NPR News)",
+        "Dated"
+      ],
+      [
+        1799193660000,
+        1799193960000,
+        "National Native News",
+        "Dated"
+      ],
+      [
+        1799193960000,
+        1799197200000,
+        "All Things Considered (NPR News)",
+        "Dated"
+      ],
+      [
+        1799197200000,
+        1799204400000,
+        "Performance Today (Classical Music)",
+        "Dated"
+      ],
+      [
+        1799204400000,
+        1799215200000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799215200000,
+        1799233200000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799233200000,
+        1799247600000,
+        "Morning Edition (News from NPR)",
+        "Dated"
+      ],
+      [
+        1799247600000,
+        1799254800000,
+        "Performance Today (Classical Music)",
+        "Dated"
+      ],
+      [
+        1799254800000,
+        1799269200000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799269200000,
+        1799280060000,
+        "All Things Considered (NPR News)",
+        "Dated"
+      ],
+      [
+        1799280060000,
+        1799280360000,
+        "National Native News",
+        "Dated"
+      ],
+      [
+        1799280360000,
+        1799283600000,
+        "All Things Considered (NPR News)",
+        "Dated"
+      ],
+      [
+        1799283600000,
+        1799290800000,
+        "Performance Today (Classical Music)",
+        "Dated"
+      ],
+      [
+        1799290800000,
+        1799301600000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799301600000,
+        1799319600000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799319600000,
+        1799334000000,
+        "Morning Edition (News from NPR)",
+        "Dated"
+      ],
+      [
+        1799334000000,
+        1799341200000,
+        "Performance Today (Classical Music)",
+        "Dated"
+      ],
+      [
+        1799341200000,
+        1799355600000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799355600000,
+        1799366460000,
+        "All Things Considered (NPR News)",
+        "Dated"
+      ],
+      [
+        1799366460000,
+        1799366760000,
+        "National Native News",
+        "Dated"
+      ],
+      [
+        1799366760000,
+        1799370000000,
+        "All Things Considered (NPR News)",
+        "Dated"
+      ],
+      [
+        1799370000000,
+        1799377200000,
+        "Performance Today (Classical Music)",
+        "Dated"
+      ],
+      [
+        1799377200000,
+        1799388000000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799388000000,
+        1799406000000,
+        "Classical Music",
+        "Dated"
+      ],
+      [
+        1799406000000,
+        1799409600000,
+        "Morning Edition (News from NPR)",
+        "Dated"
+      ],
+      [
+        1799409600000,
+        1799412300000,
+        "Morning Edition (News from NPR)",
+        "Dated"
+      ],
+      [
+        1799412300000,
+        1799412600000,
+        "StateImpact Oklahoma on KCCU",
+        "Special"
+      ],
+      [
+        1799412600000,
+        1799415900000,
+        "Morning Edition (News from NPR)",
+        "Dated"
+      ],
+      [
+        1799415900000,
+        1799416200000,
+        "StateImpact Oklahoma on KCCU",
+        "Special"
+      ],
+      [
+        1799416200000,
+        1799419500000,
+        "Morning Edition (News from NPR)",
+        "Dated"
+      ],
+      [
+        1799419500000,
+        1799419800000,
+        "StateImpact Oklahoma on KCCU",
+        "Special"
+      ],
+      [
+        1799419800000,
+        1799420400000,
+        "KCCU Community Focus",
+        "Special"
+      ],
+      [
+        1799420400000,
+        1799427600000,
+        "Performance Today (Classical Music)",
+        "Dated"
+      ],
+      [
+        1799427600000,
+        1799431200000,
+        "Reel Music",
+        "Dated"
+      ],
+      [
+        1799431200000,
+        1799434800000,
+        "Classical Guitar Alive",
+        "Dated"
+      ],
+      [
+        1799434800000,
+        1799442000000,
+        "Science Friday",
+        "Dated"
+      ],
+      [
+        1799442000000,
+        1799452860000,
+        "All Things Considered (NPR News)",
+        "Dated"
+      ],
+      [
+        1799452860000,
+        1799453160000,
+        "National Native News",
+        "Dated"
+      ],
+      [
+        1799453160000,
+        1799456400000,
+        "All Things Considered (NPR News)",
+        "Dated"
+      ],
+      [
+        1799456400000,
+        1799463600000,
+        "Performance Today (Classical Music)",
+        "Dated"
+      ],
+      [
+        1799463600000,
+        1799467200000,
+        "Retro Cocktail Hour",
+        "Dated"
+      ],
+      [
+        1799467200000,
+        1799474400000,
+        "KCCU JAZZ FM",
+        "Dated"
+      ],
+      [
+        1799474400000,
+        1799499600000,
+        "KCCU JAZZ FM",
+        "Dated"
+      ],
+      [
+        1799499600000,
+        1799506800000,
+        "Weekend Edition - Saturday (NPR News)",
+        "Dated"
+      ],
+      [
+        1799506800000,
+        1799510400000,
+        "The Splendid Table",
+        "Dated"
+      ],
+      [
+        1799510400000,
+        1799514000000,
+        "Wait, Wait, Don't Tell Me",
+        "Dated"
+      ],
+      [
+        1799514000000,
+        1799532000000,
+        "KCCU JAZZ FM",
+        "Dated"
+      ],
+      [
+        1799532000000,
+        1799539200000,
+        "All Things Considered (NPR News)",
+        "Dated"
+      ],
+      [
+        1799539200000,
+        1799546400000,
+        "KCCU JAZZ FM",
+        "Dated"
+      ],
+      [
+        1799546400000,
+        1799550000000,
+        "Live at the Bop Stop (Live Jazz)",
+        "Dated"
+      ],
+      [
+        1799550000000,
+        1799553600000,
+        "Night Lights Classic Jazz",
+        "Dated"
+      ],
+      [
+        1799553600000,
+        1799560800000,
+        "KCCU JAZZ FM",
+        "Dated"
+      ]
+    ],
+    "verified": "2026-12-31T12:20:29.696Z"
+  },
+  "kttz": {
+    "rows": [
+      [
+        1798610400000,
+        1798628400000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1798628400000,
+        1798635060000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798635060000,
+        1798635540000,
+        "Marketplace Morning Report",
+        "Special"
+      ],
+      [
+        1798635540000,
+        1798636740000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798636740000,
+        1798636860000,
+        "Local Newscast",
+        "Special"
+      ],
+      [
+        1798636860000,
+        1798638300000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798638300000,
+        1798638660000,
+        "Local News Feature",
+        "Special"
+      ],
+      [
+        1798638660000,
+        1798639200000,
+        "Marketplace Morning Report",
+        "Special"
+      ],
+      [
+        1798639200000,
+        1798640340000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798640340000,
+        1798640460000,
+        "Local Newscast",
+        "Special"
+      ],
+      [
+        1798640460000,
+        1798642800000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798642800000,
+        1798650000000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798650000000,
+        1798653600000,
+        "Texas Standard",
+        "Dated"
+      ],
+      [
+        1798653600000,
+        1798657200000,
+        "Think!",
+        "Dated"
+      ],
+      [
+        1798657200000,
+        1798664400000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798664400000,
+        1798674240000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798674240000,
+        1798674600000,
+        "Local News Feature",
+        "Special"
+      ],
+      [
+        1798674600000,
+        1798675200000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798675200000,
+        1798677000000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1798677000000,
+        1798678800000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1798678800000,
+        1798682400000,
+        "The World",
+        "Dated"
+      ],
+      [
+        1798682400000,
+        1798689600000,
+        "WFMT Orchestra Series",
+        "Dated"
+      ],
+      [
+        1798689600000,
+        1798693200000,
+        "With Heart and Voice",
+        "Dated"
+      ],
+      [
+        1798693200000,
+        1798696740000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1798696800000,
+        1798714800000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1798714800000,
+        1798721460000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798721460000,
+        1798721940000,
+        "Marketplace Morning Report",
+        "Special"
+      ],
+      [
+        1798721940000,
+        1798723140000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798723140000,
+        1798723260000,
+        "Local Newscast",
+        "Special"
+      ],
+      [
+        1798723260000,
+        1798725060000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798725060000,
+        1798725600000,
+        "Marketplace Morning Report",
+        "Special"
+      ],
+      [
+        1798725600000,
+        1798726740000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798726740000,
+        1798726860000,
+        "Local Newscast",
+        "Special"
+      ],
+      [
+        1798726860000,
+        1798729200000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798729200000,
+        1798736400000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798736400000,
+        1798740000000,
+        "Texas Standard",
+        "Dated"
+      ],
+      [
+        1798740000000,
+        1798743600000,
+        "Think!",
+        "Dated"
+      ],
+      [
+        1798743600000,
+        1798750800000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798750800000,
+        1798761600000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798761600000,
+        1798763400000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1798763400000,
+        1798765200000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1798765200000,
+        1798768800000,
+        "The World",
+        "Dated"
+      ],
+      [
+        1798768800000,
+        1798776000000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798776000000,
+        1798783140000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1798783200000,
+        1798801200000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1798801200000,
+        1798807860000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798807860000,
+        1798808340000,
+        "Marketplace Morning Report",
+        "Special"
+      ],
+      [
+        1798808340000,
+        1798809540000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798809540000,
+        1798809660000,
+        "Local Newscast",
+        "Special"
+      ],
+      [
+        1798809660000,
+        1798811100000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798811100000,
+        1798811460000,
+        "Local News Feature",
+        "Special"
+      ],
+      [
+        1798811460000,
+        1798812000000,
+        "Marketplace Morning Report",
+        "Special"
+      ],
+      [
+        1798812000000,
+        1798813140000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798813140000,
+        1798813260000,
+        "Local Newscast",
+        "Special"
+      ],
+      [
+        1798813260000,
+        1798815600000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1798815600000,
+        1798822800000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798822800000,
+        1798826400000,
+        "Texas Standard",
+        "Dated"
+      ],
+      [
+        1798826400000,
+        1798830000000,
+        "Think!",
+        "Dated"
+      ],
+      [
+        1798830000000,
+        1798837200000,
+        "Science Friday",
+        "Dated"
+      ],
+      [
+        1798837200000,
+        1798847040000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798847040000,
+        1798847400000,
+        "Local News Feature",
+        "Special"
+      ],
+      [
+        1798847400000,
+        1798848000000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1798848000000,
+        1798849800000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1798849800000,
+        1798851600000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1798851600000,
+        1798855200000,
+        "The World",
+        "Dated"
+      ],
+      [
+        1798855200000,
+        1798858800000,
+        "The Score",
+        "Dated"
+      ],
+      [
+        1798858800000,
+        1798866000000,
+        "Pittsburgh Symphony Orchestra",
+        "Dated"
+      ],
+      [
+        1798866000000,
+        1798869540000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1798869600000,
+        1798894800000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1798894800000,
+        1798902000000,
+        "Weekend Edition - Saturday",
+        "Dated"
+      ],
+      [
+        1798902000000,
+        1798905600000,
+        "Wait Wait... Don't Tell Me!",
+        "Dated"
+      ],
+      [
+        1798905600000,
+        1798909200000,
+        "Planet Money",
+        "Dated"
+      ],
+      [
+        1798909200000,
+        1798912800000,
+        "From the Top",
+        "Dated"
+      ],
+      [
+        1798912800000,
+        1798923600000,
+        "WFMT Opera Series",
+        "Dated"
+      ],
+      [
+        1798923600000,
+        1798927200000,
+        "Opera/ Classical Music Hour",
+        "Dated"
+      ],
+      [
+        1798927200000,
+        1798930800000,
+        "Weekend All Things Considered",
+        "Dated"
+      ],
+      [
+        1798930800000,
+        1798934400000,
+        "Sports in America",
+        "Dated"
+      ],
+      [
+        1798934400000,
+        1798938000000,
+        "This Old House",
+        "Dated"
+      ],
+      [
+        1798938000000,
+        1798941600000,
+        "Wait Wait... Don't Tell Me!",
+        "Dated"
+      ],
+      [
+        1798941600000,
+        1798948800000,
+        "New York Philharmonic",
+        "Dated"
+      ],
+      [
+        1798948800000,
+        1798955940000,
+        "Collector's Corner",
+        "Dated"
+      ],
+      [
+        1798956000000,
+        1798974000000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1798974000000,
+        1798981200000,
+        "Weekend Performance Today",
+        "Dated"
+      ],
+      [
+        1798981200000,
+        1798988400000,
+        "Weekend Edition - Sunday",
+        "Dated"
+      ],
+      [
+        1798988400000,
+        1798999200000,
+        "Sunday Baroque",
+        "Dated"
+      ],
+      [
+        1798999200000,
+        1799006400000,
+        "Weekend Performance Today",
+        "Dated"
+      ],
+      [
+        1799006400000,
+        1799013600000,
+        "Pipedreams",
+        "Dated"
+      ],
+      [
+        1799013600000,
+        1799017200000,
+        "Weekend All Things Considered",
+        "Dated"
+      ],
+      [
+        1799017200000,
+        1799020800000,
+        "Selected Shorts",
+        "Dated"
+      ],
+      [
+        1799020800000,
+        1799024400000,
+        "A Way With Words",
+        "Dated"
+      ],
+      [
+        1799024400000,
+        1799031600000,
+        "Mountain Stage",
+        "Dated"
+      ],
+      [
+        1799031600000,
+        1799035200000,
+        "The Footlight Parade",
+        "Dated"
+      ],
+      [
+        1799035200000,
+        1799038800000,
+        "Chamber Music Society of Lincoln Center",
+        "Dated"
+      ],
+      [
+        1799038800000,
+        1799042340000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1799042400000,
+        1799060400000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1799060400000,
+        1799067060000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799067060000,
+        1799067540000,
+        "Marketplace Morning Report",
+        "Special"
+      ],
+      [
+        1799067540000,
+        1799068740000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799068740000,
+        1799068860000,
+        "Local Newscast",
+        "Special"
+      ],
+      [
+        1799068860000,
+        1799070660000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799070660000,
+        1799071200000,
+        "Marketplace Morning Report",
+        "Special"
+      ],
+      [
+        1799071200000,
+        1799072340000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799072340000,
+        1799072460000,
+        "Local Newscast",
+        "Special"
+      ],
+      [
+        1799072460000,
+        1799074800000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799074800000,
+        1799082000000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799082000000,
+        1799085600000,
+        "Texas Standard",
+        "Dated"
+      ],
+      [
+        1799085600000,
+        1799089200000,
+        "Think!",
+        "Dated"
+      ],
+      [
+        1799089200000,
+        1799096400000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799096400000,
+        1799107200000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799107200000,
+        1799109000000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799109000000,
+        1799110800000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799110800000,
+        1799114400000,
+        "The World",
+        "Dated"
+      ],
+      [
+        1799114400000,
+        1799121600000,
+        "SymphonyCast",
+        "Dated"
+      ],
+      [
+        1799121600000,
+        1799125200000,
+        "Harmonia",
+        "Dated"
+      ],
+      [
+        1799125200000,
+        1799128740000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1799128800000,
+        1799146800000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1799146800000,
+        1799153460000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799153460000,
+        1799153940000,
+        "Marketplace Morning Report",
+        "Special"
+      ],
+      [
+        1799153940000,
+        1799155140000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799155140000,
+        1799155260000,
+        "Local Newscast",
+        "Special"
+      ],
+      [
+        1799155260000,
+        1799157060000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799157060000,
+        1799157600000,
+        "Marketplace Morning Report",
+        "Special"
+      ],
+      [
+        1799157600000,
+        1799158740000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799158740000,
+        1799158860000,
+        "Local Newscast",
+        "Special"
+      ],
+      [
+        1799158860000,
+        1799161200000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799161200000,
+        1799168400000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799168400000,
+        1799172000000,
+        "Texas Standard",
+        "Dated"
+      ],
+      [
+        1799172000000,
+        1799175600000,
+        "Think!",
+        "Dated"
+      ],
+      [
+        1799175600000,
+        1799182800000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799182800000,
+        1799193600000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799193600000,
+        1799195400000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799195400000,
+        1799197200000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799197200000,
+        1799200800000,
+        "The World",
+        "Dated"
+      ],
+      [
+        1799200800000,
+        1799208000000,
+        "Chicago Symphony Orchestra",
+        "Dated"
+      ],
+      [
+        1799208000000,
+        1799211600000,
+        "Classical Guitar Alive",
+        "Dated"
+      ],
+      [
+        1799211600000,
+        1799215140000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1799215200000,
+        1799233200000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1799233200000,
+        1799239860000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799239860000,
+        1799240340000,
+        "Marketplace Morning Report",
+        "Special"
+      ],
+      [
+        1799240340000,
+        1799241540000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799241540000,
+        1799241660000,
+        "Local Newscast",
+        "Special"
+      ],
+      [
+        1799241660000,
+        1799243100000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799243100000,
+        1799243460000,
+        "Local News Feature",
+        "Special"
+      ],
+      [
+        1799243460000,
+        1799244000000,
+        "Marketplace Morning Report",
+        "Special"
+      ],
+      [
+        1799244000000,
+        1799245140000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799245140000,
+        1799245260000,
+        "Local Newscast",
+        "Special"
+      ],
+      [
+        1799245260000,
+        1799247600000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799247600000,
+        1799254800000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799254800000,
+        1799258400000,
+        "Texas Standard",
+        "Dated"
+      ],
+      [
+        1799258400000,
+        1799262000000,
+        "Think!",
+        "Dated"
+      ],
+      [
+        1799262000000,
+        1799269200000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799269200000,
+        1799279040000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799279040000,
+        1799279400000,
+        "Local News Feature",
+        "Special"
+      ],
+      [
+        1799279400000,
+        1799280000000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799280000000,
+        1799281800000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799281800000,
+        1799283600000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799283600000,
+        1799287200000,
+        "The World",
+        "Dated"
+      ],
+      [
+        1799287200000,
+        1799294400000,
+        "WFMT Orchestra Series",
+        "Dated"
+      ],
+      [
+        1799294400000,
+        1799298000000,
+        "With Heart and Voice",
+        "Dated"
+      ],
+      [
+        1799298000000,
+        1799301540000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1799301600000,
+        1799319600000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1799319600000,
+        1799326260000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799326260000,
+        1799326740000,
+        "Marketplace Morning Report",
+        "Special"
+      ],
+      [
+        1799326740000,
+        1799327940000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799327940000,
+        1799328060000,
+        "Local Newscast",
+        "Special"
+      ],
+      [
+        1799328060000,
+        1799329860000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799329860000,
+        1799330400000,
+        "Marketplace Morning Report",
+        "Special"
+      ],
+      [
+        1799330400000,
+        1799331540000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799331540000,
+        1799331660000,
+        "Local Newscast",
+        "Special"
+      ],
+      [
+        1799331660000,
+        1799334000000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799334000000,
+        1799341200000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799341200000,
+        1799344800000,
+        "Texas Standard",
+        "Dated"
+      ],
+      [
+        1799344800000,
+        1799348400000,
+        "Think!",
+        "Dated"
+      ],
+      [
+        1799348400000,
+        1799355600000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799355600000,
+        1799366400000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799366400000,
+        1799368200000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799368200000,
+        1799370000000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799370000000,
+        1799373600000,
+        "The World",
+        "Dated"
+      ],
+      [
+        1799373600000,
+        1799380800000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799380800000,
+        1799387940000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1799388000000,
+        1799406000000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1799406000000,
+        1799412660000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799412660000,
+        1799413140000,
+        "Marketplace Morning Report",
+        "Special"
+      ],
+      [
+        1799413140000,
+        1799414340000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799414340000,
+        1799414460000,
+        "Local Newscast",
+        "Special"
+      ],
+      [
+        1799414460000,
+        1799415900000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799415900000,
+        1799416260000,
+        "Local News Feature",
+        "Special"
+      ],
+      [
+        1799416260000,
+        1799416800000,
+        "Marketplace Morning Report",
+        "Special"
+      ],
+      [
+        1799416800000,
+        1799417940000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799417940000,
+        1799418060000,
+        "Local Newscast",
+        "Special"
+      ],
+      [
+        1799418060000,
+        1799420400000,
+        "Morning Edition",
+        "Dated"
+      ],
+      [
+        1799420400000,
+        1799427600000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799427600000,
+        1799431200000,
+        "Texas Standard",
+        "Dated"
+      ],
+      [
+        1799431200000,
+        1799434800000,
+        "Think!",
+        "Dated"
+      ],
+      [
+        1799434800000,
+        1799442000000,
+        "Science Friday",
+        "Dated"
+      ],
+      [
+        1799442000000,
+        1799451840000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799451840000,
+        1799452200000,
+        "Local News Feature",
+        "Special"
+      ],
+      [
+        1799452200000,
+        1799452800000,
+        "All Things Considered",
+        "Dated"
+      ],
+      [
+        1799452800000,
+        1799454600000,
+        "Marketplace",
+        "Dated"
+      ],
+      [
+        1799454600000,
+        1799456400000,
+        "The Daily",
+        "Dated"
+      ],
+      [
+        1799456400000,
+        1799460000000,
+        "The World",
+        "Dated"
+      ],
+      [
+        1799460000000,
+        1799463600000,
+        "The Score",
+        "Dated"
+      ],
+      [
+        1799463600000,
+        1799470800000,
+        "Pittsburgh Symphony Orchestra",
+        "Dated"
+      ],
+      [
+        1799470800000,
+        1799474340000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1799474400000,
+        1799499600000,
+        "PubJazz",
+        "Dated"
+      ],
+      [
+        1799499600000,
+        1799506800000,
+        "Weekend Edition - Saturday",
+        "Dated"
+      ],
+      [
+        1799506800000,
+        1799510400000,
+        "Wait Wait... Don't Tell Me!",
+        "Dated"
+      ],
+      [
+        1799510400000,
+        1799514000000,
+        "Planet Money",
+        "Dated"
+      ],
+      [
+        1799514000000,
+        1799517600000,
+        "From the Top",
+        "Dated"
+      ],
+      [
+        1799517600000,
+        1799528400000,
+        "WFMT Opera Series",
+        "Dated"
+      ],
+      [
+        1799528400000,
+        1799532000000,
+        "Opera/ Classical Music Hour",
+        "Dated"
+      ],
+      [
+        1799532000000,
+        1799535600000,
+        "Weekend All Things Considered",
+        "Dated"
+      ],
+      [
+        1799535600000,
+        1799539200000,
+        "Sports in America",
+        "Dated"
+      ],
+      [
+        1799539200000,
+        1799542800000,
+        "This Old House",
+        "Dated"
+      ],
+      [
+        1799542800000,
+        1799546400000,
+        "Wait Wait... Don't Tell Me!",
+        "Dated"
+      ],
+      [
+        1799546400000,
+        1799553600000,
+        "New York Philharmonic",
+        "Dated"
+      ],
+      [
+        1799553600000,
+        1799560740000,
+        "Collector's Corner",
+        "Dated"
+      ]
+    ],
+    "verified": "2026-12-31T12:20:30.824Z"
+  },
+  "wfsq": {
+    "rows": [
+      [
+        1798606800000,
+        1798628400000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798628400000,
+        1798639200000,
+        "Beethoven Satellite Network",
+        "Dated"
+      ],
+      [
+        1798639200000,
+        1798646400000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798646400000,
+        1798653600000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798653600000,
+        1798693140000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798693200000,
+        1798714800000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798714800000,
+        1798725600000,
+        "Beethoven Satellite Network",
+        "Dated"
+      ],
+      [
+        1798725600000,
+        1798732800000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798732800000,
+        1798740000000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798740000000,
+        1798761600000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798761600000,
+        1798765200000,
+        "From the Top",
+        "Dated"
+      ],
+      [
+        1798765200000,
+        1798779540000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798779600000,
+        1798801200000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798801200000,
+        1798812000000,
+        "Beethoven Satellite Network",
+        "Dated"
+      ],
+      [
+        1798812000000,
+        1798819200000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798819200000,
+        1798826400000,
+        "New Year's Day from Vienna 2027",
+        "Special"
+      ],
+      [
+        1798826400000,
+        1798833600000,
+        "Performance Today",
+        "Special"
+      ],
+      [
+        1798833600000,
+        1798837200000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798837200000,
+        1798844400000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798844400000,
+        1798851600000,
+        "Classical 24",
+        "Special"
+      ],
+      [
+        1798851600000,
+        1798865940000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798866000000,
+        1798887600000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798887600000,
+        1798898400000,
+        "Beethoven Satellite Network",
+        "Dated"
+      ],
+      [
+        1798898400000,
+        1798902000000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798902000000,
+        1798909200000,
+        "Performance Today Weekend",
+        "Dated"
+      ],
+      [
+        1798909200000,
+        1798912800000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798912800000,
+        1798927200000,
+        "The Metropolitan Opera",
+        "Dated"
+      ],
+      [
+        1798927200000,
+        1798952400000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798952400000,
+        1798974000000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798974000000,
+        1798984800000,
+        "Beethoven Satellite Network",
+        "Dated"
+      ],
+      [
+        1798984800000,
+        1798992000000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1798992000000,
+        1799006400000,
+        "Sunday Baroque",
+        "Dated"
+      ],
+      [
+        1799006400000,
+        1799010000000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799010000000,
+        1799013600000,
+        "From the Top",
+        "Special"
+      ],
+      [
+        1799013600000,
+        1799017200000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799017200000,
+        1799020800000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799020800000,
+        1799028000000,
+        "Pipedreams",
+        "Dated"
+      ],
+      [
+        1799028000000,
+        1799031600000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799031600000,
+        1799038740000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799038800000,
+        1799060400000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799060400000,
+        1799071200000,
+        "Beethoven Satellite Network",
+        "Dated"
+      ],
+      [
+        1799071200000,
+        1799078400000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799078400000,
+        1799085600000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799085600000,
+        1799125140000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799125200000,
+        1799146800000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799146800000,
+        1799157600000,
+        "Beethoven Satellite Network",
+        "Dated"
+      ],
+      [
+        1799157600000,
+        1799164800000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799164800000,
+        1799172000000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799172000000,
+        1799211540000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799211600000,
+        1799233200000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799233200000,
+        1799244000000,
+        "Beethoven Satellite Network",
+        "Dated"
+      ],
+      [
+        1799244000000,
+        1799251200000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799251200000,
+        1799258400000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799258400000,
+        1799297940000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799298000000,
+        1799319600000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799319600000,
+        1799330400000,
+        "Beethoven Satellite Network",
+        "Dated"
+      ],
+      [
+        1799330400000,
+        1799337600000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799337600000,
+        1799344800000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799344800000,
+        1799366400000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799366400000,
+        1799370000000,
+        "From the Top",
+        "Dated"
+      ],
+      [
+        1799370000000,
+        1799384340000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799384400000,
+        1799406000000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799406000000,
+        1799416800000,
+        "Beethoven Satellite Network",
+        "Dated"
+      ],
+      [
+        1799416800000,
+        1799424000000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799424000000,
+        1799431200000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799431200000,
+        1799438400000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799438400000,
+        1799442000000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799442000000,
+        1799449200000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799449200000,
+        1799456400000,
+        "Classical 24",
+        "Special"
+      ],
+      [
+        1799456400000,
+        1799470740000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799470800000,
+        1799492400000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799492400000,
+        1799503200000,
+        "Beethoven Satellite Network",
+        "Dated"
+      ],
+      [
+        1799503200000,
+        1799506800000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799506800000,
+        1799514000000,
+        "Performance Today Weekend",
+        "Dated"
+      ],
+      [
+        1799514000000,
+        1799517600000,
+        "Classical 24",
+        "Dated"
+      ],
+      [
+        1799517600000,
+        1799532000000,
+        "The Metropolitan Opera",
+        "Dated"
+      ],
+      [
+        1799532000000,
+        1799557200000,
+        "Classical 24",
+        "Dated"
+      ]
+    ],
+    "verified": "2026-12-31T12:20:32.136Z"
+  },
+  "wwno": {
+    "rows": [
+      [
+        1798610400000,
+        1798632000000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1798632000000,
+        1798646400000,
+        "Waking Up With WWNO Classical Network",
+        "Special"
+      ],
+      [
+        1798646400000,
+        1798657200000,
+        "Classical Music Midday",
+        "Dated"
+      ],
+      [
+        1798657200000,
+        1798664400000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798664400000,
+        1798675200000,
+        "Classical Music Midday",
+        "Dated"
+      ],
+      [
+        1798675200000,
+        1798682400000,
+        "Chicago Symphony Orchestra",
+        "Dated"
+      ],
+      [
+        1798682400000,
+        1798686000000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1798686000000,
+        1798696800000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1798696800000,
+        1798718400000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1798718400000,
+        1798732800000,
+        "Waking Up With WWNO Classical Network",
+        "Special"
+      ],
+      [
+        1798732800000,
+        1798743600000,
+        "Classical Music Midday",
+        "Dated"
+      ],
+      [
+        1798743600000,
+        1798750800000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798750800000,
+        1798761600000,
+        "Classical Music Midday",
+        "Special"
+      ],
+      [
+        1798761600000,
+        1798765200000,
+        "Fiesta!",
+        "Dated"
+      ],
+      [
+        1798765200000,
+        1798768800000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1798768800000,
+        1798772400000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1798772400000,
+        1798783200000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1798783200000,
+        1798804800000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1798804800000,
+        1798819200000,
+        "Waking Up With WWNO Classical Network",
+        "Dated"
+      ],
+      [
+        1798819200000,
+        1798830000000,
+        "Classical Music Midday",
+        "Dated"
+      ],
+      [
+        1798830000000,
+        1798837200000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798837200000,
+        1798840800000,
+        "St. Olaf Christmas Special",
+        "Special"
+      ],
+      [
+        1798840800000,
+        1798851600000,
+        "Classical Music Midday",
+        "Dated"
+      ],
+      [
+        1798851600000,
+        1798855200000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1798855200000,
+        1798858800000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1798858800000,
+        1798869600000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1798869600000,
+        1798891200000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1798891200000,
+        1798905600000,
+        "Waking Up With WWNO Classical Network",
+        "Dated"
+      ],
+      [
+        1798905600000,
+        1798912800000,
+        "Classical Music Midday",
+        "Dated"
+      ],
+      [
+        1798912800000,
+        1798927200000,
+        "The Metropolitan Opera",
+        "Dated"
+      ],
+      [
+        1798927200000,
+        1798934400000,
+        "Classical Music Midday",
+        "Dated"
+      ],
+      [
+        1798934400000,
+        1798941600000,
+        "SymphonyCast",
+        "Dated"
+      ],
+      [
+        1798941600000,
+        1798956000000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1798956000000,
+        1798977600000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1798977600000,
+        1798981200000,
+        "Continuum (Early Music)",
+        "Special"
+      ],
+      [
+        1798981200000,
+        1798992000000,
+        "Waking Up With WWNO Classical Network",
+        "Special"
+      ],
+      [
+        1798992000000,
+        1799010000000,
+        "Classical Music Midday",
+        "Dated"
+      ],
+      [
+        1799010000000,
+        1799024400000,
+        "Classical Music Midday",
+        "Dated"
+      ],
+      [
+        1799024400000,
+        1799028000000,
+        "From the Top",
+        "Dated"
+      ],
+      [
+        1799028000000,
+        1799031600000,
+        "Continuum (Early Music)",
+        "Dated"
+      ],
+      [
+        1799031600000,
+        1799042400000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1799042400000,
+        1799064000000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1799064000000,
+        1799078400000,
+        "Waking Up With WWNO Classical Network",
+        "Special"
+      ],
+      [
+        1799078400000,
+        1799089200000,
+        "Classical Music Midday",
+        "Dated"
+      ],
+      [
+        1799089200000,
+        1799096400000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799096400000,
+        1799107200000,
+        "Classical Music Midday",
+        "Dated"
+      ],
+      [
+        1799107200000,
+        1799114400000,
+        "New York Philharmonic",
+        "Dated"
+      ],
+      [
+        1799114400000,
+        1799118000000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1799118000000,
+        1799128800000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1799128800000,
+        1799150400000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1799150400000,
+        1799164800000,
+        "Waking Up With WWNO Classical Network",
+        "Special"
+      ],
+      [
+        1799164800000,
+        1799175600000,
+        "Classical Music Midday",
+        "Dated"
+      ],
+      [
+        1799175600000,
+        1799182800000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799182800000,
+        1799197200000,
+        "Classical Music Midday",
+        "Dated"
+      ],
+      [
+        1799197200000,
+        1799200800000,
+        "Chamber Music Society of Lincoln Center",
+        "Dated"
+      ],
+      [
+        1799200800000,
+        1799204400000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1799204400000,
+        1799215200000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1799215200000,
+        1799236800000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1799236800000,
+        1799251200000,
+        "Waking Up With WWNO Classical Network",
+        "Special"
+      ],
+      [
+        1799251200000,
+        1799262000000,
+        "Classical Music Midday",
+        "Dated"
+      ],
+      [
+        1799262000000,
+        1799269200000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799269200000,
+        1799280000000,
+        "Classical Music Midday",
+        "Dated"
+      ],
+      [
+        1799280000000,
+        1799287200000,
+        "Chicago Symphony Orchestra",
+        "Dated"
+      ],
+      [
+        1799287200000,
+        1799290800000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1799290800000,
+        1799301600000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1799301600000,
+        1799323200000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1799323200000,
+        1799337600000,
+        "Waking Up With WWNO Classical Network",
+        "Special"
+      ],
+      [
+        1799337600000,
+        1799348400000,
+        "Classical Music Midday",
+        "Dated"
+      ],
+      [
+        1799348400000,
+        1799355600000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799355600000,
+        1799366400000,
+        "Classical Music Midday",
+        "Special"
+      ],
+      [
+        1799366400000,
+        1799370000000,
+        "Fiesta!",
+        "Special"
+      ],
+      [
+        1799370000000,
+        1799373600000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1799373600000,
+        1799377200000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1799377200000,
+        1799388000000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1799388000000,
+        1799409600000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1799409600000,
+        1799424000000,
+        "Waking Up With WWNO Classical Network",
+        "Dated"
+      ],
+      [
+        1799424000000,
+        1799434800000,
+        "Classical Music Midday",
+        "Dated"
+      ],
+      [
+        1799434800000,
+        1799442000000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799442000000,
+        1799445600000,
+        "St. Olaf Christmas Special",
+        "Special"
+      ],
+      [
+        1799445600000,
+        1799456400000,
+        "Classical Music Midday",
+        "Dated"
+      ],
+      [
+        1799456400000,
+        1799460000000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1799460000000,
+        1799463600000,
+        "Exploring Music",
+        "Dated"
+      ],
+      [
+        1799463600000,
+        1799474400000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1799474400000,
+        1799496000000,
+        "Classical Music Overnight",
+        "Dated"
+      ],
+      [
+        1799496000000,
+        1799510400000,
+        "Waking Up With WWNO Classical Network",
+        "Dated"
+      ],
+      [
+        1799510400000,
+        1799517600000,
+        "Classical Music Midday",
+        "Dated"
+      ],
+      [
+        1799517600000,
+        1799532000000,
+        "The Metropolitan Opera",
+        "Dated"
+      ],
+      [
+        1799532000000,
+        1799539200000,
+        "Classical Music Midday",
+        "Dated"
+      ],
+      [
+        1799539200000,
+        1799546400000,
+        "SymphonyCast",
+        "Dated"
+      ],
+      [
+        1799546400000,
+        1799560800000,
+        "Classical Music Overnight",
+        "Dated"
+      ]
+    ],
+    "verified": "2026-12-31T12:20:33.478Z"
+  },
+  "klre": {
+    "rows": [
+      [
+        1798610400000,
+        1798628400000,
+        "Classical Overnight",
+        "Dated"
+      ],
+      [
+        1798628400000,
+        1798642800000,
+        "Classical Mornings",
+        "Dated"
+      ],
+      [
+        1798642800000,
+        1798650000000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798650000000,
+        1798664400000,
+        "Classical Middays",
+        "Dated"
+      ],
+      [
+        1798664400000,
+        1798668000000,
+        "Classical Afternoons",
+        "Dated"
+      ],
+      [
+        1798668000000,
+        1798675200000,
+        "Major and Minor Masterpieces",
+        "Dated"
+      ],
+      [
+        1798675200000,
+        1798678800000,
+        "Exploring Music with Bill McGlaughlin",
+        "Dated"
+      ],
+      [
+        1798678800000,
+        1798696740000,
+        "Classical Evenings",
+        "Dated"
+      ],
+      [
+        1798696800000,
+        1798714800000,
+        "Classical Overnight",
+        "Dated"
+      ],
+      [
+        1798714800000,
+        1798729200000,
+        "Classical Mornings",
+        "Dated"
+      ],
+      [
+        1798729200000,
+        1798736400000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798736400000,
+        1798750800000,
+        "Classical Middays",
+        "Dated"
+      ],
+      [
+        1798750800000,
+        1798761600000,
+        "Classical Afternoons",
+        "Dated"
+      ],
+      [
+        1798761600000,
+        1798765200000,
+        "Exploring Music with Bill McGlaughlin",
+        "Dated"
+      ],
+      [
+        1798765200000,
+        1798783140000,
+        "Classical Evenings",
+        "Dated"
+      ],
+      [
+        1798783200000,
+        1798801200000,
+        "Classical Overnight",
+        "Dated"
+      ],
+      [
+        1798801200000,
+        1798815600000,
+        "Classical Mornings",
+        "Dated"
+      ],
+      [
+        1798815600000,
+        1798822800000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1798822800000,
+        1798837200000,
+        "Classical Middays",
+        "Dated"
+      ],
+      [
+        1798837200000,
+        1798848000000,
+        "Classical Afternoons",
+        "Dated"
+      ],
+      [
+        1798848000000,
+        1798851600000,
+        "Exploring Music with Bill McGlaughlin",
+        "Dated"
+      ],
+      [
+        1798851600000,
+        1798869540000,
+        "Classical Evenings",
+        "Dated"
+      ],
+      [
+        1798869600000,
+        1798891200000,
+        "Classical Overnight",
+        "Dated"
+      ],
+      [
+        1798891200000,
+        1798912800000,
+        "Classical Mornings",
+        "Dated"
+      ],
+      [
+        1798912800000,
+        1798934400000,
+        "Classical Afternoons",
+        "Dated"
+      ],
+      [
+        1798934400000,
+        1798938000000,
+        "Wind & Rhythm",
+        "Dated"
+      ],
+      [
+        1798938000000,
+        1798945200000,
+        "Chicago Symphony Orchestra",
+        "Dated"
+      ],
+      [
+        1798945200000,
+        1798955940000,
+        "Classical Evenings",
+        "Dated"
+      ],
+      [
+        1798956000000,
+        1798977600000,
+        "Classical Overnight",
+        "Dated"
+      ],
+      [
+        1798977600000,
+        1799002800000,
+        "Classical Mornings",
+        "Dated"
+      ],
+      [
+        1799002800000,
+        1799006400000,
+        "Classical Guitar Alive",
+        "Dated"
+      ],
+      [
+        1799006400000,
+        1799010000000,
+        "Millennium of Music",
+        "Dated"
+      ],
+      [
+        1799010000000,
+        1799013600000,
+        "Harmonia",
+        "Dated"
+      ],
+      [
+        1799013600000,
+        1799020800000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799020800000,
+        1799024400000,
+        "With Heart and Voice",
+        "Dated"
+      ],
+      [
+        1799024400000,
+        1799031600000,
+        "Major and Minor Masterpieces",
+        "Dated"
+      ],
+      [
+        1799031600000,
+        1799042340000,
+        "Classical Evenings",
+        "Dated"
+      ],
+      [
+        1799042400000,
+        1799060400000,
+        "Classical Overnight",
+        "Dated"
+      ],
+      [
+        1799060400000,
+        1799074800000,
+        "Classical Mornings",
+        "Dated"
+      ],
+      [
+        1799074800000,
+        1799082000000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799082000000,
+        1799096400000,
+        "Classical Middays",
+        "Dated"
+      ],
+      [
+        1799096400000,
+        1799107200000,
+        "Classical Afternoons",
+        "Dated"
+      ],
+      [
+        1799107200000,
+        1799110800000,
+        "Exploring Music with Bill McGlaughlin",
+        "Dated"
+      ],
+      [
+        1799110800000,
+        1799128740000,
+        "Classical Evenings",
+        "Dated"
+      ],
+      [
+        1799128800000,
+        1799146800000,
+        "Classical Overnight",
+        "Dated"
+      ],
+      [
+        1799146800000,
+        1799161200000,
+        "Classical Mornings",
+        "Dated"
+      ],
+      [
+        1799161200000,
+        1799168400000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799168400000,
+        1799182800000,
+        "Classical Middays",
+        "Dated"
+      ],
+      [
+        1799182800000,
+        1799193600000,
+        "Classical Afternoons",
+        "Dated"
+      ],
+      [
+        1799193600000,
+        1799197200000,
+        "Exploring Music with Bill McGlaughlin",
+        "Dated"
+      ],
+      [
+        1799197200000,
+        1799215140000,
+        "Classical Evenings",
+        "Dated"
+      ],
+      [
+        1799215200000,
+        1799233200000,
+        "Classical Overnight",
+        "Dated"
+      ],
+      [
+        1799233200000,
+        1799247600000,
+        "Classical Mornings",
+        "Dated"
+      ],
+      [
+        1799247600000,
+        1799254800000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799254800000,
+        1799269200000,
+        "Classical Middays",
+        "Dated"
+      ],
+      [
+        1799269200000,
+        1799272800000,
+        "Classical Afternoons",
+        "Dated"
+      ],
+      [
+        1799272800000,
+        1799280000000,
+        "Major and Minor Masterpieces",
+        "Dated"
+      ],
+      [
+        1799280000000,
+        1799283600000,
+        "Exploring Music with Bill McGlaughlin",
+        "Dated"
+      ],
+      [
+        1799283600000,
+        1799301540000,
+        "Classical Evenings",
+        "Dated"
+      ],
+      [
+        1799301600000,
+        1799319600000,
+        "Classical Overnight",
+        "Dated"
+      ],
+      [
+        1799319600000,
+        1799334000000,
+        "Classical Mornings",
+        "Dated"
+      ],
+      [
+        1799334000000,
+        1799341200000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799341200000,
+        1799355600000,
+        "Classical Middays",
+        "Dated"
+      ],
+      [
+        1799355600000,
+        1799366400000,
+        "Classical Afternoons",
+        "Dated"
+      ],
+      [
+        1799366400000,
+        1799370000000,
+        "Exploring Music with Bill McGlaughlin",
+        "Dated"
+      ],
+      [
+        1799370000000,
+        1799387940000,
+        "Classical Evenings",
+        "Dated"
+      ],
+      [
+        1799388000000,
+        1799406000000,
+        "Classical Overnight",
+        "Dated"
+      ],
+      [
+        1799406000000,
+        1799420400000,
+        "Classical Mornings",
+        "Dated"
+      ],
+      [
+        1799420400000,
+        1799427600000,
+        "Performance Today",
+        "Dated"
+      ],
+      [
+        1799427600000,
+        1799442000000,
+        "Classical Middays",
+        "Dated"
+      ],
+      [
+        1799442000000,
+        1799452800000,
+        "Classical Afternoons",
+        "Dated"
+      ],
+      [
+        1799452800000,
+        1799456400000,
+        "Exploring Music with Bill McGlaughlin",
+        "Dated"
+      ],
+      [
+        1799456400000,
+        1799474340000,
+        "Classical Evenings",
+        "Dated"
+      ],
+      [
+        1799474400000,
+        1799496000000,
+        "Classical Overnight",
+        "Dated"
+      ],
+      [
+        1799496000000,
+        1799517600000,
+        "Classical Mornings",
+        "Dated"
+      ],
+      [
+        1799517600000,
+        1799539200000,
+        "Classical Afternoons",
+        "Dated"
+      ],
+      [
+        1799539200000,
+        1799542800000,
+        "Wind & Rhythm",
+        "Dated"
+      ],
+      [
+        1799542800000,
+        1799550000000,
+        "Chicago Symphony Orchestra",
+        "Dated"
+      ],
+      [
+        1799550000000,
+        1799560740000,
+        "Classical Evenings",
+        "Dated"
+      ]
+    ],
+    "verified": "2026-12-31T12:20:34.777Z"
   }
 }

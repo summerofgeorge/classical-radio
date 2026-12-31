@@ -1530,3 +1530,113 @@ dialog::backdrop {
     color: var(--muted);
   }
 }
+
+.clock select {
+  width: 180px;
+}
+#browseSections {
+  display: flex;
+  align-items: center;
+  gap: 5px 12px;
+  flex-wrap: wrap;
+  margin: 7px 0 14px;
+  scroll-margin-top: 12px;
+}
+#browseSections b {
+  color: var(--muted);
+  font-weight: normal;
+  font-size: 15px;
+}
+.jump {
+  color: var(--ink);
+  font-size: 15px;
+  padding: 6px 10px;
+  border-bottom: 2px solid #adb8b3;
+  font-weight: bold;
+}
+.jump:hover,
+.jump:focus-visible {
+  color: var(--wine);
+  border-color: currentColor;
+}
+.sectionBanner {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 8px 14px 8px 20px;
+  background: #2b3131;
+  color: white;
+  scroll-margin-top: 10px;
+  margin-top: 17px;
+}
+.sectionBanner.ruby {
+  background: #852b33;
+}
+.sectionBanner.forest {
+  background: #26554d;
+}
+.sectionBanner.ocean {
+  background: #344c65;
+}
+.sectionBanner h2 {
+  margin: 0;
+  color: inherit;
+  font-size: 27px;
+}
+.sectionBanner i {
+  flex: 1;
+  height: 21px;
+  opacity: 0.28;
+  background: repeating-linear-gradient(
+    to bottom,
+    currentColor 0 1px,
+    transparent 1px 5px
+  );
+}
+.backlist {
+  color: white;
+  border: 1px solid #ffffff8c;
+  border-radius: 50%;
+  height: 36px;
+  width: 36px;
+  flex: none;
+  font-size: 22px;
+  line-height: 1;
+  padding: 0;
+}
+.backlist:hover {
+  background: #ffffff24;
+}
+@media (max-width: 720px) {
+  .clock select {
+    width: 155px;
+    font-size: 13px;
+  }
+  .sectionBanner {
+    padding: 8px 9px 8px 12px;
+    gap: 8px;
+  }
+  .sectionBanner h2 {
+    font-size: 22px;
+  }
+  #browseSections {
+    gap: 4px 9px;
+  }
+  #browseSections b,
+  .jump {
+    font-size: 14px;
+    padding: 5px 0;
+  }
+}
+@media (max-width: 420px) {
+  .clock label {
+    font-size: 0;
+    gap: 0;
+  }
+  .clock select {
+    width: 163px;
+  }
+  .sectionBanner h2 {
+    font-size: 20px;
+  }
+}

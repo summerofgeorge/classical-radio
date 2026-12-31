@@ -259,5 +259,90 @@
     "reviewChecked": "2026-12-31T12:17:06.727Z",
     "audio": false,
     "issue": "robots disallows"
+  },
+  "kpac": {
+    "checked": "2026-12-31T12:20:34.787Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "kufm": {
+    "checked": "2026-12-31T12:20:34.787Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "kwmu": {
+    "checked": "2026-12-31T12:20:34.787Z",
+    "mime": "audio/mpeg",
+    "audio": true
+  },
+  "kbsu": {
+    "checked": "2026-12-31T12:20:34.787Z",
+    "mime": "audio/aacp",
+    "audio": true
+  },
+  "kuwy": {
+    "checked": "2026-12-31T12:20:34.787Z",
+    "audio": false,
+    "issue": "HTTP 405"
+  },
+  "kcnv": {
+    "checked": "2026-12-31T12:20:35.973Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "wual": {
+    "checked": "2026-12-31T12:20:36.238Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "kanu": {
+    "checked": "2026-12-31T12:20:36.354Z",
+    "audio": false,
+    "issue": "HTTP 400"
+  },
+  "kvpr": {
+    "checked": "2026-12-31T12:20:36.963Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "wkms": {
+    "checked": "2026-12-31T12:20:37.172Z",
+    "mime": "audio/mpeg",
+    "audio": true
+  },
+  "kttzhd2": {
+    "checked": "2026-12-31T12:20:37.694Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "kacu": {
+    "checked": "2026-12-31T12:20:38.104Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "kccu": {
+    "checked": "2026-12-31T12:20:38.240Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "kttz": {
+    "checked": "2026-12-31T12:20:38.409Z",
+    "audio": false,
+    "issue": "robots disallows"
+  },
+  "wfsq": {
+    "checked": "2026-12-31T12:20:38.414Z",
+    "audio": false,
+    "issue": "HTTP 400"
+  },
+  "wwno": {
+    "checked": "2026-12-31T12:20:39.391Z",
+    "mime": "audio/aac",
+    "audio": true
+  },
+  "klre": {
+    "checked": "2026-12-31T12:20:39.419Z",
+    "audio": false,
+    "issue": "robots disallows"
   }
 }

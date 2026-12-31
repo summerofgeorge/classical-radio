@@ -94,6 +94,12 @@ const zones = {
 };
 const defaultZone =
   Intl.DateTimeFormat().resolvedOptions().timeZone || "America/New_York";
+let zoneChoice = read("selectedZone", "");
+function applyInstant(ms) {
+  f.at = toWall(ms, f.zone);
+  f.fold = "";
+  if (bounds(f, now)[0] !== Math.floor(ms / minute) * minute) f.fold = "later";
+}
 const defaults = {
   when: "now",
   zone: defaultZone,
@@ -120,6 +126,7 @@ let now = Date.now(),
   map,
   position,
   more = false,
+  offset = 0,
   limit = 36,
   gridStart,
   active,
@@ -137,6 +144,7 @@ function fmt(t, type = "time", zone = f.zone) {
         timeZone: zone,
         ...{
           time: { hour: "numeric", minute: "2-digit" },
+          hour24: { hour: "2-digit", hourCycle: "h23" },
           short: { weekday: "short", month: "short", day: "numeric" },
           long: { weekday: "long", month: "long", day: "numeric" },
           clock: { hour: "numeric", minute: "2-digit", timeZoneName: "short" },
@@ -186,7 +194,9 @@ function stateFromURL() {
     [...query.keys()].some((x) => x in labels || x === "when")
       ? {}
       : read("preferences", {});
-  f = { ...defaults, ...init };
+  zoneChoice = query.get("zone") || read("selectedZone", "");
+  f = { ...defaults, ...init, zone: zoneChoice || defaultZone };
+  if (f.when === "custom" && !f.at) f.when = "now";
   for (let [key, value] of query)
     if (
       [...Object.keys(labels), "when", "at", "group", "fold"].includes(key) &&
@@ -194,21 +204,34 @@ function stateFromURL() {
     )
       f[key] = value;
   if (!Object.hasOwn(periods, f.when)) f.when = "now";
-  if (f.when === "custom" && !f.at) f.when = "now";
-  expanded = f.when === "custom";
+
   if (f.near === "device" && !position) delete f.near;
   try {
     fmt(now, "time", f.zone);
   } catch {
+    zoneChoice = "";
     f.zone = defaultZone;
   }
+  if (f.when === "custom" && /^\d{11,14}$/.test(query.get("instant") || ""))
+    applyInstant(Number(query.get("instant")));
+  if (f.when === "custom" && !f.at) f.when = "now";
+  expanded = f.when === "custom";
   if (!["50", "100", "200", "500", "1000"].includes(f.radius)) f.radius = "200";
 }
 function persist() {
   let prefs = { ...f };
-  for (let k of ["when", "at", "fold", "q", "favorites"]) delete prefs[k];
+  for (let k of ["when", "at", "fold", "q", "favorites", "zone"])
+    delete prefs[k];
   if (prefs.near === "device") delete prefs.near;
   save("preferences", prefs);
+}
+function encodeInstant(u) {
+  try {
+    u.searchParams.set("instant", String(bounds(f, now)[0]));
+    for (const k of ["at", "fold", "zone"]) u.searchParams.delete(k);
+  } catch {
+    /* Invalid clock changes are explained in results. */
+  }
 }
 function address(dest = view) {
   let u = new URL(routes[dest], location.href);
@@ -219,10 +242,12 @@ function address(dest = view) {
         v &&
         v !== "device" &&
         k !== "when" &&
+        (k !== "zone" || !!zoneChoice) &&
         (k !== "radius" || f.near) &&
         ((k !== "at" && k !== "fold") || f.when === "custom")
       )
         u.searchParams.set(k, v);
+    if (f.when === "custom" && f.at && !zoneChoice) encodeInstant(u);
   }
   return u;
 }
@@ -238,6 +263,7 @@ function navigate(dest, reset = false) {
   history.pushState({}, "", address(dest));
   view = dest;
   gridStart = null;
+  offset = 0;
   limit = 36;
   render();
   window.scrollTo(0, 0);
@@ -300,20 +326,27 @@ const stationOptions = (city) =>
       .map((s) => [s.id, city ? s.city + ", " + s.state : stationName(s)]),
   );
 const timezone = () =>
-  select("zone", {
-    [defaultZone]:
-      "Device · " + defaultZone.split("/").pop().replaceAll("_", " "),
-    ...zones,
-    ...Object.fromEntries(
-      unique([
-        ...stations.map((s) => s.zone),
-        ...Intl.supportedValuesOf("timeZone"),
-        f.zone,
-      ])
-        .filter((x) => !zones[x] && x !== defaultZone)
-        .map((x) => [x, x.replaceAll("_", " ")]),
-    ),
-  });
+  select(
+    "zone",
+    {
+      "":
+        "Automatic · " +
+        (zones[defaultZone] ||
+          defaultZone.split("/").pop().replaceAll("_", " ")),
+      ...zones,
+      ...Object.fromEntries(
+        unique([
+          ...stations.map((s) => s.zone),
+          ...Intl.supportedValuesOf("timeZone"),
+          f.zone,
+        ])
+          .filter((x) => !zones[x])
+          .map((x) => [x, x.replaceAll("_", " ")]),
+      ),
+    },
+    "",
+    zoneChoice,
+  );
 function heading(h) {
   return `<section class="intro"><div><p class="eyebrow" id="date">${fmt(now, "long")}</p><h1>${h}</h1></div><div class="clock"><strong id="clock">${fmt(now, "clock")}</strong>${timezone()}</div></section>`;
 }
@@ -412,29 +445,106 @@ function flags(s) {
 function listing(e, alts = [], near) {
   const { p, s } = e;
   const today = dayLabel(e.a) === dayLabel(now);
+  const familiar =
+    p.host &&
+    /^(Classical Music|Mornings|Middays|Afternoons|Evenings|Mid-Days|Classical Weekend)$/i.test(
+      p.title,
+    );
   return `<article class="listing">
  <div class="times">${!today || !["now", "hour", "three", "soon"].includes(f.when) ? `<small>${dayLabel(e.a)}</small>` : ""}<b>${time(e.a)}</b><span>– ${time(e.b)}${dayLabel(e.a) !== dayLabel(e.b) ? " +1" : ""}</span>${progress(e)}</div>
  <div class="program"><div class="byline">${tag(p)}${p.provider && p.provider !== s.code ? esc(p.provider) : p.tags[0] !== "General" ? esc(p.tags[0]) : ""}${flags(s)}</div>
- <h3>${eventButton(e)}</h3>${p.host ? `<div class="host">with ${hostButton(p)}</div>` : ""}
+ <h3>${familiar ? eventButton(e, esc(p.host)) : eventButton(e)}</h3>${familiar ? `<div class="host">${esc(p.title)} · ${button("host", "Host schedule", "under", `data-id="${esc(p.host)}"`)}</div>` : p.host ? `<div class="host">with ${hostButton(p)}</div>` : ""}
  ${alts.length ? `<details><summary>${alts.length + 1} stations · compare sources</summary><p>Matching series and time. Episodes and audio can differ.</p>${[e, ...alts].map((x) => `<div class="alt">${station(x.s)} ${esc(x.s.city)} ${eventButton(x, "Details", "link")} ${listen(x.s)}</div>`).join("")}</details>` : ""}</div>
  <div class="place"><div>${station(s)} <span>${esc(s.frequency)}</span></div><div class="stationName">${esc(s.name)}</div>${esc(locationLabel(s))}${near ? " · " + Math.round(distance(s, near)) + " mi" : ""}</div>
  <div class="tune">${on(e) ? listen(s) : e.a > now ? button("ics", "+ Calendar", "secondary", `data-id="${e.id}"`) : eventButton(e, "Details", "link")}${favorite(s.id, s.code)}</div></article>`;
 }
+const sections = {
+  Local: ["Station-produced", "From the station", "ruby"],
+  Regional: ["Regional", "Across the region", "forest"],
+  Mixed: ["Shared", "Shared broadcasts", "ocean"],
+  National: ["Shared", "Shared broadcasts", "ocean"],
+  International: ["Shared", "Shared broadcasts", "ocean"],
+  Unknown: ["More shows", "More to explore", "ink"],
+};
+const parts = [
+  ["Overnight", "ink"],
+  ["Morning", "ruby"],
+  ["Afternoon", "forest"],
+  ["Evening", "ocean"],
+];
 function listHTML(hits, near) {
   const groups = group(hits, f.group === "yes");
-  return (
-    groups
-      .slice(0, limit)
-      .map(([e, ...alts]) => listing(e, alts, near))
-      .join("") +
-    (groups.length > limit
-      ? button(
-          "load",
-          "Show more programs · " + (groups.length - limit) + " left",
-          "secondary load",
-        )
-      : "")
-  );
+  const snapshot = ["now", "custom"].includes(f.when);
+  const sectionsByTime = ["today", "week", "tomorrow"].includes(f.when);
+  const split = groups.length > 5 && (snapshot || sectionsByTime);
+  const headings = new Map(),
+    links = new Map();
+  const cutoff = sectionsByTime ? bounds(f, now)[0] : 0;
+  let preceding;
+  if (split)
+    groups.forEach(([e], index) => {
+      const ts = Math.max(cutoff, e.a);
+      let [jump, label, tint] = sections[e.p.origin];
+      if (!snapshot) {
+        const [part, color] = parts[Math.floor(+fmt(ts, "hour24") / 6)];
+        label = dayLabel(ts) + " · " + part;
+        jump = f.when === "week" ? dayLabel(ts) : part;
+        tint = color;
+      }
+      if (preceding !== label) {
+        headings.set(index, { label, tint });
+        if (!links.has(jump)) links.set(jump, index);
+        preceding = label;
+      }
+    });
+  if (offset >= groups.length) offset = 0;
+  const nav =
+    links.size > 1
+      ? '<nav id="browseSections" aria-label="Jump to listings" tabindex="-1"><b>Jump to</b>' +
+        [...links]
+          .map(([name, i]) =>
+            button("jumpto", esc(name), "jump", 'data-id="' + i + '"'),
+          )
+          .join("") +
+        "</nav>"
+      : "";
+  let html = nav;
+  if (offset > 0)
+    html += button("jumpto", "↑ Start of listings", "link", 'data-id="0"');
+  const end = snapshot
+    ? groups.length
+    : Math.min(groups.length, offset + limit);
+  for (let i = offset; i < end; i++) {
+    const [e, ...alts] = groups[i],
+      h = headings.get(i);
+    if (h && (headings.size > 1 || sectionsByTime)) {
+      html +=
+        '<div class="sectionBanner ' +
+        h.tint +
+        '" id="band-' +
+        i +
+        '" tabindex="-1"><h2>' +
+        esc(h.label) +
+        '</h2><i aria-hidden="true"></i>' +
+        (nav
+          ? button(
+              "backlist",
+              "↑",
+              "backlist",
+              'aria-label="Back to section links"',
+            )
+          : "") +
+        "</div>";
+    }
+    html += listing(e, alts, near);
+  }
+  if (end < groups.length)
+    html += button(
+      "load",
+      "Show more programs · " + (groups.length - end) + " left",
+      "secondary load",
+    );
+  return html;
 }
 function views() {
   return `<div class="switch"><div class="tabs" aria-label="Guide view">${["list", "grid", "map"].map((k, i) => button("view", icon(k) + ["List", "Guide", "Map"][i], "", `data-id="${k}" aria-pressed="${view === k || (k === "list" && view === "mine")}"`)).join("")}</div><div id="count" role="status"></div></div><div id="results"></div>`;
@@ -573,7 +683,7 @@ async function showMap(hits, near) {
           icon: L.divIcon({
             html: `<span>${favs.has(s.id) ? "♥" : esc(city.code)}</span>`,
             className: "school-pin " + (local ? "local" : ""),
-            iconSize: [42, 35],
+            iconSize: [city.code.length > 5 ? 58 : 42, 35],
           }),
         }));
         marker.bindPopup(
@@ -934,6 +1044,7 @@ function download(content, type, name) {
 }
 function changed(key, rebuild = false) {
   gridStart = null;
+  offset = 0;
   limit = 36;
   persist();
   updateURL();
@@ -1080,6 +1191,22 @@ document.addEventListener("click", async (ev) => {
       el.setAttribute("aria-expanded", more);
       el.innerHTML = icon("filter") + (more ? "Fewer filters" : "More filters");
       break;
+    case "backlist":
+      $("#browseSections")?.focus({ preventScroll: true });
+      $("#browseSections")?.scrollIntoView({ block: "start" });
+      break;
+    case "jumpto": {
+      const target = Number(id);
+      if (!$("#band-" + target)) {
+        offset = target;
+        limit = 36;
+        results();
+      }
+      const marker = $("#band-" + target) || $("#content .title");
+      marker?.focus({ preventScroll: true });
+      marker?.scrollIntoView({ block: "start" });
+      break;
+    }
     case "load": {
       const n = all(".listing").length;
       limit += 40;
@@ -1131,6 +1258,8 @@ document.addEventListener("click", async (ev) => {
     }
     case "share": {
       let u = address();
+      u.searchParams.delete("zone");
+      if (f.when === "custom") encodeInstant(u);
       if (f.when === "now" && view === "mine")
         u.searchParams.set("favorites", "1");
       try {
@@ -1193,7 +1322,18 @@ document.addEventListener("change", async (ev) => {
     { id, checked, value } = el,
     key = el.dataset.key;
   if (key) {
-    f[key] = value;
+    if (key === "zone") {
+      let instant;
+      if (f.when === "custom") {
+        try {
+          instant = bounds(f, now)[0];
+        } catch {}
+      }
+      zoneChoice = value;
+      save("selectedZone", zoneChoice);
+      f.zone = value || defaultZone;
+      if (instant != null) applyInstant(instant);
+    } else f[key] = value;
     changed(key, ["origin", "zone"].includes(key));
     return;
   }
@@ -1244,6 +1384,8 @@ document.addEventListener("change", async (ev) => {
   }
 });
 window.addEventListener("popstate", () => {
+  offset = 0;
+  limit = 36;
   stateFromURL();
   gridStart = null;
   render();
