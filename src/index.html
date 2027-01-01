@@ -28,12 +28,20 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#1f2120" />
     <meta name="referrer" content="strict-origin" />
-    <link rel="icon" href="./favicon-32.png" />
-    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
-    <link rel="stylesheet" href="./styles.css?v=10" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="application-name" content="Classical Radio Watch" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Radio Watch" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=2" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png?v=2" />
+    <link rel="icon" type="image/png" sizes="64x64" href="./favicon.png?v=2" />
+    <link rel="icon" type="image/svg+xml" sizes="any" href="./favicon.svg" />
+    <link rel="stylesheet" href="./styles.css?v=11" />
     <link rel="stylesheet" href="./vendor/leaflet/leaflet.css" />
     <link rel="stylesheet" href="./vendor/cluster/MarkerCluster.css" />
-    <script type="module" src="./app.js?v=11"></script>
+    <script type="module" src="./app.js?v=12"></script>
   </head>
   <body>
     <a href="#main" class="skip">Skip to content</a>
@@ -63,6 +71,32 @@
         </nav>
       </div>
     </header>
+    <template id="phone-guide">
+      <details class="install" id="install">
+        <summary><img src="./apple-touch-icon.png?v=2" alt="" width="30" height="30" />Add to your phone</summary>
+        <p>Add the radio to your Home Screen to see what’s on the air with one tap. You’ll need an internet connection.</p>
+        <div class="install-steps">
+          <section>
+            <h2>iPhone · Safari</h2>
+            <ol>
+              <li>Open Classical Radio Watch in <strong>Safari</strong>.</li>
+              <li>Tap <strong>Share</strong> (the square with an up arrow). If it’s hidden, open the menu beside the address bar.</li>
+              <li>Choose <strong>Add to Home Screen</strong>. Turn on <strong>Open as Web App</strong> if shown, then tap <strong>Add</strong>.</li>
+            </ol>
+            <p>Missing that option? Scroll to <strong>Edit Actions</strong> and add it to the Share menu.</p>
+          </section>
+          <section>
+            <h2>Android · Chrome</h2>
+            <ol>
+              <li>Open Classical Radio Watch in <strong>Chrome</strong>.</li>
+              <li>Tap the three dots (⋮) beside the address bar, then <strong>Install and create shortcut</strong>. Some versions say <strong>Add to Home screen</strong> or <strong>Install app</strong>.</li>
+              <li>Choose <strong>Install</strong> and follow the prompts.</li>
+            </ol>
+            <p>If you only see <strong>Create shortcut</strong>, you can use it to open the site in Chrome.</p>
+          </section>
+        </div>
+      </details>
+    </template>
     <main id="main" tabindex="-1" class="wrap">
       <p role="status">Loading station schedules…</p>
       <noscript

@@ -1154,6 +1154,7 @@ function render() {
   let saved = `<div class="saved"><div class="line">${button("export", "Export favorites", "link")}<label class="link import">Import favorites<input id="import" type="file" accept="application/json"></label></div>${[...favs].map((id) => button("saved", esc(lookup[id]?.code || programs.find((p) => p.key === id)?.title || id), "chip", `data-id="${esc(id)}"`)).join("")}</div>`;
   main.innerHTML =
     heading(title) +
+    (view === "list" ? $("#phone-guide").innerHTML : "") +
     (["list", "map"].includes(view)
       ? '<section id="frontMap" aria-label="Station map"></section>'
       : "") +
@@ -1670,6 +1671,10 @@ async function init() {
   consent(read("analytics", false));
   stateFromURL();
   render();
+  if (location.hash === "#install" && $("#install")) {
+    $("#install").open = true;
+    $("#install").scrollIntoView();
+  }
   setInterval(() => {
     now = Date.now();
     if ($("#clock")) {
@@ -1682,7 +1687,7 @@ async function init() {
       document.activeElement?.matches(
         "input,select,#results button,#results a,#frontMap :focus",
       ) ||
-      $("details[open]")
+      $("#results details[open]")
     )
       return;
     if ($("#results") && !map) {

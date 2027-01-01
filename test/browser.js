@@ -105,6 +105,10 @@ try {
   assert.ok(
     await p.locator(".skip").evaluate((e) => e === document.activeElement),
   );
+  await click("#install summary");
+  assert.equal(await p.locator("#install[open] h2").count(), 2);
+  await noOverflow("phone installation steps");
+  await click("#install summary");
   await click('[data-do="togglemap"]');
   assert.equal(await p.locator("#map").count(), 0);
   await click('[data-do="togglemap"]');
@@ -290,9 +294,9 @@ try {
   await go("?when=week&genre=Orchestras");
   assert.ok((await p.locator(".listing").count()) > 0);
   await go("?when=week");
-  assert.ok((await p.locator("summary").count()) > 0);
+  assert.ok((await p.locator(".listing summary").count()) > 0);
   await click("#group");
-  assert.equal(await p.locator("summary").count(), 0);
+  assert.equal(await p.locator(".listing summary").count(), 0);
   await click("[data-id=custom]");
   await p.fill(
     "#custom",
