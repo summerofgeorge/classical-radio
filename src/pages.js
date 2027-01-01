@@ -14,7 +14,7 @@ export function article({
       "?utm_source=classicalradio&amp;utm_medium=referral&amp;utm_campaign=community_support";
     return `<article class="reading supportPage">
       <p class="eyebrow">Support Classical Radio Watch</p>
-      <h1>Found a station you love?<br><em>Pass it along.</em></h1>
+      <h1>Found a station you love?<br>Pass it along.</h1>
       <p class="lead">One of my favorite things about traveling is turning on the local classical station. I built this guide so I could do that from my desk in Cleveland, too.</p>
       <p>If a host just introduced you to a piece you can’t stop thinking about, send a friend the <a data-nav href="./">radio guide</a>. You can use <strong>Share view</strong> to point them straight to a station or show.</p>
       <section class="supportIntro">
